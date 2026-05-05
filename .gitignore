@@ -1,0 +1,24 @@
+# PyInstaller 中间产物
+build/
+__pycache__/
+*.pyc
+*.pyo
+_pyi.log
+
+# 备份与个人测试存档
+*.bak
+*.dat
+test_save/
+user_data/
+manual_backup_*/
+backup_before_edit_*/
+restore_safety_*/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统
+Thumbs.db
+.DS_Store
