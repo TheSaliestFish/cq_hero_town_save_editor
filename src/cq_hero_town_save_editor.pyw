@@ -6,6 +6,7 @@ import json
 import os
 import shutil
 import tempfile
+import copy
 from collections import OrderedDict
 from datetime import datetime
 from pathlib import Path
@@ -31,7 +32,7 @@ except Exception as import_error:
 
 APP_TITLE = "TSF 的《克鲁赛德战记 : 英雄之城》存档编辑器"
 APP_SIGNATURE = "TSF"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.0.1"
 
 NOTES_CONTENT = """\
 【使用须知】
@@ -105,6 +106,7 @@ ITEM_FIELDS = [
 ]
 
 HERO_FIELDS = [
+    ("unitDefId", "英雄ID", str),
     ("unitName", "名称", str),
     ("level", "等级", int),
     ("fatigue", "疲劳", int),
@@ -474,6 +476,9 @@ class SaveEditorApp:
         self.resource_vars = {}
         self.item_vars = {}
         self.hero_vars = {}
+        self.hero_new_group_var = StringVar(value="units")
+        self.hero_new_id_var = StringVar()
+        self.hero_new_name_var = StringVar()
         self.weapon_vars = {}
         self.weapon_slot_vars = []
         self.hero_trait_vars = []
@@ -644,9 +649,21 @@ class SaveEditorApp:
             widget.grid(row=index // 3, column=(index % 3) * 2 + 1, sticky="ew", padx=(8, 18), pady=4)
             self.hero_vars[field] = (var, target_type)
         ttk.Button(editor, text="应用英雄修改", command=self.apply_hero_fields).grid(row=2, column=0, sticky="w", pady=(10, 0))
+        ttk.Button(editor, text="删除选中英雄", command=self.delete_selected_hero).grid(row=2, column=1, sticky="w", pady=(10, 0))
+
+        add_frame = ttk.LabelFrame(frame, text="新增英雄（选中英雄时会复制其完整结构）", padding=10)
+        add_frame.grid(row=3, column=0, columnspan=2, sticky="ew", pady=(10, 0))
+        add_frame.columnconfigure(5, weight=1)
+        ttk.Label(add_frame, text="分组").grid(row=0, column=0, sticky="w")
+        ttk.Combobox(add_frame, textvariable=self.hero_new_group_var, values=("units", "reserveHeroes", "returnedHeroes"), width=16, state="readonly").grid(row=0, column=1, sticky="w", padx=(8, 18))
+        ttk.Label(add_frame, text="英雄ID").grid(row=0, column=2, sticky="w")
+        ttk.Entry(add_frame, textvariable=self.hero_new_id_var, width=32).grid(row=0, column=3, sticky="ew", padx=(8, 18))
+        ttk.Label(add_frame, text="名称").grid(row=0, column=4, sticky="w")
+        ttk.Entry(add_frame, textvariable=self.hero_new_name_var, width=22).grid(row=0, column=5, sticky="ew", padx=(8, 18))
+        ttk.Button(add_frame, text="新增/复制英雄", command=self.add_hero).grid(row=0, column=6, sticky="e")
 
         trait_frame = ttk.LabelFrame(frame, text="英雄词条 traitIds（最多 3 个，留空表示删除该槽）", padding=10)
-        trait_frame.grid(row=3, column=0, columnspan=2, sticky="ew", pady=(10, 0))
+        trait_frame.grid(row=4, column=0, columnspan=2, sticky="ew", pady=(10, 0))
         trait_frame.columnconfigure(1, weight=1)
         self.hero_trait_vars.clear()
         for slot_index in range(3):
@@ -1133,6 +1150,59 @@ class SaveEditorApp:
         self.refresh_heroes()
         self.status_var.set("英雄修改已应用到内存，点击“保存写回”才会落盘。")
 
+    def add_hero(self):
+        units = self.bundle.data.get("units", {})
+        if not isinstance(units, dict):
+            messagebox.showwarning("未加载", "请先加载包含英雄数据的存档。")
+            return
+        group_key = self.hero_new_group_var.get().strip() or "units"
+        if group_key not in ("units", "reserveHeroes", "returnedHeroes"):
+            messagebox.showerror("分组有误", "英雄分组必须是 units、reserveHeroes 或 returnedHeroes。")
+            return
+        hero_list = units.setdefault(group_key, [])
+        if not isinstance(hero_list, list):
+            messagebox.showerror("分组有误", f"{group_key} 不是列表，无法新增英雄。")
+            return
+        unit_id = self.hero_new_id_var.get().strip()
+        if not unit_id:
+            messagebox.showwarning("缺少英雄ID", "请先填写要新增的英雄ID。")
+            return
+        selected_hero = self._selected_hero(required=False)
+        if isinstance(selected_hero, dict):
+            new_hero = copy.deepcopy(selected_hero)
+        else:
+            new_hero = {
+                "unitDefId": unit_id,
+                "unitName": self.hero_new_name_var.get().strip() or unit_id,
+                "level": 1,
+                "fatigue": 0,
+                "partyId": -1,
+                "isLeader": False,
+                "traitIds": [],
+            }
+        new_hero["unitDefId"] = unit_id
+        name = self.hero_new_name_var.get().strip()
+        if name:
+            new_hero["unitName"] = name
+        elif not new_hero.get("unitName"):
+            new_hero["unitName"] = unit_id
+        hero_list.append(new_hero)
+        self.refresh_heroes()
+        self.status_var.set(f"已新增英雄 {unit_id} 到 {group_key}，点击“保存写回”才会落盘。")
+
+    def delete_selected_hero(self):
+        ref = self._selected_hero_ref(required=True)
+        if not ref:
+            return
+        group_key, index, hero = ref
+        hero_name = hero.get("unitName") or hero.get("unitDefId") or f"#{index + 1}"
+        if not messagebox.askyesno("确认删除", f"确定从 {group_key} 删除英雄：{hero_name}？"):
+            return
+        units = self.bundle.data.get("units", {})
+        del units[group_key][index]
+        self.refresh_heroes()
+        self.status_var.set("英雄已删除，点击“保存写回”才会落盘。")
+
     def apply_hero_trait_fields(self):
         hero = self._selected_hero(required=True)
         if not hero:
@@ -1418,6 +1488,12 @@ class SaveEditorApp:
         return core.get("inventoryItems", [])[index]
 
     def _selected_hero(self, required=False):
+        ref = self._selected_hero_ref(required)
+        if not ref:
+            return None
+        return ref[2]
+
+    def _selected_hero_ref(self, required=False):
         selected = self.heroes_tree.selection()
         if not selected:
             if required:
@@ -1425,7 +1501,13 @@ class SaveEditorApp:
             return None
         key, index_text = selected[0].split(":", 1)
         units = self.bundle.data.get("units", {})
-        return units.get(key, [])[int(index_text)]
+        index = int(index_text)
+        heroes = units.get(key, []) if isinstance(units, dict) else []
+        if index < 0 or index >= len(heroes):
+            if required:
+                messagebox.showwarning("选择失效", "当前英雄列表已刷新，请重新选择。")
+            return None
+        return key, index, heroes[index]
 
     def _selected_building(self, required=False):
         selected = self.buildings_tree.selection()
