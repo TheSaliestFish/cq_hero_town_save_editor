@@ -33,7 +33,7 @@ except Exception as import_error:
 
 APP_TITLE = "TSF 的《克鲁赛德战记 : 英雄之城》存档编辑器"
 APP_SIGNATURE = "TSF"
-APP_VERSION = "1.1.3"
+APP_VERSION = "1.1.4"
 
 NOTES_CONTENT = """\
 【使用须知】
@@ -609,34 +609,49 @@ def pretty_json(data):
 
 
 def find_default_save_dirs():
+    found = []
+    seen = set()
+
+    def add_candidate(folder, source_priority):
+        resolved = folder.resolve()
+        if resolved in seen:
+            return
+        seen.add(resolved)
+        score = 0
+        latest = 0.0
+        for file_name in SAVE_FILES.values():
+            file_path = folder / file_name
+            if file_path.exists():
+                score += 1
+                latest = max(latest, file_path.stat().st_mtime)
+        if score:
+            found.append((score, source_priority, latest, folder))
+
+    local_low = Path.home() / "AppData" / "LocalLow" / "Loadcomplete" / "CQ Hero Town"
+    if local_low.exists():
+        add_candidate(local_low, 1)
+        for child in local_low.iterdir():
+            if child.is_dir():
+                add_candidate(child, 1)
+
     roots = []
     for env_name in ("ProgramFiles(x86)", "ProgramFiles"):
         base = os.environ.get(env_name)
         if base:
             roots.append(Path(base) / "Steam" / "userdata")
+    custom_steam_userdata = os.environ.get("CQ_HERO_TOWN_STEAM_USERDATA")
+    if custom_steam_userdata:
+        roots.append(Path(custom_steam_userdata))
     roots.append(Path("C:/Program Files (x86)/Steam/userdata"))
     roots.append(Path("C:/Program Files/Steam/userdata"))
 
-    found = []
-    seen = set()
     for root in roots:
         if not root.exists():
             continue
         for remote in root.glob(f"*/{APP_ID}/remote"):
-            if remote in seen:
-                continue
-            seen.add(remote)
-            score = 0
-            latest = 0.0
-            for file_name in SAVE_FILES.values():
-                file_path = remote / file_name
-                if file_path.exists():
-                    score += 1
-                    latest = max(latest, file_path.stat().st_mtime)
-            if score:
-                found.append((score, latest, remote))
-    found.sort(key=lambda item: (item[0], item[1]), reverse=True)
-    return [item[2] for item in found]
+            add_candidate(remote, 0)
+    found.sort(key=lambda item: (item[0], item[1], item[2]), reverse=True)
+    return [item[3] for item in found]
 
 
 class SaveCodec:
@@ -1186,7 +1201,7 @@ class SaveEditorApp:
     def auto_detect(self):
         candidates = find_default_save_dirs()
         if not candidates:
-            messagebox.showinfo("未找到", "没有在 Steam userdata 下找到 Hero Town 存档目录。")
+            messagebox.showinfo("未找到", "没有在 LocalLow 或 Steam userdata 下找到 Hero Town 存档目录。")
             return
         self.folder_var.set(str(candidates[0]))
         self.refresh_backups()
@@ -1194,7 +1209,7 @@ class SaveEditorApp:
 
     def browse_folder(self):
         initial = self.folder_var.get() or str(Path.home())
-        chosen = filedialog.askdirectory(title="选择包含 gamesave_*.dat 的 remote 目录", initialdir=initial)
+        chosen = filedialog.askdirectory(title="选择包含 gamesave_*.dat 的存档目录", initialdir=initial)
         if chosen:
             self.folder_var.set(chosen)
             self.refresh_backups()
