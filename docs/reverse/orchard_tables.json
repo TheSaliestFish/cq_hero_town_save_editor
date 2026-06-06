@@ -1,0 +1,199 @@
+{
+  "source": "<GAME_ROOT>\\CQ Hero Town_Data\\data.unity3d",
+  "seeds": [
+    {
+      "id": "SEED_1",
+      "rootId": "ITEM_SEED_1",
+      "weights": [
+        70,
+        15,
+        10,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "SEED_2",
+      "rootId": "ITEM_SEED_2",
+      "weights": [
+        50,
+        25,
+        17,
+        6,
+        2
+      ]
+    },
+    {
+      "id": "SEED_3",
+      "rootId": "ITEM_SEED_3",
+      "weights": [
+        30,
+        35,
+        22,
+        10,
+        3
+      ]
+    },
+    {
+      "id": "SEED_4",
+      "rootId": "ITEM_SEED_4",
+      "weights": [
+        15,
+        30,
+        30,
+        20,
+        5
+      ]
+    },
+    {
+      "id": "SEED_5",
+      "rootId": "ITEM_SEED_5",
+      "weights": [
+        10,
+        20,
+        35,
+        25,
+        10
+      ]
+    }
+  ],
+  "trees": [
+    {
+      "id": "TREE_1",
+      "name": "TEXT_TREE_1_NAME",
+      "texture": "tree_common_",
+      "face": "face_tree_common_",
+      "drop": "DROP_TREE_1",
+      "time": 600.0
+    },
+    {
+      "id": "TREE_2",
+      "name": "TEXT_TREE_2_NAME",
+      "texture": "tree_green_",
+      "face": "face_tree_green_",
+      "drop": "DROP_TREE_2",
+      "time": 1200.0
+    },
+    {
+      "id": "TREE_3",
+      "name": "TEXT_TREE_3_NAME",
+      "texture": "tree_blue_",
+      "face": "face_tree_blue_",
+      "drop": "DROP_TREE_3",
+      "time": 2400.0
+    },
+    {
+      "id": "TREE_4",
+      "name": "TEXT_TREE_4_NAME",
+      "texture": "tree_violet_",
+      "face": "face_tree_violet_",
+      "drop": "DROP_TREE_4",
+      "time": 4500.0
+    },
+    {
+      "id": "TREE_5",
+      "name": "TEXT_TREE_5_NAME",
+      "texture": "tree_yellow_",
+      "face": "face_tree_yellow_",
+      "drop": "DROP_TREE_5",
+      "time": 6000.0
+    }
+  ],
+  "tree_drops": [
+    {
+      "id": "DROP_TREE_1",
+      "type": "FRUIT",
+      "rate": 100.0,
+      "grades": [
+        1
+      ],
+      "weights": [
+        1.0
+      ],
+      "classes": [
+        ""
+      ],
+      "min": 1,
+      "max": 1,
+      "pityStart": 0,
+      "pityRate": 0.0
+    },
+    {
+      "id": "DROP_TREE_2",
+      "type": "FRUIT",
+      "rate": 100.0,
+      "grades": [
+        2
+      ],
+      "weights": [
+        1.0
+      ],
+      "classes": [
+        ""
+      ],
+      "min": 1,
+      "max": 1,
+      "pityStart": 0,
+      "pityRate": 0.0
+    },
+    {
+      "id": "DROP_TREE_3",
+      "type": "FRUIT",
+      "rate": 100.0,
+      "grades": [
+        3
+      ],
+      "weights": [
+        1.0
+      ],
+      "classes": [
+        ""
+      ],
+      "min": 1,
+      "max": 1,
+      "pityStart": 0,
+      "pityRate": 0.0
+    },
+    {
+      "id": "DROP_TREE_4",
+      "type": "FRUIT",
+      "rate": 100.0,
+      "grades": [
+        4
+      ],
+      "weights": [
+        1.0
+      ],
+      "classes": [
+        ""
+      ],
+      "min": 1,
+      "max": 1,
+      "pityStart": 0,
+      "pityRate": 0.0
+    },
+    {
+      "id": "DROP_TREE_5",
+      "type": "FRUIT",
+      "rate": 100.0,
+      "grades": [
+        5
+      ],
+      "weights": [
+        1.0
+      ],
+      "classes": [
+        ""
+      ],
+      "min": 1,
+      "max": 1,
+      "pityStart": 0,
+      "pityRate": 0.0
+    }
+  ],
+  "notes": {
+    "seed_weights": "RollTreeGrade 将五个权重视为 1..5 阶的基础概率，再应用 5 阶扁平概率加成。",
+    "tree_time": "TreeDefinition.time 是应用工人/全局/等级生长倍率前的基础生长秒数。",
+    "tree_drop": "TreeDefinition.drop 指向 Drop TextAsset；相关 DROP_TREE_* 行已收录在 tree_drops。"
+  }
+}

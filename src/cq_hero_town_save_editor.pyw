@@ -5,6 +5,7 @@ import hmac
 import json
 import os
 import shutil
+import sys
 import tempfile
 import copy
 from collections import OrderedDict
@@ -32,7 +33,7 @@ except Exception as import_error:
 
 APP_TITLE = "TSF 的《克鲁赛德战记 : 英雄之城》存档编辑器"
 APP_SIGNATURE = "TSF"
-APP_VERSION = "1.0.1"
+APP_VERSION = "1.1.2"
 
 NOTES_CONTENT = """\
 【使用须知】
@@ -106,8 +107,8 @@ ITEM_FIELDS = [
 ]
 
 HERO_FIELDS = [
-    ("unitDefId", "英雄ID", str),
-    ("unitName", "名称", str),
+    ("unitDefId", "本体/ID", str),
+    ("unitName", "自定义名称", str),
     ("level", "等级", int),
     ("fatigue", "疲劳", int),
     ("partyId", "队伍", int),
@@ -132,13 +133,20 @@ ITEM_NAME_MAP = {
     "ITEM_BREAD_4": "奶油面包",
     "ITEM_BREAD_5": "草莓派",
     "ITEM_BREAD_6": "马卡龙",
-    "ITEM_FRUIT_2_2": "结实的高级果实",
+    "ITEM_FRUIT_1_1": "普通果实",
+    "ITEM_FRUIT_2_1": "结实的高级果实",
+    "ITEM_FRUIT_2_2": "丰盈的高级果实",
+    "ITEM_FRUIT_3_1": "结实的稀有果实",
+    "ITEM_FRUIT_3_2": "丰盈的稀有果实",
+    "ITEM_FRUIT_4_1": "结实的史诗果实",
+    "ITEM_FRUIT_4_2": "丰盈的史诗果实",
+    "ITEM_FRUIT_4_3": "丰盛的史诗果实",
     "ITEM_FRUIT_5_1": "结实的传说果实",
-    "ITEM_FRUIT_5_2": "饱满的传说果实",
+    "ITEM_FRUIT_5_2": "丰盈的传说果实",
     "ITEM_FRUIT_5_3": "丰盛的传说果实",
-    "ITEM_GOLD_1": "金币券",
+    "ITEM_GOLD_1": "金币堆",
     "ITEM_GOLD_2": "金币袋",
-    "ITEM_GOLD_3": "金币宝箱",
+    "ITEM_GOLD_3": "金币箱",
 }
 
 FRUIT_GRADE_NAMES = {
@@ -151,9 +159,57 @@ FRUIT_GRADE_NAMES = {
 
 FRUIT_STYLE_NAMES = {
     "1": "结实的",
-    "2": "饱满的",
+    "2": "丰盈的",
     "3": "丰盛的",
 }
+
+STAT_TYPE_NAMES = OrderedDict(
+    [
+        (0, "HP"),
+        (1, "Attack"),
+        (2, "Defense"),
+        (3, "Resist"),
+        (4, "CritProb"),
+        (5, "CritPower"),
+        (6, "AttackSpeed"),
+        (7, "Speed"),
+        (8, "Evade"),
+        (9, "PenetrateDef"),
+        (10, "PenetrateRst"),
+        (11, "DamageReduce"),
+        (12, "Vamp"),
+        (13, "HealReceived"),
+        (14, "KnockBackResistanceRate"),
+        (15, "GoldRate"),
+        (16, "StarveRate"),
+        (17, "ExpRate"),
+        (18, "TreeGrowthRate"),
+        (19, "HighTierTreeChance"),
+    ]
+)
+
+ORCHARD_SEEDS = OrderedDict(
+    [
+        ("ITEM_SEED_1", {"seedId": "SEED_1", "name": "普通种子", "weights": [70, 15, 10, 4, 1]}),
+        ("ITEM_SEED_2", {"seedId": "SEED_2", "name": "高级种子", "weights": [50, 25, 17, 6, 2]}),
+        ("ITEM_SEED_3", {"seedId": "SEED_3", "name": "稀有种子", "weights": [30, 35, 22, 10, 3]}),
+        ("ITEM_SEED_4", {"seedId": "SEED_4", "name": "史诗种子", "weights": [15, 30, 30, 20, 5]}),
+        ("ITEM_SEED_5", {"seedId": "SEED_5", "name": "传说种子", "weights": [10, 20, 35, 25, 10]}),
+    ]
+)
+
+ORCHARD_TREES = OrderedDict(
+    [
+        (1, {"treeId": "TREE_1", "name": "普通树", "drop": "DROP_TREE_1", "time": 600.0}),
+        (2, {"treeId": "TREE_2", "name": "高级树", "drop": "DROP_TREE_2", "time": 1200.0}),
+        (3, {"treeId": "TREE_3", "name": "稀有树", "drop": "DROP_TREE_3", "time": 2400.0}),
+        (4, {"treeId": "TREE_4", "name": "史诗树", "drop": "DROP_TREE_4", "time": 4500.0}),
+        (5, {"treeId": "TREE_5", "name": "传说树", "drop": "DROP_TREE_5", "time": 6000.0}),
+    ]
+)
+
+ORCHARD_SEED_CHOICES = [f"{data['name']} ({seed_id})" for seed_id, data in ORCHARD_SEEDS.items()]
+STAT_PERCENT_CHOICES = ("普通属性", "AttackSpeed")
 
 WEAPON_KIND_NAMES = {
     "SW": "剑",
@@ -169,6 +225,40 @@ FORGE_GROUP_NAMES = {
     "DEF": "防御词条",
     "UTL": "功能词条",
 }
+
+
+def data_file_candidates(relative_path):
+    current = Path(__file__).resolve()
+    bases = [current.parent, current.parent.parent, Path.cwd()]
+    if getattr(sys, "frozen", False):
+        bases.insert(0, Path(getattr(sys, "_MEIPASS", current.parent)))
+    candidates = []
+    for base in bases:
+        path = base / relative_path
+        if path not in candidates:
+            candidates.append(path)
+    return candidates
+
+
+def load_reverse_name_data():
+    for path in data_file_candidates(Path("data") / "reverse_names.json"):
+        if not path.exists():
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if isinstance(data, dict):
+            return {
+                "heroes": data.get("heroes", {}) if isinstance(data.get("heroes"), dict) else {},
+                "weapons": data.get("weapons", {}) if isinstance(data.get("weapons"), dict) else {},
+            }
+    return {"heroes": {}, "weapons": {}}
+
+
+REVERSE_NAME_DATA = load_reverse_name_data()
+HERO_BODY_NAME_MAP = REVERSE_NAME_DATA["heroes"]
+WEAPON_NAME_MAP = REVERSE_NAME_DATA["weapons"]
 
 
 def item_display_name(item_id):
@@ -213,6 +303,8 @@ def item_sort_key(item_id):
 def weapon_display_name(weapon_id):
     if not weapon_id:
         return ""
+    if weapon_id in WEAPON_NAME_MAP:
+        return WEAPON_NAME_MAP[weapon_id]
     parts = weapon_id.split("_")
     if len(parts) >= 4 and parts[0] == "WEP":
         kind = WEAPON_KIND_NAMES.get(parts[1], parts[1])
@@ -239,6 +331,151 @@ def display_with_id(display_name, raw_id):
     if display_name and display_name != raw_id:
         return f"{display_name} ({raw_id})"
     return raw_id
+
+
+def natural_id_sort_key(raw_id):
+    key = []
+    for part in str(raw_id).split("_"):
+        if part.isdigit():
+            key.append((0, int(part)))
+        else:
+            key.append((1, part))
+    return tuple(key)
+
+
+def parse_bound_id(text):
+    value = str(text).strip()
+    if value.endswith(")") and " (" in value:
+        return value.rsplit(" (", 1)[1][:-1].strip()
+    return value
+
+
+def make_id_choices(name_map, extra_ids=()):
+    ids = set(name_map)
+    for raw_id in extra_ids:
+        raw_id = parse_bound_id(raw_id)
+        if raw_id:
+            ids.add(raw_id)
+    return [display_with_id(name_map.get(raw_id, raw_id), raw_id) for raw_id in sorted(ids, key=natural_id_sort_key)]
+
+
+def make_hero_body_choices(extra_ids=()):
+    ids = set(HERO_BODY_NAME_MAP)
+    for raw_id in extra_ids:
+        raw_id = parse_bound_id(raw_id)
+        if raw_id:
+            ids.add(raw_id)
+    return [hero_body_choice(raw_id) for raw_id in sorted(ids, key=natural_id_sort_key)]
+
+
+def hero_body_display_name(unit_id):
+    if not unit_id:
+        return ""
+    direct_name = HERO_BODY_NAME_MAP.get(unit_id)
+    if direct_name:
+        return direct_name
+    parts = str(unit_id).split("_")
+    if len(parts) >= 4 and parts[0] == "CHA" and parts[2].isdigit():
+        target_grade = int(parts[2])
+        hero_prefix = f"{parts[0]}_{parts[1]}_"
+        hero_suffix = f"_{parts[3]}"
+        fallback_ids = []
+        for raw_id in HERO_BODY_NAME_MAP:
+            raw_parts = raw_id.split("_")
+            if len(raw_parts) >= 4 and raw_id.startswith(hero_prefix) and raw_id.endswith(hero_suffix) and raw_parts[2].isdigit():
+                candidate_grade = int(raw_parts[2])
+                if target_grade >= 4 and candidate_grade < 4:
+                    continue
+                fallback_ids.append((candidate_grade, raw_id))
+        if fallback_ids:
+            fallback_ids.sort(key=lambda pair: (0 if pair[0] <= target_grade else 1, abs(target_grade - pair[0]), -pair[0]))
+            return HERO_BODY_NAME_MAP[fallback_ids[0][1]]
+    return unit_id
+
+
+def hero_star_label(unit_id):
+    parts = str(unit_id).split("_")
+    if len(parts) >= 4 and parts[0] == "CHA" and parts[2].isdigit():
+        return f"{int(parts[2])}星"
+    return ""
+
+
+def hero_body_choice(unit_id):
+    display_name = hero_body_display_name(unit_id)
+    star_label = hero_star_label(unit_id)
+    if star_label and display_name and display_name != unit_id:
+        display_name = f"{display_name} · {star_label}"
+    return display_with_id(display_name, unit_id)
+
+
+def weapon_choice(weapon_id):
+    return display_with_id(weapon_display_name(weapon_id), weapon_id)
+
+
+def format_number(value, digits=4):
+    try:
+        numeric = float(value)
+    except (TypeError, ValueError):
+        return str(value)
+    text = f"{numeric:.{digits}f}".rstrip("0").rstrip(".")
+    return text if text else "0"
+
+
+def clamp(value, low, high):
+    return max(low, min(high, value))
+
+
+def parse_formula_float(text, label, default=None):
+    text = str(text).strip()
+    if not text and default is not None:
+        return float(default)
+    if not text:
+        raise ValueError(f"{label} 不能为空")
+    return float(text)
+
+
+def reduced_damage(defense, penetration, damage):
+    effective = defense - penetration
+    if effective > 0:
+        return damage * 100 / (100 + effective)
+    if effective == 0:
+        return damage
+    over = penetration - defense
+    return damage * (1 + 0.5 * over / (100 + over))
+
+
+def apply_percent_bonus(stat_type, base_stat, stat_value, percent_bonus):
+    if stat_type != "AttackSpeed":
+        return stat_value * (1 + percent_bonus / 100)
+    value = stat_value + base_stat * percent_bonus / 100
+    if value < 0:
+        value *= 0.5
+    return max(value, -2.5)
+
+
+def orchard_probabilities(seed_id, grade5_bonus_percent):
+    seed = ORCHARD_SEEDS[seed_id]
+    weights = [max(0, float(value)) for value in seed["weights"]]
+    total = sum(weights)
+    base_probs = [value / total if total else 0 for value in weights]
+    flat = max(0, grade5_bonus_percent) / 100
+    grade5_prob = clamp(base_probs[4] + flat, 0, 1)
+    remaining = 1 - grade5_prob
+    lower_total = sum(base_probs[:4])
+    final_probs = []
+    for index in range(4):
+        final_probs.append(remaining * base_probs[index] / lower_total if lower_total else 0)
+    final_probs.append(grade5_prob)
+    return weights, base_probs, final_probs
+
+
+def orchard_growth_seconds(grade, tree_growth_bonus_percent):
+    tree = ORCHARD_TREES[grade]
+    rate_multiplier = max(0, 1 + tree_growth_bonus_percent / 100)
+    grade_multiplier = 1 + max(0, grade) * 0.1
+    growth_multiplier = max(1, rate_multiplier * grade_multiplier)
+    growth_seconds = max(5, tree["time"] / growth_multiplier)
+    return tree, rate_multiplier, grade_multiplier, growth_multiplier, growth_seconds
 
 
 def attach_tree_scrollbars(parent, tree, row=0, column=0):
@@ -476,6 +713,9 @@ class SaveEditorApp:
         self.resource_vars = {}
         self.item_vars = {}
         self.hero_vars = {}
+        self.hero_body_values = make_hero_body_choices()
+        self.hero_body_combo = None
+        self.hero_new_id_combo = None
         self.hero_new_group_var = StringVar(value="units")
         self.hero_new_id_var = StringVar()
         self.hero_new_name_var = StringVar()
@@ -487,9 +727,24 @@ class SaveEditorApp:
         self.raw_section_var = StringVar()
         self.raw_dirty = False
         self.weapon_source_var = StringVar()
-        self.weapon_id_values = []
+        self.weapon_id_values = make_id_choices(WEAPON_NAME_MAP)
         self.forge_id_values = ["FORGE_0_0"]
         self.weapon_id_combo = None
+        self.formula_damage_var = StringVar(value="1000")
+        self.formula_defense_var = StringVar(value="100")
+        self.formula_penetration_var = StringVar(value="0")
+        self.formula_damage_result_var = StringVar()
+        self.formula_level_var = StringVar(value="1")
+        self.formula_initial_stat_var = StringVar(value="100")
+        self.formula_growth_stat_var = StringVar(value="10")
+        self.formula_current_stat_var = StringVar()
+        self.formula_percent_bonus_var = StringVar(value="0")
+        self.formula_percent_type_var = StringVar(value=STAT_PERCENT_CHOICES[0])
+        self.formula_stat_result_var = StringVar()
+        self.formula_seed_var = StringVar(value=ORCHARD_SEED_CHOICES[0])
+        self.formula_high_tier_bonus_var = StringVar(value="0")
+        self.formula_growth_bonus_var = StringVar(value="0")
+        self.formula_tree_grade_var = StringVar(value="5")
 
         self.root.title(f"{APP_TITLE}  v{APP_VERSION}")
         self.root.geometry("1280x820")
@@ -526,6 +781,7 @@ class SaveEditorApp:
         self._build_heroes_tab()
         self._build_weapons_tab()
         self._build_buildings_tab()
+        self._build_formulas_tab()
         self._build_backup_tab()
         self._build_raw_tab()
 
@@ -621,8 +877,8 @@ class SaveEditorApp:
         columns = ("group", "unitName", "unitDefId", "level", "fatigue", "partyId", "isLeader")
         labels = {
             "group": "分组",
-            "unitName": "名称",
-            "unitDefId": "英雄ID",
+            "unitName": "自定义名称",
+            "unitDefId": "本体/ID",
             "level": "等级",
             "fatigue": "疲劳",
             "partyId": "队伍",
@@ -643,6 +899,10 @@ class SaveEditorApp:
             if target_type is bool:
                 var = BooleanVar(value=False)
                 widget = ttk.Checkbutton(editor, variable=var)
+            elif field == "unitDefId":
+                var = StringVar()
+                widget = ttk.Combobox(editor, textvariable=var, values=self.hero_body_values, width=32)
+                self.hero_body_combo = widget
             else:
                 var = StringVar()
                 widget = ttk.Entry(editor, textvariable=var, width=22)
@@ -656,11 +916,13 @@ class SaveEditorApp:
         add_frame.columnconfigure(5, weight=1)
         ttk.Label(add_frame, text="分组").grid(row=0, column=0, sticky="w")
         ttk.Combobox(add_frame, textvariable=self.hero_new_group_var, values=("units", "reserveHeroes", "returnedHeroes"), width=16, state="readonly").grid(row=0, column=1, sticky="w", padx=(8, 18))
-        ttk.Label(add_frame, text="英雄ID").grid(row=0, column=2, sticky="w")
-        ttk.Entry(add_frame, textvariable=self.hero_new_id_var, width=32).grid(row=0, column=3, sticky="ew", padx=(8, 18))
-        ttk.Label(add_frame, text="名称").grid(row=0, column=4, sticky="w")
+        ttk.Label(add_frame, text="本体/ID").grid(row=0, column=2, sticky="w")
+        self.hero_new_id_combo = ttk.Combobox(add_frame, textvariable=self.hero_new_id_var, values=self.hero_body_values, width=32)
+        self.hero_new_id_combo.grid(row=0, column=3, sticky="ew", padx=(8, 18))
+        ttk.Label(add_frame, text="自定义名称").grid(row=0, column=4, sticky="w")
         ttk.Entry(add_frame, textvariable=self.hero_new_name_var, width=22).grid(row=0, column=5, sticky="ew", padx=(8, 18))
         ttk.Button(add_frame, text="新增/复制英雄", command=self.add_hero).grid(row=0, column=6, sticky="e")
+        ttk.Label(add_frame, text="本体由 ID 决定；自定义名称可任意填写，不影响本体。").grid(row=1, column=0, columnspan=7, sticky="w", pady=(8, 0))
 
         trait_frame = ttk.LabelFrame(frame, text="英雄词条 traitIds（最多 3 个，留空表示删除该槽）", padding=10)
         trait_frame.grid(row=4, column=0, columnspan=2, sticky="ew", pady=(10, 0))
@@ -722,7 +984,7 @@ class SaveEditorApp:
                 widget = ttk.Checkbutton(editor, variable=var)
             elif field == "weaponDefId":
                 var = StringVar()
-                widget = ttk.Combobox(editor, textvariable=var, values=self.weapon_id_values, width=28)
+                widget = ttk.Combobox(editor, textvariable=var, values=self.weapon_id_values, width=36)
                 self.weapon_id_combo = widget
             else:
                 var = StringVar()
@@ -794,6 +1056,79 @@ class SaveEditorApp:
         ttk.Button(editor, text="应用建筑修改", command=self.apply_building_fields).grid(row=0, column=8, sticky="e")
         editor.columnconfigure(1, weight=1)
         self.notebook.add(frame, text="建筑")
+
+    def _build_formulas_tab(self):
+        frame = ttk.Frame(self.notebook, padding=10)
+        frame.columnconfigure(0, weight=1)
+        frame.rowconfigure(2, weight=1)
+
+        combat = ttk.LabelFrame(frame, text="战斗减伤公式", padding=10)
+        combat.grid(row=0, column=0, sticky="ew")
+        for column in (1, 3, 5, 7):
+            combat.columnconfigure(column, weight=1)
+        ttk.Label(combat, text="进入减伤前伤害").grid(row=0, column=0, sticky="w", padx=(0, 8), pady=4)
+        ttk.Entry(combat, textvariable=self.formula_damage_var, width=14).grid(row=0, column=1, sticky="ew", padx=(0, 16), pady=4)
+        ttk.Label(combat, text="防御/抗性").grid(row=0, column=2, sticky="w", padx=(0, 8), pady=4)
+        ttk.Entry(combat, textvariable=self.formula_defense_var, width=14).grid(row=0, column=3, sticky="ew", padx=(0, 16), pady=4)
+        ttk.Label(combat, text="穿透").grid(row=0, column=4, sticky="w", padx=(0, 8), pady=4)
+        ttk.Entry(combat, textvariable=self.formula_penetration_var, width=14).grid(row=0, column=5, sticky="ew", padx=(0, 16), pady=4)
+        ttk.Button(combat, text="计算最终伤害", command=self.calculate_damage_formula).grid(row=0, column=6, sticky="w", padx=(0, 12), pady=4)
+        ttk.Entry(combat, textvariable=self.formula_damage_result_var, state="readonly").grid(row=0, column=7, sticky="ew", pady=4)
+        ttk.Label(combat, text="公式：def > pen 时 d×100/(100+def-pen)；def = pen 时不变；def < pen 时过穿增伤。").grid(
+            row=1, column=0, columnspan=8, sticky="w", pady=(6, 0)
+        )
+
+        stat = ttk.LabelFrame(frame, text="属性成长与百分比修正", padding=10)
+        stat.grid(row=1, column=0, sticky="ew", pady=(10, 0))
+        for column in (1, 3, 5, 7):
+            stat.columnconfigure(column, weight=1)
+        ttk.Label(stat, text="等级").grid(row=0, column=0, sticky="w", padx=(0, 8), pady=4)
+        ttk.Entry(stat, textvariable=self.formula_level_var, width=10).grid(row=0, column=1, sticky="ew", padx=(0, 16), pady=4)
+        ttk.Label(stat, text="初始属性").grid(row=0, column=2, sticky="w", padx=(0, 8), pady=4)
+        ttk.Entry(stat, textvariable=self.formula_initial_stat_var, width=12).grid(row=0, column=3, sticky="ew", padx=(0, 16), pady=4)
+        ttk.Label(stat, text="每级成长").grid(row=0, column=4, sticky="w", padx=(0, 8), pady=4)
+        ttk.Entry(stat, textvariable=self.formula_growth_stat_var, width=12).grid(row=0, column=5, sticky="ew", padx=(0, 16), pady=4)
+        ttk.Button(stat, text="计算成长属性", command=self.calculate_stat_formula).grid(row=0, column=6, sticky="w", padx=(0, 12), pady=4)
+        ttk.Entry(stat, textvariable=self.formula_stat_result_var, state="readonly").grid(row=0, column=7, sticky="ew", pady=4)
+        ttk.Label(stat, text="当前属性").grid(row=1, column=0, sticky="w", padx=(0, 8), pady=4)
+        ttk.Entry(stat, textvariable=self.formula_current_stat_var, width=12).grid(row=1, column=1, sticky="ew", padx=(0, 16), pady=4)
+        ttk.Label(stat, text="百分比加成").grid(row=1, column=2, sticky="w", padx=(0, 8), pady=4)
+        ttk.Entry(stat, textvariable=self.formula_percent_bonus_var, width=12).grid(row=1, column=3, sticky="ew", padx=(0, 16), pady=4)
+        ttk.Label(stat, text="修正类型").grid(row=1, column=4, sticky="w", padx=(0, 8), pady=4)
+        ttk.Combobox(stat, textvariable=self.formula_percent_type_var, values=STAT_PERCENT_CHOICES, state="readonly", width=14).grid(
+            row=1, column=5, sticky="ew", padx=(0, 16), pady=4
+        )
+        ttk.Label(stat, text="当前属性留空时，默认使用成长属性结果。攻速负向过量按 0.5 效率折半，最低 -2.5。").grid(
+            row=2, column=0, columnspan=8, sticky="w", pady=(6, 0)
+        )
+
+        orchard = ttk.LabelFrame(frame, text="果园概率与生长时间", padding=10)
+        orchard.grid(row=2, column=0, sticky="nsew", pady=(10, 0))
+        orchard.columnconfigure(1, weight=1)
+        orchard.columnconfigure(3, weight=1)
+        orchard.columnconfigure(5, weight=1)
+        orchard.rowconfigure(1, weight=1)
+        ttk.Label(orchard, text="种子").grid(row=0, column=0, sticky="w", padx=(0, 8), pady=4)
+        ttk.Combobox(orchard, textvariable=self.formula_seed_var, values=ORCHARD_SEED_CHOICES, state="readonly", width=24).grid(
+            row=0, column=1, sticky="ew", padx=(0, 16), pady=4
+        )
+        ttk.Label(orchard, text="5阶额外概率% ").grid(row=0, column=2, sticky="w", padx=(0, 8), pady=4)
+        ttk.Entry(orchard, textvariable=self.formula_high_tier_bonus_var, width=12).grid(row=0, column=3, sticky="ew", padx=(0, 16), pady=4)
+        ttk.Label(orchard, text="生长加成% / 树等级").grid(row=0, column=4, sticky="w", padx=(0, 8), pady=4)
+        growth_inputs = ttk.Frame(orchard)
+        growth_inputs.grid(row=0, column=5, sticky="ew", padx=(0, 16), pady=4)
+        growth_inputs.columnconfigure(0, weight=1)
+        growth_inputs.columnconfigure(1, weight=1)
+        ttk.Entry(growth_inputs, textvariable=self.formula_growth_bonus_var, width=10).grid(row=0, column=0, sticky="ew", padx=(0, 6))
+        ttk.Entry(growth_inputs, textvariable=self.formula_tree_grade_var, width=8).grid(row=0, column=1, sticky="ew")
+        ttk.Button(orchard, text="计算果园", command=self.calculate_orchard_formula).grid(row=0, column=6, sticky="e", pady=4)
+        self.formula_orchard_text = ScrolledText(orchard, height=10, wrap="word")
+        self.formula_orchard_text.grid(row=1, column=0, columnspan=7, sticky="nsew", pady=(8, 0))
+        self.formula_orchard_text.configure(state="disabled")
+        self.calculate_damage_formula(show_error=False)
+        self.calculate_stat_formula(show_error=False)
+        self.calculate_orchard_formula(show_error=False)
+        self.notebook.add(frame, text="公式/果园")
 
     def _build_raw_tab(self):
         frame = ttk.Frame(self.notebook, padding=10)
@@ -1011,6 +1346,8 @@ class SaveEditorApp:
             value = user_data.get(field, False if target_type is bool else "")
             if target_type is bool:
                 var.set(bool(value))
+            elif field == "weaponDefId":
+                var.set(weapon_choice(value))
             else:
                 var.set("" if value is None else str(value))
 
@@ -1079,9 +1416,28 @@ class SaveEditorApp:
         for _trait_var, combo in getattr(self, "hero_trait_vars", []):
             combo.configure(values=self.trait_id_values)
 
+    def _refresh_hero_body_values(self):
+        hero_ids = set(HERO_BODY_NAME_MAP)
+        units = self.bundle.data.get("units", {})
+        if isinstance(units, dict):
+            for group_key in ("units", "reserveHeroes", "returnedHeroes"):
+                for hero in units.get(group_key, []) or []:
+                    if isinstance(hero, dict) and hero.get("unitDefId"):
+                        hero_ids.add(str(hero["unitDefId"]))
+        current_values = [self.hero_new_id_var.get()]
+        for field, (var, _target_type) in self.hero_vars.items():
+            if field == "unitDefId":
+                current_values.append(var.get())
+        self.hero_body_values = make_hero_body_choices([*hero_ids, *current_values])
+        if self.hero_body_combo is not None:
+            self.hero_body_combo.configure(values=self.hero_body_values)
+        if self.hero_new_id_combo is not None:
+            self.hero_new_id_combo.configure(values=self.hero_body_values)
+
     def refresh_heroes(self):
         self.heroes_tree.delete(*self.heroes_tree.get_children())
         self._refresh_trait_id_values()
+        self._refresh_hero_body_values()
         units = self.bundle.data.get("units", {})
         if not isinstance(units, dict):
             return
@@ -1103,7 +1459,7 @@ class SaveEditorApp:
                     values=(
                         label,
                         hero.get("unitName", ""),
-                        hero.get("unitDefId", ""),
+                        hero_body_choice(hero.get("unitDefId", "")),
                         hero.get("level", ""),
                         hero.get("fatigue", ""),
                         hero.get("partyId", ""),
@@ -1120,6 +1476,8 @@ class SaveEditorApp:
             value = hero.get(field, False if target_type is bool else "")
             if target_type is bool:
                 var.set(bool(value))
+            elif field == "unitDefId":
+                var.set(hero_body_choice(value))
             else:
                 var.set("" if value is None else str(value))
         traits = hero.get("traitIds") if isinstance(hero, dict) else None
@@ -1143,6 +1501,10 @@ class SaveEditorApp:
                 if field not in hero:
                     if target_type is bool or not str(value).strip():
                         continue
+                if field == "unitDefId":
+                    value = parse_bound_id(value)
+                    if not value:
+                        raise ValueError("本体/ID 不能为空")
                 hero[field] = coerce_value(value, hero.get(field), target_type)
         except Exception as error:
             messagebox.showerror("英雄字段有误", str(error))
@@ -1163,9 +1525,9 @@ class SaveEditorApp:
         if not isinstance(hero_list, list):
             messagebox.showerror("分组有误", f"{group_key} 不是列表，无法新增英雄。")
             return
-        unit_id = self.hero_new_id_var.get().strip()
+        unit_id = parse_bound_id(self.hero_new_id_var.get())
         if not unit_id:
-            messagebox.showwarning("缺少英雄ID", "请先填写要新增的英雄ID。")
+            messagebox.showwarning("缺少本体/ID", "请先选择或填写要新增的英雄本体/ID。")
             return
         selected_hero = self._selected_hero(required=False)
         if isinstance(selected_hero, dict):
@@ -1184,8 +1546,8 @@ class SaveEditorApp:
         name = self.hero_new_name_var.get().strip()
         if name:
             new_hero["unitName"] = name
-        elif not new_hero.get("unitName"):
-            new_hero["unitName"] = unit_id
+        elif not isinstance(selected_hero, dict) or selected_hero.get("unitDefId") != unit_id or not new_hero.get("unitName"):
+            new_hero["unitName"] = hero_body_display_name(unit_id)
         hero_list.append(new_hero)
         self.refresh_heroes()
         self.status_var.set(f"已新增英雄 {unit_id} 到 {group_key}，点击“保存写回”才会落盘。")
@@ -1297,6 +1659,8 @@ class SaveEditorApp:
             ]:
                 var, _ = self.weapon_vars[field]
                 value = var.get()
+                if field == "weaponDefId":
+                    value = parse_bound_id(value)
                 if target_type is str and not str(value).strip():
                     raise ValueError(f"{_label} 不能为空")
                 weapon[field] = coerce_value(value, weapon.get(field), target_type)
@@ -1369,6 +1733,88 @@ class SaveEditorApp:
         self.refresh_buildings()
         self.status_var.set("建筑修改已应用到内存，点击“保存写回”才会落盘。")
 
+    def calculate_damage_formula(self, show_error=True):
+        try:
+            damage = parse_formula_float(self.formula_damage_var.get(), "进入减伤前伤害")
+            defense = parse_formula_float(self.formula_defense_var.get(), "防御/抗性")
+            penetration = parse_formula_float(self.formula_penetration_var.get(), "穿透")
+            final_damage = reduced_damage(defense, penetration, damage)
+            effective = defense - penetration
+            if effective > 0:
+                branch = "减伤"
+            elif effective == 0:
+                branch = "不变"
+            else:
+                branch = "过穿增伤"
+            self.formula_damage_result_var.set(f"{format_number(final_damage)}（{branch}，有效防御 {format_number(effective)}）")
+        except Exception as error:
+            self.formula_damage_result_var.set("")
+            if show_error:
+                messagebox.showerror("伤害公式输入有误", str(error))
+
+    def calculate_stat_formula(self, show_error=True):
+        try:
+            level = parse_formula_float(self.formula_level_var.get(), "等级")
+            initial = parse_formula_float(self.formula_initial_stat_var.get(), "初始属性")
+            growth = parse_formula_float(self.formula_growth_stat_var.get(), "每级成长")
+            level_index = level - 1
+            base_stat = initial + level_index * growth
+            current_text = self.formula_current_stat_var.get().strip()
+            stat_value = parse_formula_float(current_text, "当前属性", default=base_stat)
+            percent_bonus = parse_formula_float(self.formula_percent_bonus_var.get(), "百分比加成")
+            stat_type = "AttackSpeed" if self.formula_percent_type_var.get() == "AttackSpeed" else "普通属性"
+            final_stat = apply_percent_bonus(stat_type, base_stat, stat_value, percent_bonus)
+            self.formula_stat_result_var.set(
+                f"成长={format_number(base_stat)}；修正后={format_number(final_stat)}；levelIndex={format_number(level_index)}"
+            )
+        except Exception as error:
+            self.formula_stat_result_var.set("")
+            if show_error:
+                messagebox.showerror("属性公式输入有误", str(error))
+
+    def calculate_orchard_formula(self, show_error=True):
+        try:
+            seed_id = self._selected_formula_seed_id()
+            high_tier_bonus = parse_formula_float(self.formula_high_tier_bonus_var.get(), "5阶额外概率")
+            growth_bonus = parse_formula_float(self.formula_growth_bonus_var.get(), "生长加成")
+            grade = int(parse_formula_float(self.formula_tree_grade_var.get(), "树等级"))
+            if grade not in ORCHARD_TREES:
+                raise ValueError("树等级必须是 1 到 5")
+
+            seed = ORCHARD_SEEDS[seed_id]
+            weights, base_probs, final_probs = orchard_probabilities(seed_id, high_tier_bonus)
+            tree, rate_multiplier, grade_multiplier, growth_multiplier, growth_seconds = orchard_growth_seconds(grade, growth_bonus)
+            probability_lines = []
+            for index in range(5):
+                probability_lines.append(
+                    f"{index + 1}阶：权重 {format_number(weights[index])}，基础 {format_number(base_probs[index] * 100)}%，最终 {format_number(final_probs[index] * 100)}%"
+                )
+            lines = [
+                f"种子：{seed['name']} / {seed['seedId']} / {seed_id}",
+                "等级概率：",
+                *probability_lines,
+                "",
+                f"树等级：{grade}阶 / {tree['name']} / {tree['treeId']} / 掉落表 {tree['drop']}",
+                f"基础生长时间：{format_number(tree['time'])} 秒",
+                f"速度倍率：{format_number(rate_multiplier)}，等级倍率：{format_number(grade_multiplier)}，最终倍率：{format_number(growth_multiplier)}",
+                f"实际生长时间：{format_number(growth_seconds)} 秒（{format_number(growth_seconds / 60)} 分钟）",
+                "",
+                "公式来源：docs/reverse/32-internal-orchard-formulas.md；5阶额外概率来自 HighTierTreeChance 与全局果园加成。",
+            ]
+            self._set_text(self.formula_orchard_text, "\n".join(lines))
+        except Exception as error:
+            if hasattr(self, "formula_orchard_text"):
+                self._set_text(self.formula_orchard_text, "")
+            if show_error:
+                messagebox.showerror("果园公式输入有误", str(error))
+
+    def _selected_formula_seed_id(self):
+        text = self.formula_seed_var.get()
+        for seed_id in ORCHARD_SEEDS:
+            if seed_id in text:
+                return seed_id
+        return next(iter(ORCHARD_SEEDS))
+
     def refresh_raw_text(self):
         section = self.raw_section_var.get()
         if not section or section not in self.bundle.data:
@@ -1402,7 +1848,7 @@ class SaveEditorApp:
         return folder
 
     def _refresh_weapon_and_forge_values(self):
-        weapon_ids = set()
+        weapon_ids = set(WEAPON_NAME_MAP)
         forge_ids = {"FORGE_0_0"}
         for _iid, _source, weapon in self._iter_weapons():
             weapon_id = weapon.get("weaponDefId")
@@ -1411,13 +1857,14 @@ class SaveEditorApp:
             for slot in weapon.get("forgeSlots", []):
                 if isinstance(slot, dict) and slot.get("forgeDefId"):
                     forge_ids.add(slot["forgeDefId"])
-        self.weapon_id_values = sorted(weapon_ids)
         self.forge_id_values = sorted(forge_ids, key=lambda value: (value != "FORGE_0_0", value))
+        current_weapon_ids = []
         for field, (var, _target_type) in self.weapon_vars.items():
             if field == "weaponDefId":
                 widget_value = var.get()
-                if widget_value and widget_value not in self.weapon_id_values:
-                    self.weapon_id_values.append(widget_value)
+                if widget_value:
+                    current_weapon_ids.append(widget_value)
+        self.weapon_id_values = make_id_choices(WEAPON_NAME_MAP, [*weapon_ids, *current_weapon_ids])
         if self.weapon_id_combo is not None:
             self.weapon_id_combo.configure(values=self.weapon_id_values)
         for _forge_var, _locked_var, combo in self.weapon_slot_vars:

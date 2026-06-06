@@ -1,0 +1,513 @@
+# 本地化明文公式文本
+
+生成时间：`2026-06-06T19:48:17`
+
+这些条目来自简体中文本地化表，属于游戏对玩家展示的明面倍率/效果描述；底层真实计算顺序、四舍五入、减防、防御穿透、伤害类型修正仍需继续反编译 `GameAssembly.dll` 验证。
+
+## upgrades_traits_items
+
+条目数：`408`
+
+| Key | 描述 |
+|---|---|
+| `TEXT_ITEM_SEED_1_DESC` | 极低概率出现高等级树木。 |
+| `TEXT_ITEM_SEED_2_DESC` | 低概率出现高等级树木。 |
+| `TEXT_ITEM_SEED_4_DESC` | 高概率出现高等级树木。 |
+| `TEXT_ITEM_SEED_5_DESC` | 极高概率出现高等级树木。 |
+| `TEXT_TRAIT_GRADE1_TYPE10_DESC` | 击退抗性提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE11_DESC` | 金币获取量提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE13_DESC` | 经验值获取量提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE1_DESC` | 攻击力提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE2_DESC` | 生命力提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE3_DESC` | 穿透力提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE4_DESC` | 防御力提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE5_DESC` | 暴击率提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE6_DESC` | 暴击伤害提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE7_DESC` | 伤害减免提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE8_DESC` | 闪避率提升3% |
+| `TEXT_TRAIT_GRADE1_TYPE9_DESC` | 移动速度提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE10_DESC` | 击退抗性提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE11_DESC` | 金币获取量提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE13_DESC` | 经验值获取量提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE16_DESC` | 攻击力、生命力提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE17_DESC` | 攻击力、穿透力提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE18_DESC` | 攻击力、防御力提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE19_DESC` | 穿透力、防御力提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE1_DESC` | 攻击力提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE20_DESC` | 生命力、穿透力提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE21_DESC` | 生命力、防御力提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE22_DESC` | 攻击力、暴击率提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE23_DESC` | 攻击力、暴击伤害提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE24_DESC` | 穿透力、暴击率提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE25_DESC` | 穿透力、暴击伤害提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE26_DESC` | 生命力、伤害减免提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE27_DESC` | 生命力、闪避率提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE28_DESC` | 防御力、伤害减免提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE29_DESC` | 防御力、闪避率提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE2_DESC` | 生命力提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE30_DESC` | 移动速度、金币获取量提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE31_DESC` | 移动速度、经验值获取量提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE33_DESC` | 金币获取量、经验值获取量提升3% |
+| `TEXT_TRAIT_GRADE2_TYPE3_DESC` | 穿透力提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE4_DESC` | 防御力提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE5_DESC` | 暴击率提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE6_DESC` | 暴击伤害提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE7_DESC` | 伤害减免提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE8_DESC` | 闪避率提升5% |
+| `TEXT_TRAIT_GRADE2_TYPE9_DESC` | 移动速度提升5% |
+| `TEXT_TRAIT_GRADE3_TYPE10_DESC` | 击退抗性提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE11_DESC` | 金币获取量提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE13_DESC` | 经验值获取量提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE14_DESC` | 树木管理速度提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE15_DESC` | 高等级树木概率提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE16_DESC` | 攻击力、生命力提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE17_DESC` | 攻击力、穿透力提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE18_DESC` | 攻击力、防御力提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE19_DESC` | 穿透力、防御力提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE1_DESC` | 攻击力提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE20_DESC` | 生命力、穿透力提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE21_DESC` | 生命力、防御力提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE22_DESC` | 攻击力、暴击率提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE23_DESC` | 攻击力、暴击伤害提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE24_DESC` | 穿透力、暴击率提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE25_DESC` | 穿透力、暴击伤害提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE26_DESC` | 生命力、伤害减免提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE27_DESC` | 生命力、闪避率提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE28_DESC` | 防御力、伤害减免提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE29_DESC` | 防御力、闪避率提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE2_DESC` | 生命力提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE30_DESC` | 移动速度、金币获取量提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE31_DESC` | 移动速度、经验值获取量提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE33_DESC` | 金币获取量、经验值获取量提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE34_DESC` | 树木管理速度、高等级树木概率提升4% |
+| `TEXT_TRAIT_GRADE3_TYPE3_DESC` | 穿透力提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE4_DESC` | 防御力提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE5_DESC` | 暴击率提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE6_DESC` | 暴击伤害提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE7_DESC` | 伤害减免提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE8_DESC` | 闪避率提升8% |
+| `TEXT_TRAIT_GRADE3_TYPE9_DESC` | 移动速度提升8% |
+| `TEXT_TRAIT_GRADE4_TYPE10_DESC` | 击退抗性提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE11_DESC` | 金币获取量提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE13_DESC` | 经验值获取量提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE14_DESC` | 树木管理速度提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE15_DESC` | 高等级树木概率提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE16_DESC` | 攻击力、生命力提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE17_DESC` | 攻击力、穿透力提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE18_DESC` | 攻击力、防御力提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE19_DESC` | 穿透力、防御力提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE1_DESC` | 攻击力提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE20_DESC` | 生命力、穿透力提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE21_DESC` | 生命力、防御力提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE22_DESC` | 攻击力、暴击率提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE23_DESC` | 攻击力、暴击伤害提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE24_DESC` | 穿透力、暴击率提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE25_DESC` | 穿透力、暴击伤害提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE26_DESC` | 生命力、伤害减免提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE27_DESC` | 生命力、闪避率提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE28_DESC` | 防御力、伤害减免提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE29_DESC` | 防御力、闪避率提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE2_DESC` | 生命力提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE30_DESC` | 移动速度、金币获取量提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE31_DESC` | 移动速度、经验值获取量提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE33_DESC` | 金币获取量、经验值获取量提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE34_DESC` | 树木管理速度、高等级树木概率提升6% |
+| `TEXT_TRAIT_GRADE4_TYPE35_DESC` | 攻击力、穿透力、暴击率提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE36_DESC` | 攻击力、穿透力、暴击伤害提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE37_DESC` | 攻击力、穿透力、生命力提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE38_DESC` | 攻击力、穿透力、防御力提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE39_DESC` | 生命力、防御力、伤害减免提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE3_DESC` | 穿透力提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE40_DESC` | 生命力、防御力、闪避率提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE41_DESC` | 生命力、伤害减免、闪避率提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE42_DESC` | 攻击力、暴击率、暴击伤害提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE43_DESC` | 穿透力、暴击率、暴击伤害提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE44_DESC` | 生命力、暴击率、暴击伤害提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE45_DESC` | 防御力、暴击率、暴击伤害提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE46_DESC` | 防御力、伤害减免、闪避率提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE47_DESC` | 闪避率、金币获取量、经验值获取量提升4% |
+| `TEXT_TRAIT_GRADE4_TYPE4_DESC` | 防御力提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE5_DESC` | 暴击率提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE6_DESC` | 暴击伤害提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE7_DESC` | 伤害减免提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE8_DESC` | 闪避率提升12% |
+| `TEXT_TRAIT_GRADE4_TYPE9_DESC` | 移动速度提升12% |
+| `TEXT_TRAIT_GRADE5_TYPE10_DESC` | 击退抗性提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE11_DESC` | 金币获取量提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE13_DESC` | 经验值获取量提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE14_DESC` | 树木管理速度提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE15_DESC` | 高等级树木概率提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE16_DESC` | 攻击力、生命力提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE17_DESC` | 攻击力、穿透力提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE18_DESC` | 攻击力、防御力提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE19_DESC` | 穿透力、防御力提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE1_DESC` | 攻击力提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE20_DESC` | 生命力、穿透力提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE21_DESC` | 生命力、防御力提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE22_DESC` | 攻击力、暴击率提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE23_DESC` | 攻击力、暴击伤害提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE24_DESC` | 穿透力、暴击率提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE25_DESC` | 穿透力、暴击伤害提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE26_DESC` | 生命力、伤害减免提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE27_DESC` | 生命力、闪避率提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE28_DESC` | 防御力、伤害减免提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE29_DESC` | 防御力、闪避率提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE2_DESC` | 生命力提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE30_DESC` | 移动速度、金币获取量提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE31_DESC` | 移动速度、经验值获取量提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE33_DESC` | 金币获取量、经验值获取量提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE34_DESC` | 树木管理速度、高等级树木概率提升7.5% |
+| `TEXT_TRAIT_GRADE5_TYPE35_DESC` | 攻击力、穿透力、暴击率提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE36_DESC` | 攻击力、穿透力、暴击伤害提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE37_DESC` | 攻击力、穿透力、生命力提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE38_DESC` | 攻击力、穿透力、防御力提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE39_DESC` | 生命力、防御力、伤害减免提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE3_DESC` | 穿透力提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE40_DESC` | 生命力、防御力、闪避率提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE41_DESC` | 生命力、伤害减免、闪避率提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE42_DESC` | 攻击力、暴击率、暴击伤害提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE43_DESC` | 穿透力、暴击率、暴击伤害提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE44_DESC` | 生命力、暴击率、暴击伤害提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE45_DESC` | 防御力、暴击率、暴击伤害提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE46_DESC` | 防御力、伤害减免、闪避率提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE47_DESC` | 闪避率、金币获取量、经验值获取量提升5% |
+| `TEXT_TRAIT_GRADE5_TYPE4_DESC` | 防御力提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE5_DESC` | 暴击率提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE6_DESC` | 暴击伤害提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE7_DESC` | 伤害减免提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE8_DESC` | 闪避率提升15% |
+| `TEXT_TRAIT_GRADE5_TYPE9_DESC` | 移动速度提升15% |
+| `TEXT_TRAIT_SIMPLETYPE2` | 防御特化 |
+| `TEXT_TRAIT_TYPE26_NAME` | 坚实生命 |
+| `TEXT_TRAIT_TYPE28_NAME` | 双重防御 |
+| `TEXT_UI_ORCHARD_GROWTH_RATE` | 传说水果出现概率 |
+| `TEXT_UPGRADE_HERO_ADD_PASSIVE_AR_1_DESC` | 弓手职业每5秒对最远的敌人造成攻击力150%的固定伤害。 |
+| `TEXT_UPGRADE_HERO_ADD_PASSIVE_HU_1_DESC` | 猎人职业每5秒在最近的敌人位置造成攻击力150%的固定伤害。 |
+| `TEXT_UPGRADE_HERO_ADD_PASSIVE_PA_1_DESC` | 骑士职业每5秒对周围造成生命值25%的固定伤害。 |
+| `TEXT_UPGRADE_HERO_ADD_PASSIVE_PR_1_DESC` | 祭司职业每3秒以攻击力25%为生命值最低的友军恢复生命。 |
+| `TEXT_UPGRADE_HERO_ADD_PASSIVE_WA_1_DESC` | 剑士职业每5秒对周围造成攻击力200%的固定伤害。 |
+| `TEXT_UPGRADE_HERO_ATK_F_10_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_11_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_12_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_13_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_14_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_15_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_16_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_17_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_18_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_19_DESC` | 勇士的攻击力增加12。 |
+| `TEXT_UPGRADE_HERO_ATK_F_1_DESC` | 勇士的攻击力增加5。 |
+| `TEXT_UPGRADE_HERO_ATK_F_20_DESC` | 勇士的攻击力增加12。 |
+| `TEXT_UPGRADE_HERO_ATK_F_2_DESC` | 勇士的攻击力增加5。 |
+| `TEXT_UPGRADE_HERO_ATK_F_3_DESC` | 勇士的攻击力增加8。 |
+| `TEXT_UPGRADE_HERO_ATK_F_4_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_5_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_6_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_7_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_8_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_9_DESC` | 勇士的攻击力增加10。 |
+| `TEXT_UPGRADE_HERO_ATK_F_HP_F_10_DESC` | 勇士的攻击力增加12，生命值增加85。 |
+| `TEXT_UPGRADE_HERO_ATK_F_HP_F_1_DESC` | 勇士的攻击力增加12，生命值增加85。 |
+| `TEXT_UPGRADE_HERO_ATK_F_HP_F_2_DESC` | 勇士的攻击力增加12，生命值增加85。 |
+| `TEXT_UPGRADE_HERO_ATK_F_HP_F_3_DESC` | 勇士的攻击力增加12，生命值增加85。 |
+| `TEXT_UPGRADE_HERO_ATK_F_HP_F_4_DESC` | 勇士的攻击力增加12，生命值增加85。 |
+| `TEXT_UPGRADE_HERO_ATK_F_HP_F_5_DESC` | 勇士的攻击力增加12，生命值增加85。 |
+| `TEXT_UPGRADE_HERO_ATK_F_HP_F_6_DESC` | 勇士的攻击力增加12，生命值增加85。 |
+| `TEXT_UPGRADE_HERO_ATK_F_HP_F_7_DESC` | 勇士的攻击力增加12，生命值增加85。 |
+| `TEXT_UPGRADE_HERO_ATK_F_HP_F_8_DESC` | 勇士的攻击力增加12，生命值增加85。 |
+| `TEXT_UPGRADE_HERO_ATK_F_HP_F_9_DESC` | 勇士的攻击力增加12，生命值增加85。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_10_DESC` | 勇士的攻击力增加12，物理穿透力和魔法穿透力增加6。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_1_DESC` | 勇士的攻击力增加4，物理穿透力和魔法穿透力增加2。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_2_DESC` | 勇士的攻击力增加4，物理穿透力和魔法穿透力增加2。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_3_DESC` | 勇士的攻击力增加8，物理穿透力和魔法穿透力增加4。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_4_DESC` | 勇士的攻击力增加8，物理穿透力和魔法穿透力增加4。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_5_DESC` | 勇士的攻击力增加10，物理穿透力和魔法穿透力增加5。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_6_DESC` | 勇士的攻击力增加12，物理穿透力和魔法穿透力增加6。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_7_DESC` | 勇士的攻击力增加12，物理穿透力和魔法穿透力增加6。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_8_DESC` | 勇士的攻击力增加12，物理穿透力和魔法穿透力增加6。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_9_DESC` | 勇士的攻击力增加12，物理穿透力和魔法穿透力增加6。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_PENETRATERST_F_1_DESC` | 勇士的攻击力增加12，物理穿透力和魔法穿透力增加6。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_PENETRATERST_F_2_DESC` | 勇士的攻击力增加12，物理穿透力和魔法穿透力增加6。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_PENETRATERST_F_3_DESC` | 勇士的攻击力增加12，物理穿透力和魔法穿透力增加6。 |
+| `TEXT_UPGRADE_HERO_ATK_F_PENETRATEDEF_F_PENETRATERST_F_4_DESC` | 勇士的攻击力增加12，物理穿透力和魔法穿透力增加6。 |
+| `TEXT_UPGRADE_HERO_ATTACKSPEED_F_1_NAME` | 速度训练 I |
+| `TEXT_UPGRADE_HERO_ATTACKSPEED_F_2_NAME` | 速度训练 II |
+| `TEXT_UPGRADE_HERO_ATTACKSPEED_F_3_NAME` | 速度训练 III |
+| `TEXT_UPGRADE_HERO_ATTACKSPEED_F_4_NAME` | 速度训练 IV |
+| `TEXT_UPGRADE_HERO_ATTACKSPEED_F_5_NAME` | 速度训练 V |
+| `TEXT_UPGRADE_HERO_CRITD_F_10_DESC` | 勇士的暴击伤害增加5%。 |
+| `TEXT_UPGRADE_HERO_CRITD_F_1_DESC` | 勇士的暴击伤害增加5%。 |
+| `TEXT_UPGRADE_HERO_CRITD_F_2_DESC` | 勇士的暴击伤害增加5%。 |
+| `TEXT_UPGRADE_HERO_CRITD_F_3_DESC` | 勇士的暴击伤害增加5%。 |
+| `TEXT_UPGRADE_HERO_CRITD_F_4_DESC` | 勇士的暴击伤害增加5%。 |
+| `TEXT_UPGRADE_HERO_CRITD_F_5_DESC` | 勇士的暴击伤害增加5%。 |
+| `TEXT_UPGRADE_HERO_CRITD_F_6_DESC` | 勇士的暴击伤害增加5%。 |
+| `TEXT_UPGRADE_HERO_CRITD_F_7_DESC` | 勇士的暴击伤害增加5%。 |
+| `TEXT_UPGRADE_HERO_CRITD_F_8_DESC` | 勇士的暴击伤害增加5%。 |
+| `TEXT_UPGRADE_HERO_CRITD_F_9_DESC` | 勇士的暴击伤害增加5%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_10_DESC` | 勇士的暴击率增加1%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_10_NAME` | 暴击训练 X |
+| `TEXT_UPGRADE_HERO_CRITP_F_1_DESC` | 勇士的暴击率增加1%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_1_NAME` | 暴击训练 I |
+| `TEXT_UPGRADE_HERO_CRITP_F_2_DESC` | 勇士的暴击率增加1%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_2_NAME` | 暴击训练 II |
+| `TEXT_UPGRADE_HERO_CRITP_F_3_DESC` | 勇士的暴击率增加1%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_3_NAME` | 暴击训练 III |
+| `TEXT_UPGRADE_HERO_CRITP_F_4_DESC` | 勇士的暴击率增加1%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_4_NAME` | 暴击训练 IV |
+| `TEXT_UPGRADE_HERO_CRITP_F_5_DESC` | 勇士的暴击率增加1%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_5_NAME` | 暴击训练 V |
+| `TEXT_UPGRADE_HERO_CRITP_F_6_DESC` | 勇士的暴击率增加1%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_6_NAME` | 暴击训练 VI |
+| `TEXT_UPGRADE_HERO_CRITP_F_7_DESC` | 勇士的暴击率增加1%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_7_NAME` | 暴击训练 VII |
+| `TEXT_UPGRADE_HERO_CRITP_F_8_DESC` | 勇士的暴击率增加1%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_8_NAME` | 暴击训练 VIII |
+| `TEXT_UPGRADE_HERO_CRITP_F_9_DESC` | 勇士的暴击率增加1%。 |
+| `TEXT_UPGRADE_HERO_CRITP_F_9_NAME` | 暴击训练 IX |
+| `TEXT_UPGRADE_HERO_DEF_F_10_DESC` | 勇士的防御力和抗性增加5。 |
+| `TEXT_UPGRADE_HERO_DEF_F_10_NAME` | 防御训练 X |
+| `TEXT_UPGRADE_HERO_DEF_F_1_DESC` | 勇士的防御力和抗性增加2。 |
+| `TEXT_UPGRADE_HERO_DEF_F_1_NAME` | 防御训练 I |
+| `TEXT_UPGRADE_HERO_DEF_F_2_DESC` | 勇士的防御力和抗性增加2。 |
+| `TEXT_UPGRADE_HERO_DEF_F_2_NAME` | 防御训练 II |
+| `TEXT_UPGRADE_HERO_DEF_F_3_DESC` | 勇士的防御力和抗性增加4。 |
+| `TEXT_UPGRADE_HERO_DEF_F_3_NAME` | 防御训练 III |
+| `TEXT_UPGRADE_HERO_DEF_F_4_DESC` | 勇士的防御力和抗性增加4。 |
+| `TEXT_UPGRADE_HERO_DEF_F_4_NAME` | 防御训练 IV |
+| `TEXT_UPGRADE_HERO_DEF_F_5_DESC` | 勇士的防御力和抗性增加4。 |
+| `TEXT_UPGRADE_HERO_DEF_F_5_NAME` | 防御训练 V |
+| `TEXT_UPGRADE_HERO_DEF_F_6_DESC` | 勇士的防御力和抗性增加5。 |
+| `TEXT_UPGRADE_HERO_DEF_F_6_NAME` | 防御训练 VI |
+| `TEXT_UPGRADE_HERO_DEF_F_7_DESC` | 勇士的防御力和抗性增加5。 |
+| `TEXT_UPGRADE_HERO_DEF_F_7_NAME` | 防御训练 VII |
+| `TEXT_UPGRADE_HERO_DEF_F_8_DESC` | 勇士的防御力和抗性增加5。 |
+| `TEXT_UPGRADE_HERO_DEF_F_8_NAME` | 防御训练 VIII |
+| `TEXT_UPGRADE_HERO_DEF_F_9_DESC` | 勇士的防御力和抗性增加5。 |
+| `TEXT_UPGRADE_HERO_DEF_F_9_NAME` | 防御训练 IX |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_10_DESC` | 勇士的生命值增加85，防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_1_DESC` | 勇士的生命值增加30，防御力和抗性增加2。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_2_DESC` | 勇士的生命值增加30，防御力和抗性增加2。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_3_DESC` | 勇士的生命值增加55，防御力和抗性增加4。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_4_DESC` | 勇士的生命值增加55，防御力和抗性增加4。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_5_DESC` | 勇士的生命值增加70，防御力和抗性增加5。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_6_DESC` | 勇士的生命值增加85，防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_7_DESC` | 勇士的生命值增加85，防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_8_DESC` | 勇士的生命值增加85，防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_9_DESC` | 勇士的生命值增加85，防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_RESIST_F_1_DESC` | 勇士的生命值增加85，防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_RESIST_F_2_DESC` | 勇士的生命值增加85，防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_RESIST_F_3_DESC` | 勇士的生命值增加85，防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_HP_F_RESIST_F_4_DESC` | 勇士的生命值增加85，防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_1_DESC` | 勇士的防御力和抗性增加5。 |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_1_NAME` | 防御训练 XI |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_2_DESC` | 勇士的防御力和抗性增加5。 |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_2_NAME` | 防御训练 XII |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_3_DESC` | 勇士的防御力和抗性增加5。 |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_3_NAME` | 防御训练 XIII |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_4_DESC` | 勇士的防御力和抗性增加5。 |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_4_NAME` | 防御训练 XIV |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_5_DESC` | 勇士的防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_5_NAME` | 防御训练 XV |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_6_DESC` | 勇士的防御力和抗性增加6。 |
+| `TEXT_UPGRADE_HERO_DEF_F_RESIST_F_6_NAME` | 防御训练 XVI |
+| `TEXT_UPGRADE_HERO_HP_F_10_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_11_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_12_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_13_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_14_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_15_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_16_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_17_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_18_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_19_DESC` | 勇士的生命值增加85。 |
+| `TEXT_UPGRADE_HERO_HP_F_1_DESC` | 勇士的生命值增加30。 |
+| `TEXT_UPGRADE_HERO_HP_F_20_DESC` | 勇士的生命值增加85。 |
+| `TEXT_UPGRADE_HERO_HP_F_2_DESC` | 勇士的生命值增加30。 |
+| `TEXT_UPGRADE_HERO_HP_F_3_DESC` | 勇士的生命值增加55。 |
+| `TEXT_UPGRADE_HERO_HP_F_4_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_5_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_6_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_7_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_8_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_HERO_HP_F_9_DESC` | 勇士的生命值增加70。 |
+| `TEXT_UPGRADE_MANAGE_HERO_DISCOUNT_1_DESC` | 招募勇士消耗的金币减少10%。 |
+| `TEXT_UPGRADE_MANAGE_HERO_DISCOUNT_2_DESC` | 招募勇士消耗的金币减少10%。 |
+| `TEXT_UPGRADE_MANAGE_HERO_DISCOUNT_3_DESC` | 招募勇士消耗的金币减少10%。 |
+| `TEXT_UPGRADE_MANAGE_HERO_DISCOUNT_4_DESC` | 招募勇士消耗的金币减少10%。 |
+| `TEXT_UPGRADE_MANAGE_HERO_DISCOUNT_5_DESC` | 招募勇士消耗的金币减少10%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_EXP_10_DESC` | 击杀怪物时，获取经验值增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_EXP_1_DESC` | 击杀怪物时，获取经验值增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_EXP_2_DESC` | 击杀怪物时，获取经验值增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_EXP_3_DESC` | 击杀怪物时，获取经验值增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_EXP_4_DESC` | 击杀怪物时，获取经验值增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_EXP_5_DESC` | 击杀怪物时，获取经验值增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_EXP_6_DESC` | 击杀怪物时，获取经验值增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_EXP_7_DESC` | 击杀怪物时，获取经验值增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_EXP_8_DESC` | 击杀怪物时，获取经验值增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_EXP_9_DESC` | 击杀怪物时，获取经验值增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_10_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_11_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_12_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_13_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_14_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_15_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_1_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_2_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_3_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_4_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_5_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_6_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_7_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_8_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_ADD_GOLD_9_DESC` | 击杀怪物时，获取金币增加5%。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_10_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_11_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_12_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_13_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_14_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_15_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_1_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_2_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_3_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_4_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_5_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_6_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_7_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_8_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_BREAD_CHANCE_9_DESC` | 击败怪物时，面包出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_10_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_11_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_12_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_13_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_14_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_15_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_1_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_2_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_3_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_4_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_5_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_6_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_7_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_8_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_MONSTER_WEAPON_CHANCE_9_DESC` | 击败怪物时，武器出现概率增加。 |
+| `TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_1_DESC` | 播种时，高等级树木出现的概率增加。 |
+| `TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_2_DESC` | 播种时，高等级树木出现的概率增加。 |
+| `TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_3_DESC` | 播种时，高等级树木出现的概率增加。 |
+| `TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_4_DESC` | 播种时，高等级树木出现的概率增加。 |
+| `TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_5_DESC` | 播种时，高等级树木出现的概率增加。 |
+| `TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_6_DESC` | 播种时，高等级树木出现的概率增加。 |
+| `TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_7_DESC` | 播种时，高等级树木出现的概率增加。 |
+| `TEXT_UPGRADE_MANAGE_REDUCE_RESEARCH_TIME_10_DESC` | 技能研究时间减少5%。 |
+| `TEXT_UPGRADE_MANAGE_REDUCE_RESEARCH_TIME_1_DESC` | 技能研究时间减少5%。 |
+| `TEXT_UPGRADE_MANAGE_REDUCE_RESEARCH_TIME_2_DESC` | 技能研究时间减少5%。 |
+| `TEXT_UPGRADE_MANAGE_REDUCE_RESEARCH_TIME_3_DESC` | 技能研究时间减少5%。 |
+| `TEXT_UPGRADE_MANAGE_REDUCE_RESEARCH_TIME_4_DESC` | 技能研究时间减少5%。 |
+| `TEXT_UPGRADE_MANAGE_REDUCE_RESEARCH_TIME_5_DESC` | 技能研究时间减少5%。 |
+| `TEXT_UPGRADE_MANAGE_REDUCE_RESEARCH_TIME_6_DESC` | 技能研究时间减少5%。 |
+| `TEXT_UPGRADE_MANAGE_REDUCE_RESEARCH_TIME_7_DESC` | 技能研究时间减少5%。 |
+| `TEXT_UPGRADE_MANAGE_REDUCE_RESEARCH_TIME_8_DESC` | 技能研究时间减少5%。 |
+| `TEXT_UPGRADE_MANAGE_REDUCE_RESEARCH_TIME_9_DESC` | 技能研究时间减少5%。 |
+| `TEXT_UPGRADE_MANAGE_SHARE_EXP_1_DESC` | 击杀怪物时，其他队伍获得的经验值增加20%。 |
+| `TEXT_UPGRADE_MANAGE_SHARE_EXP_1_NAME` | 经验共享 I |
+| `TEXT_UPGRADE_MANAGE_SHARE_EXP_2_DESC` | 击杀怪物时，其他队伍获得的经验值增加20%。 |
+| `TEXT_UPGRADE_MANAGE_SHARE_EXP_2_NAME` | 经验共享 II |
+| `TEXT_UPGRADE_MANAGE_SHARE_EXP_3_DESC` | 击杀怪物时，其他队伍获得的经验值增加20%。 |
+| `TEXT_UPGRADE_MANAGE_SHARE_EXP_3_NAME` | 经验共享 III |
+| `TEXT_UPGRADE_MANAGE_SHARE_EXP_4_DESC` | 击杀怪物时，其他队伍获得的经验值增加20%。 |
+| `TEXT_UPGRADE_MANAGE_SHARE_EXP_4_NAME` | 经验共享 IV |
+| `TEXT_UPGRADE_MANAGE_SHARE_EXP_5_DESC` | 击杀怪物时，其他队伍获得的经验值增加20%。 |
+| `TEXT_UPGRADE_MANAGE_SHARE_EXP_5_NAME` | 经验共享 V |
+
+## skills
+
+条目数：`86`
+
+| Key | 描述 |
+|---|---|
+| `TEXT_SKILL_AR_ATALANTE_DESC` | 使用造成攻击力[180/270/360]%魔法伤害的贯穿妖精箭矢。 |
+| `TEXT_SKILL_AR_GON_DESC` | 使用造成攻击力[175/260/345]%物理伤害的贯穿坚定箭矢。 |
+| `TEXT_SKILL_AR_HANZO_DESC` | 投掷造成攻击力[96/145/195]%魔法伤害的飞镖2次。 |
+| `TEXT_SKILL_AR_HIKARI_DESC` | 使用造成攻击力[175/260/345]%魔法伤害的贯穿箭矢。 |
+| `TEXT_SKILL_AR_KAGUYA_DESC` | 使用造成攻击力[175/260/345]%魔法伤害的贯穿帕尔玛箭矢。 |
+| `TEXT_SKILL_AR_ROW_ATALANTE_DESC` | 使用造成攻击力[145/220/290]%魔法伤害的贯穿妖精箭矢。 |
+| `TEXT_SKILL_AR_ROW_DEFAULT_DESC` | 使用造成攻击力[145/215/285]%魔法伤害的贯穿箭矢。 |
+| `TEXT_SKILL_AR_ROW_GON_DESC` | 使用造成攻击力[140/210/280]%物理伤害的贯穿坚定箭矢。 |
+| `TEXT_SKILL_AR_ROW_HANZO_DESC` | 投掷造成攻击力[77/115/155]%魔法伤害的飞镖2次。 |
+| `TEXT_SKILL_AR_ROW_KAGUYA_DESC` | 使用造成攻击力[140/210/280]%魔法伤害的贯穿帕尔玛箭矢。 |
+| `TEXT_SKILL_AR_ROW_R_DESC` | 在最远敌人位置发射16次造成攻击力[11/16/22]%魔法伤害的箭矢。 |
+| `TEXT_SKILL_AR_ROW_SIGRUNA_DESC` | 在最远敌人位置发射10次造成攻击力[15/22/29]%物理伤害的羽毛。 |
+| `TEXT_SKILL_AR_R_DESC` | 在最远敌人位置发射16次造成攻击力[14/20/27]%魔法伤害的箭矢。 |
+| `TEXT_SKILL_AR_SIGRUNA_DESC` | 在最远敌人位置发射10次造成攻击力[18/27/36]%物理伤害的羽毛。 |
+| `TEXT_SKILL_HU_CROW_DESC` | 发射造成攻击力[185/280/370]%魔法伤害的弩。 |
+| `TEXT_SKILL_HU_DARTAGNAN_DESC` | 向单一目标发射9次造成攻击力[21/31/42]%物理伤害的弹丸。 |
+| `TEXT_SKILL_HU_MAXI_DESC` | 发射造成攻击力[200/300/395]%魔法伤害的弹丸。 |
+| `TEXT_SKILL_HU_NO9_DESC` | 对单一目标造成攻击力[195/290/390]%的固定伤害。 |
+| `TEXT_SKILL_HU_ROW_CROW_DESC` | 发射造成攻击力[150/225/300]%魔法伤害的弩。 |
+| `TEXT_SKILL_HU_ROW_DARTAGNAN_DESC` | 向单一目标发射9次造成攻击力[17/25/33]%物理伤害的弹丸。 |
+| `TEXT_SKILL_HU_ROW_DEFAULT_DESC` | 发射造成攻击力[145/215/285]%魔法伤害的弹丸。 |
+| `TEXT_SKILL_HU_ROW_NO9_DESC` | 对单一目标造成攻击力[155/235/310]%的物理伤害。 |
+| `TEXT_SKILL_HU_ROW_SCARLET_DESC` | 向单一目标发射造成攻击力[145/220/290]%物理伤害的弹丸。 |
+| `TEXT_SKILL_HU_ROW_SPYRO_DESC` | 召唤[4/4/8]个造成攻击力[44/66/44]%物理伤害的炸弹。 |
+| `TEXT_SKILL_HU_ROW_VINCENT_DESC` | 发射造成攻击力[155/230/305]%物理伤害的榴弹。 |
+| `TEXT_SKILL_HU_SCARLET_DESC` | 向单一目标发射造成攻击力[185/275/365]%物理伤害的弹丸。 |
+| `TEXT_SKILL_HU_SPYRO_DESC` | 召唤[4/4/8]个造成攻击力[55/82/55]%物理伤害的炸弹。 |
+| `TEXT_SKILL_HU_VINCENT_DESC` | 发射造成攻击力[190/285/380]%固定伤害的榴弹。 |
+| `TEXT_SKILL_PA_ALEXANDER_DESC` | 造成攻击力[135/135/135]%的物理伤害[2/3/4]次。 |
+| `TEXT_SKILL_PA_ATHENA_DESC` | 造成攻击力[82/125/165]%的魔法伤害3次。 |
+| `TEXT_SKILL_PA_DRAKE_DESC` | 造成攻击力[255/380/520]%的物理伤害。 |
+| `TEXT_SKILL_PA_LUCY_DESC` | 造成攻击力[240/360/480]%的魔法伤害。 |
+| `TEXT_SKILL_PA_ROLAND_DESC` | 造成攻击力[235/350/280]%的物理伤害。以3链使用时，造成2次物理伤害。 |
+| `TEXT_SKILL_PA_ROW_ALEXANDER_DESC` | 造成攻击力[110/110/110]%的物理伤害[2/3/4]次。 |
+| `TEXT_SKILL_PA_ROW_ATHENA_DESC` | 造成攻击力[65/98/130]%的魔法伤害3次。 |
+| `TEXT_SKILL_PA_ROW_DRAKE_DESC` | 造成攻击力[205/305/390]%的物理伤害。 |
+| `TEXT_SKILL_PA_ROW_LUCY_DESC` | 造成攻击力[195/290/385]%的魔法伤害。 |
+| `TEXT_SKILL_PA_ROW_ROLAND_DESC` | 造成攻击力[190/280/225]%的物理伤害。以3链使用时，造成2次物理伤害。 |
+| `TEXT_SKILL_PA_ROW_THOR_DESC` | 造成攻击力[190/285/375]%的物理伤害。 |
+| `TEXT_SKILL_PA_ROW_V_DESC` | 造成攻击力[97/150/195]%的物理伤害2次。 |
+| `TEXT_SKILL_PA_THOR_DESC` | 造成攻击力[235/355/470]%的物理伤害。 |
+| `TEXT_SKILL_PA_V_DESC` | 造成攻击力[125/185/245]%的物理伤害2次。 |
+| `TEXT_SKILL_PR_HIMIKO_DESC` | 在生命值最低的队员位置设置治愈结界，按攻击力[30/44/59]%恢复范围内友军6次。 |
+| `TEXT_SKILL_PR_MARIA_DESC` | 召唤建筑物，8秒内以施法者生命力[4/6/8]%恢复周围友军7次。 |
+| `TEXT_SKILL_PR_MEW_DESC` | 召唤光芒，为生命值最低的队员恢复攻击力[170/250/335]%。 |
+| `TEXT_SKILL_PR_NIGHTINGALE_DESC` | 召唤光团，5秒内以攻击力[36/54/72]恢复队员5次。 |
+| `TEXT_SKILL_PR_NURSPY_DESC` | 召唤建筑物，5秒内以攻击力[22/32/43]%恢复周围友军9次。 |
+| `TEXT_SKILL_PR_ROW_DEFAULT_DESC` | 召唤光芒，为生命值最低的队员恢复攻击力[135/200/265]%。 |
+| `TEXT_SKILL_PR_ROW_HIMIKO_DESC` | 在生命值最低的队员位置设置治愈结界，按攻击力[24/36/47]%恢复范围内友军6次。 |
+| `TEXT_SKILL_PR_ROW_MARIA_DESC` | 召唤建筑物，10秒内以施法者攻击力[15/23/30]%恢复周围友军10次。 |
+| `TEXT_SKILL_PR_ROW_MEW_DESC` | 召唤光芒，为生命值最低的队员恢复攻击力[135/200/265]%。 |
+| `TEXT_SKILL_PR_ROW_NIGHTINGALE_DESC` | 召唤光团，5秒内以攻击力[29/54/72]恢复队员5次。 |
+| `TEXT_SKILL_PR_ROW_NURSPY_DESC` | 召唤建筑物，5秒内以攻击力[16/23/31]%恢复周围友军10次。 |
+| `TEXT_SKILL_PR_ROW_WOOPA_DESC` | 召唤图腾，在8秒内按攻击力[20/30/40]%恢复周围友军7次。 |
+| `TEXT_SKILL_PR_ROW_YEOWOODONG_DESC` | 以攻击力[155/230/305]%回复队伍成员。 |
+| `TEXT_SKILL_PR_WOOPA_DESC` | 召唤图腾，在8秒内按攻击力[25/37/50]%恢复周围友军7次。 |
+| `TEXT_SKILL_PR_YEOWOODONG_DESC` | 以攻击力[190/285/380]%回复队伍成员。 |
+| `TEXT_SKILL_WA_IZUNA_DESC` | 造成攻击力[48/71/95]%的物理伤害5次。 |
+| `TEXT_SKILL_WA_JOANOFARC_DESC` | 释放造成攻击力[215/320/425]%魔法伤害的剑气。 |
+| `TEXT_SKILL_WA_KAORI_DESC` | 造成攻击力[125/185/245]%的物理伤害2次。 |
+| `TEXT_SKILL_WA_LEON_DESC` | 召唤造成攻击力[220/325/435]%物理伤害的圣剑。 |
+| `TEXT_SKILL_WA_RANDGRID_DESC` | 对单一目标造成攻击力[250/375/495]%的物理伤害。 |
+| `TEXT_SKILL_WA_ROW_DEFAULT_DESC` | 使用造成攻击力[78/120/160]%物理伤害2次的剑术。 |
+| `TEXT_SKILL_WA_ROW_IZUNA_DESC` | 造成攻击力[38/57/76]%的物理伤害5次。 |
+| `TEXT_SKILL_WA_ROW_JOANOFARC_DESC` | 释放造成攻击力[170/255/340]%魔法伤害的剑气。 |
+| `TEXT_SKILL_WA_ROW_KAORI_DESC` | 造成攻击力[98/150/195]%的物理伤害2次。 |
+| `TEXT_SKILL_WA_ROW_LEON_DESC` | 召唤造成攻击力[175/260/345]%物理伤害的圣剑。 |
+| `TEXT_SKILL_WA_ROW_RANDGRID_DESC` | 对单一目标造成攻击力[200/300/400]%的物理伤害。 |
+| `TEXT_SKILL_WA_ROW_SUSANOO_DESC` | 使用造成攻击力[160/240/315]%物理伤害的剑术。 |
+| `TEXT_SKILL_WA_ROW_VIVIAN_DESC` | 召唤造成攻击力[175/260/345]%魔法伤害的魔剑。 |
+| `TEXT_SKILL_WA_SUSANOO_DESC` | 使用造成攻击力[200/300/395]%物理伤害的剑术。 |
+| `TEXT_SKILL_WA_VIVIAN_DESC` | 召唤造成攻击力[220/325/435]%魔法伤害的魔剑。 |
+| `TEXT_SKILL_WI_ALICE_DESC` | 召唤造成攻击力[205/305/405]%魔法伤害的方块卡片士兵。 |
+| `TEXT_SKILL_WI_ARCHON_DESC` | 召唤造成攻击力[215/320/425]%魔法伤害的闪电。 |
+| `TEXT_SKILL_WI_DOROTHY_DESC` | 使用造成攻击力[215/320/425]%魔法伤害的魔力光线。 |
+| `TEXT_SKILL_WI_KORIN_DESC` | 召唤[4/4/8]张造成攻击力[57/86/57]%固定伤害的符咒。 |
+| `TEXT_SKILL_WI_LILITH_DESC` | 召唤造成攻击力[43/64/47]%物理伤害的黑色荆棘[5/5/9]次。 |
+| `TEXT_SKILL_WI_RACHEL_DESC` | 召唤造成攻击力[29/44/58]%魔法伤害7次的蝙蝠群。 |
+| `TEXT_SKILL_WI_ROW_ARCHON_DESC` | 召唤造成攻击力[170/255/340]%魔法伤害的闪电。 |
+| `TEXT_SKILL_WI_ROW_DEFAULT_DESC` | 召唤4颗造成攻击力[42/63/84]%物理伤害的流星。 |
+| `TEXT_SKILL_WI_ROW_DOROTHY_DESC` | 使用造成攻击力[170/255/340]%魔法伤害的魔力光线。 |
+| `TEXT_SKILL_WI_ROW_KORIN_DESC` | 召唤[4/4/8]张造成攻击力[46/69/46]%魔法伤害的符咒。 |
+| `TEXT_SKILL_WI_ROW_LILITH_DESC` | 召唤造成攻击力[34/51/38]%物理伤害的黑色荆棘[5/5/9]次。 |
+| `TEXT_SKILL_WI_ROW_RACHEL_DESC` | 召唤造成攻击力[24/35/47]%魔法伤害7次的蝙蝠群。 |
+| `TEXT_SKILL_WI_ROW_SASQUATCH_DESC` | 召唤造成攻击力[34/51/67]%魔法伤害5次的暴风雪。 |
+| `TEXT_SKILL_WI_SASQUATCH_DESC` | 召唤造成攻击力[42/63/84]%魔法伤害5次的暴风雪。 |

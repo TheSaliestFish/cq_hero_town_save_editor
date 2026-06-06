@@ -1,0 +1,1375 @@
+{
+  "generated_at": "2026-06-06T19:48:17",
+  "game_root": "<GAME_ROOT>",
+  "files": [
+    {
+      "path": "CQ Hero Town_Data\\data.unity3d",
+      "size_mb": 62.722,
+      "object_counts": {
+        "MonoBehaviour": 8429,
+        "Sprite": 6220,
+        "GameObject": 5054,
+        "MonoScript": 3728,
+        "RectTransform": 2816,
+        "Transform": 2238,
+        "CanvasRenderer": 1672,
+        "ParticleSystem": 1153,
+        "ParticleSystemRenderer": 1153,
+        "Texture2D": 544,
+        "SpriteRenderer": 376,
+        "Material": 265,
+        "Animator": 250,
+        "Shader": 229,
+        "AnimationClip": 105,
+        "AudioClip": 104,
+        "BoxCollider2D": 103,
+        "Rigidbody2D": 91,
+        "CanvasGroup": 56,
+        "AnimatorController": 53,
+        "Canvas": 36,
+        "TextAsset": 27,
+        "SortingGroup": 19,
+        "SpriteAtlas": 17,
+        "SpriteMask": 15,
+        "Tilemap": 9,
+        "TilemapRenderer": 9,
+        "Font": 7,
+        "TilemapCollider2D": 6,
+        "AudioMixerGroupController": 5,
+        "Camera": 5,
+        "Mesh": 5,
+        "AudioSource": 4,
+        "ParticleSystemForceField": 3,
+        "PreloadData": 3,
+        "AudioListener": 2,
+        "BoxCollider": 2,
+        "Grid": 2,
+        "LightmapSettings": 2,
+        "NavMeshSettings": 2,
+        "RenderSettings": 2,
+        "Animation": 1,
+        "AudioManager": 1,
+        "AudioMixerController": 1,
+        "AudioMixerSnapshotController": 1,
+        "BuildSettings": 1,
+        "ComputeShader": 1,
+        "Cubemap": 1,
+        "DelayedCallManager": 1,
+        "GraphicsSettings": 1,
+        "InputManager": 1,
+        "MonoManager": 1,
+        "NavMeshProjectSettings": 1,
+        "Physics2DSettings": 1,
+        "PhysicsManager": 1,
+        "PlayerSettings": 1,
+        "QualitySettings": 1,
+        "RenderTexture": 1,
+        "ResourceManager": 1,
+        "RuntimeInitializeOnLoadManager": 1,
+        "ScriptMapper": 1,
+        "ShaderVariantCollection": 1,
+        "SkinnedMeshRenderer": 1,
+        "StreamingManager": 1,
+        "TagManager": 1,
+        "TimeManager": 1,
+        "Unknown (655991488)": 1,
+        "VFXManager": 1
+      },
+      "sample_names": {
+        "Animation": [],
+        "AnimationClip": [
+          "Btn_Off",
+          "Btn_On",
+          "TutorialRect",
+          "ui@Jumping",
+          "Loading_leon",
+          "BossFlag",
+          "BuildingClickFocus",
+          "FieldItem@End",
+          "FieldItem@Loop",
+          "FieldItem@Start",
+          "Hud@AddTextAnimation",
+          "ui@SquareSlot_Off",
+          "ui@SquareSlot_On",
+          "ui@UpgradeUpArrow",
+          "ui@challengeButton",
+          "ARENA_BATTLE_End",
+          "ARENA_BATTLE_Loop",
+          "ARENA_BATTLE_Start",
+          "OrchardTreeBuilding",
+          "Carriage_01_Going",
+          "Carriage_01_Idle",
+          "Carriage_01_Summon",
+          "Carriage_01_Walk",
+          "FX_Ar_0_Skill_EnergeArrowBig_Projectile_End",
+          "FX_Ar_0_Skill_EnergeArrowBig_Projectile_Loop",
+          "FX_Ar_0_Skill_EnergeArrowBig_Projectile_Start",
+          "FX_Ar_0_Skill_EnergeArrow_Projectile_End",
+          "FX_Ar_0_Skill_EnergeArrow_Projectile_Loop",
+          "FX_Ar_Atalante_Passive_Fairy_Buff_End",
+          "FX_Ar_Atalante_Passive_Fairy_Buff_Loop",
+          "FX_Ar_Atalante_Passive_Fairy_Buff_Start",
+          "FX_Ar_Atalante_Passive_Fairy_Idle",
+          "FX_Ar_Atalante_Skill_0_Arrow_Projectile_End",
+          "FX_Ar_Atalante_Skill_0_Arrow_Projectile_Loop",
+          "FX_Ar_Kaguya_SakuraArrow_Projectile_End",
+          "FX_Ar_Kaguya_SakuraArrow_Projectile_Loop",
+          "FX_Ar_Kaguya_SakuraArrow_Projectile_Start",
+          "FX_Ar_Kaguya_Passive_SakuraTree_Boundary_End",
+          "FX_Ar_Kaguya_Passive_SakuraTree_Boundary_Loop",
+          "FX_Ar_Kaguya_Passive_SakuraTree_Boundary_Start"
+        ],
+        "Animator": [],
+        "AnimatorController": [
+          "ToggleBtn",
+          "TutorialRect",
+          "ui@BtnDimed",
+          "ui@Jumping",
+          "Image",
+          "AddEffectText",
+          "BossFlag_01",
+          "Btn_Black_Boss",
+          "DropItemBase",
+          "TutorialArrowDown",
+          "ui@SquareSlotDimed",
+          "ui@UpgradeUpArrow",
+          "ARENA_BATTLE",
+          "OrchardTreeBuilding",
+          "Carriage_01",
+          "FX_Ar_0_Skill_EnergeArrowBig_Projectile",
+          "FX_Ar_0_Skill_EnergeArrow_Projectile",
+          "FX_Ar_Atalante_Passive_Fairy_Buff",
+          "FX_Ar_Atalante_Passive_Fairy_Idle",
+          "FX_Ar_Atalante_Skill_0_Arrow_Projectile",
+          "FX_Ar_Kaguya_SakuraArrow_Projectile",
+          "FX_Ar_Kaguya_Passive_SakuraTree_Boundary",
+          "FX_Ar_Sigruna_Skill_2_3Ch_HomingArrow_Projectile",
+          "FX_Common_AtkUp_Buff",
+          "FX_Common_CriticalUp_Buff",
+          "FX_Common_Shield_00_Buff",
+          "FX_Hu_02_01_Skill_1_ExplosionShot_Projectile",
+          "FX_Hu_No9_Passive_Devil_Buff",
+          "FX_Hu_Scarlet_Skill_1_Barrel_Cast",
+          "FX_Hu_Scarlet_Skill_1_Barrel_Projectile",
+          "FX_Hu_Spyro_Skill_0_Cyrene_Cast",
+          "FX_Pa_Athena_Passive_RuneShield_Buff",
+          "FX_Pa_Athena_Passive_RuneShield_Buff_RingRotate",
+          "FX_Pa_Roland_Skill_2_ShieldGroundAtk_Cast",
+          "FX_Pr_0_attack_HolyBolt_Projectile",
+          "FX_Pr_HealTotem_Boundary",
+          "FX_Sandworm_Breath_Cast",
+          "FX_Sandworm_Breath_Boundary",
+          "FX_Wa_JoanOfArc_Passive_Shield_Buff",
+          "FX_Wa_JoanOfArc_Skill_1_SwordWave_Projectile"
+        ],
+        "AudioClip": [
+          "sfx_building_portal",
+          "bgm_topdealer_thema",
+          "bgm_battle_thema_01",
+          "sfx_building_place",
+          "cha_die",
+          "sfx_building_fame",
+          "sfx_btn_eat",
+          "tick",
+          "sfx_drill",
+          "sfx_building_flags",
+          "sfx_sell_small",
+          "sfx_building_tent",
+          "sfx_btn_move",
+          "sfx_building_smithy",
+          "sfx_hammer",
+          "sfx_btn_pvp",
+          "sfx_building_construct",
+          "sfx_building_arena",
+          "Library",
+          "sfx_btn_plant (mp3cut.net)",
+          "sfx_btn_forge",
+          "sfx_sell_big",
+          "sfx_btn_tree",
+          "BGM_TOPDEALER_BATTLE_THEMA_LOOP_join",
+          "sfx_stage",
+          "Town",
+          "sfx_building_orchard",
+          "sfx_building_church",
+          "sfx_building_bakery",
+          "sfx_building_institute",
+          "sfx_equip",
+          "sfx_btn_recruit",
+          "click",
+          "bgm_battle_thema_intro",
+          "sfx_btn_shop",
+          "sfx_revive",
+          "SFX_HitSplash",
+          "SFX_HitMagic",
+          "bgm_boss_1_victory",
+          "SFX_Explosion"
+        ],
+        "AudioListener": [],
+        "AudioManager": [],
+        "AudioMixerController": [
+          "MasterMixer"
+        ],
+        "AudioMixerGroupController": [
+          "BGM FIX",
+          "SFX",
+          "BGM",
+          "Master",
+          "SFX FIX"
+        ],
+        "AudioMixerSnapshotController": [
+          "Snapshot"
+        ],
+        "AudioSource": [],
+        "BoxCollider": [],
+        "BoxCollider2D": [],
+        "BuildSettings": [],
+        "Camera": [],
+        "Canvas": [],
+        "CanvasGroup": [],
+        "CanvasRenderer": [],
+        "ComputeShader": [
+          "ProbeVolumeSamplingDebugPositionNormal"
+        ],
+        "Cubemap": [
+          "Default-Skybox-Cubemap"
+        ],
+        "DelayedCallManager": [],
+        "Font": [
+          "Orbitron Bold",
+          "Orbitron Light",
+          "SourceCodePro-Regular",
+          "PerfectDOSVGA437",
+          "Orbitron Black",
+          "Orbitron Medium",
+          "LiberationSans"
+        ],
+        "GameObject": [
+          "BG",
+          "Animator",
+          "Btn_Red_Txt",
+          "SettingSlot (5)",
+          "Image",
+          "Stepper",
+          "BG",
+          "Tmp_DropShadow",
+          "SettingSlot (1)",
+          "Base_Tmp",
+          "TutorialFocus_Button",
+          "Item Background",
+          "Rect",
+          "Layout",
+          "Handle",
+          "State_On",
+          "Btn_Brown_Left",
+          "BG",
+          "Stepper",
+          "State_Off",
+          "Tmp_Outline",
+          "Image",
+          "Image",
+          "Panel_05",
+          "Base_Tmp",
+          "Base_RedDot",
+          "Template",
+          "Layout",
+          "Image",
+          "Checkmark",
+          "SettingSlot (4)",
+          "State_Off",
+          "State_On",
+          "BG",
+          "Text",
+          "Panel_05",
+          "Item Checkmark",
+          "BG",
+          "State_On",
+          "Image"
+        ],
+        "GraphicsSettings": [],
+        "Grid": [],
+        "InputManager": [],
+        "LightmapSettings": [],
+        "Material": [
+          "Sprites-Default",
+          "RD CHULAJARUEK Atlas Material",
+          "Unifont9 SDF SC Material",
+          "Galmuri9 SDF JP Material",
+          "fx_WaterFoam_Border",
+          "fx_WaterFoam_DD",
+          "FX_Tilemap_Water_Deform",
+          "fx_Star_Flare_00",
+          "Mtl_NoiseSprite_Cloud",
+          "Mtl_Sprite_AlphaWipe",
+          "Mtl_Galaxy",
+          "Mtl_GodLight",
+          "Mtl_HorizonSky",
+          "Mtl_ParallaxBackground",
+          "Mtl_ParallaxSky_Multiple_Dithered",
+          "Mtl_RoughCloud",
+          "Mtl_SkyCloud",
+          "Mtl_Space_Dithered",
+          "Mtl_Stars",
+          "Mtl_Wind",
+          "Mtl_ParallaxSky_1",
+          "Mtl_ParallaxSky_1_Sub",
+          "Mtl_ParallaxSky_2",
+          "Mtl_ParallaxSky_2_Sub",
+          "Mtl_ParallaxSky_3",
+          "Additive",
+          "Mtl_WaterReflection",
+          "Sprite-Lit-Default",
+          "Galmuri9 SDK KR Material",
+          "CAT_Add",
+          "fx_Energe_Orb_00_HSV_Purple",
+          "fx_Energe_Orb_00_HSV_Red",
+          "fx_Icon_coin_Detail_4x1_01",
+          "fx_Portal_Deform_Di_Edge_Purple_p64",
+          "fx_Portal_Deform_Di_Edge_Red_p64",
+          "fx_dust_smoke",
+          "fx_portal_Dungeon",
+          "fx_portal_pvp",
+          "fx_wizard_blackhole_3",
+          "vfx_Icon_ticket_01"
+        ],
+        "Mesh": [
+          "vfx_WaterSplashCylinder",
+          "msh_Hurricane_00",
+          "polySurface4",
+          "msh_RingHalf02_uvH",
+          "vfx_msh_WindHalfSphereLong00"
+        ],
+        "MonoBehaviour": [
+          "DoTDamage_3",
+          "Knockback_6",
+          "Stun_2",
+          "DoTDamage_4",
+          "Knockback_2",
+          "Stun_2",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_",
+          "SR_"
+        ],
+        "MonoManager": [],
+        "MonoScript": [
+          "DeHierarchyComponent",
+          "ABSAnimationComponent",
+          "DOTweenComponent",
+          "DOTweenPath",
+          "Common",
+          "BinaryDataProvider",
+          "DebugUIHandlerIndirectToggle",
+          "ParsingErrors",
+          "LocalizedAssetDatabase",
+          "GetCurrentHapticStateCommand",
+          "EveryUpdate",
+          "ObscuredFloat",
+          "EffectInterfaces",
+          "LayoutRebuilder",
+          "LocalizeTextureEvent",
+          "CloningContext",
+          "SegmentedJsonSaveDataProvider",
+          "ValueInput",
+          "MotionVectors",
+          "IApplicationVariableUnit",
+          "Message",
+          "UIParticleAttractor",
+          "Vector3DotProduct",
+          "UnityWebRequestException",
+          "InputActionAssetIconLoader",
+          "InputSystemUIInputModule",
+          "DebugOverlay",
+          "UnityOnBecameVisibleMessageListener",
+          "ObscuredByte.API",
+          "ColorSampler",
+          "AsyncLazy",
+          "AnimationPreviewUtilities",
+          "isteamremotestorage",
+          "Create",
+          "PositionAsUV1",
+          "UIWeaponSlot",
+          "ActionMapsView",
+          "UIImageCrop",
+          "GetStateGraph",
+          "GreaterThanHandler"
+        ],
+        "NavMeshProjectSettings": [],
+        "NavMeshSettings": [],
+        "ParticleSystem": [],
+        "ParticleSystemForceField": [],
+        "ParticleSystemRenderer": [],
+        "Physics2DSettings": [],
+        "PhysicsManager": [],
+        "PlayerSettings": [],
+        "PreloadData": [],
+        "QualitySettings": [],
+        "RectTransform": [],
+        "RenderSettings": [],
+        "RenderTexture": [
+          "GameView"
+        ],
+        "ResourceManager": [],
+        "Rigidbody2D": [],
+        "RuntimeInitializeOnLoadManager": [],
+        "ScriptMapper": [],
+        "Shader": [],
+        "ShaderVariantCollection": [
+          "ShaderVariants"
+        ],
+        "SkinnedMeshRenderer": [],
+        "SortingGroup": [],
+        "Sprite": [
+          "Img_Wind_0",
+          "Img_Wind_2",
+          "Img_Cloud_Test_2",
+          "Img_Cloud_Test_5",
+          "Img_Wind_5",
+          "Img_Cloud_Test_7",
+          "btn_brown_01",
+          "img_title_logo",
+          "img_tutorial_rect",
+          "btn_green_01_disable",
+          "loading_sprite_4",
+          "tile_01_bottom",
+          "img_title_gradient",
+          "panel_01",
+          "bg_base",
+          "btn_black_click",
+          "btn_red_01",
+          "loading_sprite_3",
+          "icon_battle",
+          "box_title",
+          "btn_green_01",
+          "icon_check",
+          "box_r2",
+          "bg_sky_base",
+          "btn_brown_01_click",
+          "btn_green_01_click",
+          "arrow_01",
+          "btn_red_01_click",
+          "deco_01",
+          "box_r0",
+          "panel_02",
+          "tile_00_bottom",
+          "line_r2",
+          "box_text",
+          "line_r1",
+          "box_disable",
+          "btn_black",
+          "btn_close_L_click",
+          "line_emboss",
+          "img_reddot"
+        ],
+        "SpriteAtlas": [
+          "ItemAtlas",
+          "ClassIcon",
+          "PortraitAtlas",
+          "UserSkillAtlas",
+          "TreeAtlas",
+          "UIAtlas",
+          "Atlas_Char",
+          "TraitIcons",
+          "WeaponAtlas",
+          "BreadAtlas",
+          "FaceAtlas",
+          "TreeFaceAtlas",
+          "FrameAtlas",
+          "SkillAtlas",
+          "MonsterFaceAtlas",
+          "BuildingAtlas",
+          "Atlas_Common"
+        ],
+        "SpriteMask": [],
+        "SpriteRenderer": [],
+        "StreamingManager": [],
+        "TagManager": [],
+        "TextAsset": [
+          "Tree",
+          "ShopItem",
+          "Text",
+          "Skill",
+          "Quest",
+          "Monster",
+          "Item",
+          "Weapon",
+          "CharacterParts",
+          "PerformanceTestRunSettings",
+          "NPC",
+          "Forge",
+          "Seed",
+          "Trait",
+          "Level",
+          "Shop",
+          "CharacterStat",
+          "Building",
+          "Character",
+          "Stage",
+          "LineBreaking Leading Characters",
+          "CharacterVisual",
+          "Drop",
+          "Chocola",
+          "CharacterFame",
+          "PerformanceTestRunInfo",
+          "LineBreaking Following Characters"
+        ],
+        "Texture2D": [
+          "Splash Screen Unity Logo",
+          "LDR_LLL1_9",
+          "Medium01",
+          "LDR_LLL1_23",
+          "LDR_LLL1_2",
+          "LDR_LLL1_17",
+          "LDR_LLL1_31",
+          "LDR_LLL1_25",
+          "DebugFont",
+          "LDR_LLL1_4",
+          "LDR_LLL1_6",
+          "LDR_LLL1_14",
+          "LDR_LLL1_15",
+          "Medium05",
+          "SearchTex",
+          "FalloffLookupTexture",
+          "Large02",
+          "Thin01",
+          "LDR_LLL1_3",
+          "LDR_LLL1_0",
+          "LDR_LLL1_30",
+          "LDR_LLL1_10",
+          "Medium03",
+          "LDR_LLL1_16",
+          "LDR_LLL1_24",
+          "Medium06",
+          "Medium04",
+          "LDR_LLL1_12",
+          "LDR_LLL1_7",
+          "LDR_LLL1_27",
+          "LDR_LLL1_20",
+          "LDR_LLL1_26",
+          "AreaTex",
+          "LDR_LLL1_18",
+          "LDR_LLL1_19",
+          "LDR_LLL1_1",
+          "LDR_LLL1_13",
+          "LDR_LLL1_21",
+          "Thin02",
+          "LDR_LLL1_0"
+        ],
+        "Tilemap": [],
+        "TilemapCollider2D": [],
+        "TilemapRenderer": [],
+        "TimeManager": [],
+        "Transform": [],
+        "Unknown (655991488)": [],
+        "VFXManager": []
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\594a6bba48654cb4919cc857f3757cf1_monoscripts_a47ff11a909e997d5db7b989685f6027.bundle",
+      "size_mb": 0.01,
+      "object_counts": {
+        "MonoScript": 174,
+        "AssetBundle": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "594a6bba48654cb4919cc857f3757cf1_monoscripts.bundle"
+        ],
+        "MonoScript": [
+          "BuildingOutlineToggle",
+          "UIEffect",
+          "UIBridgeExtensionFuncPopup",
+          "LayoutElement",
+          "SummonCarriage",
+          "UIClickForwarder",
+          "OutlineFilter",
+          "UIWeaponInvenFuncPopUp",
+          "UIFieldUnitInfoPopup",
+          "Slider",
+          "UIHeroHpSlot",
+          "UILibraryMenuPopup",
+          "GridLayoutGroup",
+          "UIItemSlot",
+          "UIRewardSlot",
+          "UIChocolabotCardPopup",
+          "UIWeaponAutoSellSettingFuncPopup",
+          "UISmithyShopFuncPopup",
+          "FlowLayoutGroup",
+          "UIPvpRecordSlot",
+          "UIPvpRewardPopup",
+          "UIBarBase",
+          "UICompatLayoutElement",
+          "UIBridgePopup",
+          "UIActionButton",
+          "UIParticle",
+          "ParticleSetupTool",
+          "UIPvpSlot",
+          "GlowFilter",
+          "Scrollbar",
+          "Locale",
+          "UILongTermToastMessage",
+          "VerticalLayoutGroup",
+          "Button",
+          "InfoPopUpNpc",
+          "SpriteOutlineDrawer",
+          "UIHeroSlot",
+          "UIChocolabotCaloriePopup",
+          "SpritePivotCentering",
+          "UIMonsterPortrait"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\594a6bba48654cb4919cc857f3757cf1_unitybuiltinassets_f5a375cdf6e5c2d699d3704e25945edc.bundle",
+      "size_mb": 0.019,
+      "object_counts": {
+        "Shader": 2,
+        "AssetBundle": 1,
+        "Material": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "594a6bba48654cb4919cc857f3757cf1_unitybuiltinassets.bundle"
+        ],
+        "Material": [
+          "Sprites-Default"
+        ],
+        "Shader": []
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_455341cde1a32800b7f58e7647d9a120.bundle",
+      "size_mb": 61.007,
+      "object_counts": {
+        "GameObject": 51768,
+        "Transform": 34324,
+        "MonoBehaviour": 25360,
+        "RectTransform": 17444,
+        "CanvasRenderer": 12265,
+        "ParticleSystem": 9899,
+        "ParticleSystemRenderer": 9899,
+        "SpriteRenderer": 9685,
+        "Sprite": 6115,
+        "Animator": 2516,
+        "SortingGroup": 742,
+        "BoxCollider2D": 528,
+        "CanvasGroup": 510,
+        "Canvas": 480,
+        "AnimationClip": 408,
+        "Texture2D": 389,
+        "AnimatorOverrideController": 101,
+        "AnimatorController": 47,
+        "Material": 37,
+        "SpriteAtlas": 13,
+        "Shader": 11,
+        "SpriteMask": 4,
+        "AssetBundle": 1,
+        "AudioClip": 1
+      },
+      "sample_names": {
+        "AnimationClip": [
+          "Chocolat_01_Event_0",
+          "Wa_Vivian_Skill_1",
+          "Starfish_0_Blank",
+          "Basilisk_0_Attack",
+          "Starfish_0_Skill_0",
+          "Guide_Normal_1_Start",
+          "Carriage_01_Summon",
+          "Starfish_0_Run",
+          "Ar_0_Death",
+          "Ar_0_Idle",
+          "Pa_0_Skill_1",
+          "Kraken_0_Idle",
+          "Dragon_0_Skill_0",
+          "Sister_Sera_01_Drag",
+          "Fire_0_Death",
+          "Hu_0_Idle",
+          "Ferguroid_01_Emote_Salute",
+          "Pa_Roland_Skill_0",
+          "Hellad_01_Event_0",
+          "Guide_Hall_Loop",
+          "Wi_01_01_Skill_0",
+          "Wi_0_Attack",
+          "Guide_Hall_End",
+          "Fergus_01_Event_1",
+          "Fire_0_Run",
+          "Ogre_0_Death",
+          "Slime_0_Walk",
+          "Btn_On",
+          "SeaDevil_0_Blank",
+          "SeaDevil_0_Run",
+          "BAKERY_1_Build",
+          "Pr_Maria_Skill_0",
+          "Sandworm_0_Blank",
+          "Lednas_01_Event_1",
+          "Hu_0_Blank",
+          "SeaDevil_0_Death",
+          "Chocolat_01_Idle",
+          "Wolf_0_Death",
+          "Wa_Susanoo_Skill_0",
+          "Wi_0_Orchard_Idle"
+        ],
+        "Animator": [],
+        "AnimatorController": [
+          "UnitModelBase",
+          "INSTITUTE_Build",
+          "Longterm_ToastMessage",
+          "BAKERY_2_Build",
+          "TutorialRect",
+          "ToggleBtn",
+          "Sister_Sera_01",
+          "Fergus_01",
+          "ArenaFlag_01",
+          "DECO_FOUNTAIN2_1",
+          "Chocolat_01",
+          "Lednas_01",
+          "ui@Pointing",
+          "Ferguroid_01",
+          "INSTITUTE",
+          "SMITHY_2_Build",
+          "TutorialArrowDown",
+          "BARRACK_3_Build",
+          "ui@Victory",
+          "TOWNHALL_3_Build",
+          "DECO_FOUNTAIN1_1",
+          "ui@BtnDimed",
+          "Guide_Normal_2",
+          "FunctionPopUp_Challenge",
+          "Carriage_01",
+          "ui@SquareSlotDimed",
+          "TOWNHALL_5_Build",
+          "SMITHY_1_Build",
+          "Popo_01",
+          "SMITHY_3_Build",
+          "BAKERY_3_Build",
+          "ORCHARD_MAIN_1_Build",
+          "BAKERY_1_Build",
+          "Guide_Hall",
+          "Flag_01",
+          "Hellad_01",
+          "VFX_Sister_BossEnd",
+          "BARRACK_1_Build",
+          "ui@Jumping",
+          "ui@ResultHero"
+        ],
+        "AnimatorOverrideController": [
+          "Pr_Yeowoodong",
+          "Hu_Default_Dartagnan",
+          "Pr_Default_Nurspy",
+          "Ar_Default_Sigruna",
+          "Goblin_0",
+          "Ar_Default_Atalante",
+          "Seajelly_0",
+          "Treeant_0",
+          "Wi_Sasquatch",
+          "Hu_Crow",
+          "Wa_Susanoo",
+          "Pa_V",
+          "Entrobot_01",
+          "Ar_Gon",
+          "Ar_Default_Gon",
+          "Pa_0",
+          "Pa_Default_Athena",
+          "Pa_Default_Roland",
+          "Pa_Default",
+          "Pa_Roland",
+          "Hu_Scarlet",
+          "Wi_Korin",
+          "Hu_Maxi",
+          "Pa_Drake",
+          "Pr_Woopa",
+          "Pa_Luci",
+          "Ar_Default_R",
+          "Kraken_0",
+          "Wa_JoanOfArc",
+          "Ar_R",
+          "Pr_Maria",
+          "Ar_Atalante",
+          "Fiire_0",
+          "Hu_Default_No9",
+          "Wa_Default_Leon",
+          "Mermaid_0",
+          "Ar_Default_Kaguya",
+          "Wa_0",
+          "Mummy_0",
+          "Ar_Hanzo"
+        ],
+        "AssetBundle": [
+          "511f4f44b5838780e742808aa7c5dea4.bundle"
+        ],
+        "AudioClip": [
+          "cha_die"
+        ],
+        "BoxCollider2D": [],
+        "Canvas": [],
+        "CanvasGroup": [],
+        "CanvasRenderer": [],
+        "GameObject": [
+          "Image",
+          "Base_Tmp",
+          "Animator",
+          "Shadow",
+          "LightBeam_Alp",
+          "Base_Tmp",
+          "PORTAL_4",
+          "Mask",
+          "Image",
+          "BG",
+          "Image",
+          "Image",
+          "Dust",
+          "Happy",
+          "Layout",
+          "Blank",
+          "BigGroup",
+          "Frame_White",
+          "Flip",
+          "BG",
+          "Image",
+          "Fill",
+          "Layout H",
+          "Image",
+          "Eye_Glow_width",
+          "Tail",
+          "FX Offset : Blank",
+          "Rect",
+          "Eye_Glow_width",
+          "Image",
+          "Line",
+          "Pivot",
+          "Base_Tmp",
+          "Content",
+          "Mask",
+          "Weapon_0",
+          "Frame_White",
+          "Frame_White",
+          "Pivot",
+          "Fill"
+        ],
+        "Material": [
+          "fx_circle_Smooth_Add",
+          "fx_dust_smoke_S2x2_02_Di",
+          "SpriteMask-Default",
+          "fx_guardian_upgrade_Beam_2",
+          "Sprite-Lit-Default",
+          "fx_circle",
+          "Mtl_FillSprite_Flag",
+          "fx_dust_sprite2",
+          "fx_Light_02_Alp",
+          "fx_circle_add",
+          "Unifont9 SDF SC Material",
+          "fx_UpLight_vertical_rectangle_Smooth_Alp",
+          "fx_block_circle_02_m",
+          "Galmuri9 SDF JP Material",
+          "hit_pt",
+          "fx_purify",
+          "CAT_Add",
+          "Mtl_NoiseSprite_Voronoi",
+          "fx_circle_alp_Di_AC",
+          "Sprite-Lit-Default",
+          "RD CHULAJARUEK Atlas Material",
+          "fx_Empty_Portal_Deform_Di_p64",
+          "fx_Smoke_sp_Di_px50_Add",
+          "Mtl_FillSprite_BattleFlag",
+          "fx_Star_Flare_00",
+          "fx_priest_angel_feather_3",
+          "fx_bg_war",
+          "hit_pt_Rch",
+          "fx_Empty_Portal_Deform_p64",
+          "Sprite-Unlit-Default",
+          "fx_Smoke_sp_Di_px50",
+          "fx_Light_02",
+          "fx_guardian_upgrade_Beam",
+          "Galmuri9 SDK KR Material",
+          "fx_angel_revive",
+          "fx_Electric_S2x2_00_Di_HueYellow",
+          "fx_dust_smoke"
+        ],
+        "MonoBehaviour": [
+          "Unifont9 SDF SC",
+          "Galmuri9 SDF JP",
+          "Galmuri9 SDK KR",
+          "RD CHULAJARUEK SDF"
+        ],
+        "ParticleSystem": [],
+        "ParticleSystemRenderer": [],
+        "RectTransform": [],
+        "Shader": [],
+        "SortingGroup": [],
+        "Sprite": [
+          "Pa_02_04_Face_Attack",
+          "Hu_Maxi_6_Leg_R",
+          "Pr_Nurspy_6_Head_0_1",
+          "Pr_Nurspy_6",
+          "House_bread_RoofB",
+          "House_orchard_House_Roof_B",
+          "Wa_02_11_Body",
+          "Pr_Maria_4_Face_Happy",
+          "Pa_03_14_Hand_L",
+          "Hu_01_02_Head_0_1",
+          "Mon_Ogre_01_Leg_R",
+          "Pa_03_03_Face_Normal",
+          "Pr_02_01_Leg_L",
+          "Wi_01_04_Hand_R",
+          "Wi_02_02_Body",
+          "Sister_Prestina_1_Face_Normal",
+          "Wi_Lilith_5_Leg_L",
+          "Wi_Lilith_5_Face_Eye",
+          "Mom_Lizardman_H_Leg_L",
+          "Wi_03_10_Body",
+          "bread_fugus",
+          "Hu_03_10_Face_Attack",
+          "Npc_Popo_Face_Normal",
+          "Hu_Maxi_6_Face_Blank",
+          "or_5_1",
+          "btn_red_01_click",
+          "Wi_Lilith_4_Head_0_1",
+          "bread_military_03",
+          "Wi_03_11",
+          "Wa_03_05_Head_0_1",
+          "Pa_01_07_Head_0_1",
+          "Wp_Pa_Neulsolgil_4",
+          "Mon_Goblin_02_Head_0_1",
+          "Mon_Wolf_H_Head_0_1",
+          "Wi_01_04",
+          "Wi_03_06_Face_Blank",
+          "Ar_02_04_Face_Attack",
+          "Ar_02_11_Head_0_1",
+          "Wa_02_04_Leg_L",
+          "Mon_Wolf_Blue_Hand_L"
+        ],
+        "SpriteAtlas": [
+          "ClassIcon",
+          "FaceAtlas",
+          "MonsterFaceAtlas",
+          "ItemAtlas",
+          "PortraitAtlas",
+          "SkillAtlas",
+          "Atlas_Common",
+          "TreeFaceAtlas",
+          "BuildingAtlas",
+          "Atlas_Char",
+          "WeaponAtlas",
+          "BreadAtlas",
+          "FrameAtlas"
+        ],
+        "SpriteMask": [],
+        "SpriteRenderer": [],
+        "Texture2D": [
+          "fx_priest_angel",
+          "House_church_02",
+          "box_disable",
+          "deco_flower4_1",
+          "deco_wall1_1",
+          "Galmuri9 SDF JP Atlas",
+          "icon_planting",
+          "House_hero_02",
+          "line_r2",
+          "House_hero_03_Parts",
+          "icon_monster",
+          "House_church_01",
+          "box_r2",
+          "icon_battle",
+          "icon_atk",
+          "btn_red_01",
+          "icon_friendship",
+          "badge_leader_L",
+          "House_hero_01_Parts",
+          "box_r0",
+          "deco_corner_01",
+          "btn_green_01",
+          "icon_anvil",
+          "Fountain_1_4",
+          "deco_bush_1",
+          "icon_atkspd",
+          "fx_Light_02",
+          "ui_bg_stage_card_friendlypvp",
+          "icon_changehero_s",
+          "deco_statue_sigrun_1",
+          "icon_food",
+          "bg_pvpflag_02",
+          "FontIcon",
+          "deco_strawbale_1",
+          "fx_White_Box_64",
+          "icon_exp",
+          "House_hero_02_Parts",
+          "ui_ingame_picture_frame_02",
+          "box_r1",
+          "deco_warrior_statue_1"
+        ],
+        "Transform": []
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-asset-tables-chinese(simplified)(zh)_assets_all.bundle",
+      "size_mb": 0.002,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "4ae385db54b7c053986b79104d27707f.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextImage_zh"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-asset-tables-chinese(traditional)(zh-tw)_assets_all.bundle",
+      "size_mb": 0.002,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "b8fd858ef5e538f151fbf2d228fee051.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextImage_zh-TW"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-asset-tables-english(en)_assets_all.bundle",
+      "size_mb": 0.002,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "05038d1b211443782f870a6eb1eb2a41.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextImage_en"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-asset-tables-japanese(ja)_assets_all.bundle",
+      "size_mb": 0.002,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "3ff289b4756331822d1a3c5a5a5183c5.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextImage_ja"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-asset-tables-korean(ko)_assets_all.bundle",
+      "size_mb": 0.002,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "0f48c4aa2463d36a32ba27ecf59d133d.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextImage_ko"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-assets-shared_assets_all.bundle",
+      "size_mb": 0.032,
+      "object_counts": {
+        "MonoBehaviour": 2,
+        "AssetBundle": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "5cf18c8d84310bdfa397370b8ca4230e.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString Shared Data",
+          "TextImage Shared Data"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-locales_assets_all.bundle",
+      "size_mb": 0.003,
+      "object_counts": {
+        "MonoBehaviour": 11,
+        "AssetBundle": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "44cf68324d5012d95cc51e9a91750c7e.bundle"
+        ],
+        "MonoBehaviour": [
+          "Spanish (es)",
+          "Portuguese (Brazil) (pt-BR)",
+          "Russian (ru)",
+          "Korean (ko)",
+          "English (en)",
+          "German (de)",
+          "Thai (th)",
+          "Chinese (Simplified) (zh)",
+          "French (fr)",
+          "Japanese (ja)",
+          "Chinese (Traditional) (zh-TW)"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-chinese(simplified)(zh)_assets_all.bundle",
+      "size_mb": 0.081,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "445315fbd675fd27b9266d651ca6b0a6.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_zh"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-chinese(traditional)(zh-tw)_assets_all.bundle",
+      "size_mb": 0.094,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "5125820a11706b5f99696f89253860aa.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_zh-TW"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-english(en)_assets_all.bundle",
+      "size_mb": 0.081,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "a3f52d9a24f4f7e6dd81609c4e88af7e.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_en"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-french(fr)_assets_all.bundle",
+      "size_mb": 0.084,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "13e97957188b054e3f4dcafadd6df849.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_fr"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-german(de)_assets_all.bundle",
+      "size_mb": 0.085,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "ed8319d4eb1fe3b479455fecb8669cd6.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_de"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-japanese(ja)_assets_all.bundle",
+      "size_mb": 0.084,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "25f7167d297a2d7433eb561557d54d4e.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_ja"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-korean(ko)_assets_all.bundle",
+      "size_mb": 0.086,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "412b83624d409ee303bb26d24362acc1.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_ko"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-portuguese(brazil)(pt-br)_assets_all.bundle",
+      "size_mb": 0.081,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "118afbbfa672f95bba159856d4ffdd63.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_pt-BR"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-russian(ru)_assets_all_5649e94f5d9165e242d985913127a997.bundle",
+      "size_mb": 0.093,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "d9a9e00175149a968040bf70d24ae258.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_ru"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-spanish(es)_assets_all.bundle",
+      "size_mb": 0.082,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "bf545d827998e17200c213071c572f96.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_es"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-thai(th)_assets_all.bundle",
+      "size_mb": 0.089,
+      "object_counts": {
+        "AssetBundle": 1,
+        "MonoBehaviour": 1
+      },
+      "sample_names": {
+        "AssetBundle": [
+          "ca358b4bcdcb79f8cc4da127ae917528.bundle"
+        ],
+        "MonoBehaviour": [
+          "TextString_th"
+        ]
+      },
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\resources.resource",
+      "size_mb": 29.353,
+      "object_counts": {},
+      "sample_names": {},
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\sharedassets0.resource",
+      "size_mb": 8.878,
+      "object_counts": {},
+      "sample_names": {},
+      "load_error": null
+    },
+    {
+      "path": "CQ Hero Town_Data\\sharedassets1.resource",
+      "size_mb": 0.024,
+      "object_counts": {},
+      "sample_names": {},
+      "load_error": null
+    }
+  ]
+}

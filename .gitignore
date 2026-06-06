@@ -19,6 +19,10 @@ restore_safety_*/
 .idea/
 *.swp
 
+# 逆向工具缓存与中间产物
+tools/_bin/
+_reverse_work/
+
 # 系统
 Thumbs.db
 .DS_Store

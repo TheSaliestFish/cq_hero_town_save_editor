@@ -1,0 +1,242 @@
+{
+  "source": "_reverse_work\\il2cppdumper\\script.json",
+  "image_base": "0x180000000",
+  "stat_types": {
+    "0": "HP",
+    "1": "Attack",
+    "2": "Defense",
+    "3": "Resist",
+    "4": "CritProb",
+    "5": "CritPower",
+    "6": "AttackSpeed",
+    "7": "Speed",
+    "8": "Evade",
+    "9": "PenetrateDef",
+    "10": "PenetrateRst",
+    "11": "DamageReduce",
+    "12": "Vamp",
+    "13": "HealReceived",
+    "14": "KnockBackResistanceRate",
+    "15": "GoldRate",
+    "16": "StarveRate",
+    "17": "ExpRate",
+    "18": "TreeGrowthRate",
+    "19": "HighTierTreeChance"
+  },
+  "damage_types": {
+    "0": "Physical",
+    "1": "Magic",
+    "2": "True"
+  },
+  "methods": [
+    {
+      "category": "combat",
+      "class": "DamageCalculator",
+      "method": "GetReducedDamage",
+      "il2cpp_name": "CQ_TOWN.Skill.DamageCalculator$$GetReducedDamage",
+      "rva": "0x4CA630",
+      "va": "0x1804CA630",
+      "signature": "float CQ_TOWN_Skill_DamageCalculator__GetReducedDamage (float defense, float penetration, float damage, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "已恢复防御/穿透减伤与过穿增伤公式。"
+    },
+    {
+      "category": "combat",
+      "class": "SkillContext",
+      "method": "ApplyDamageVariance",
+      "il2cpp_name": "CQ_TOWN.Skill.SkillContext$$ApplyDamageVariance",
+      "rva": "0x4D2930",
+      "va": "0x1804D2930",
+      "signature": "float CQ_TOWN_Skill_SkillContext__ApplyDamageVariance (float damage, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "每段命中最终伤害带正负 5% 随机浮动，浮动范围最低为 1。"
+    },
+    {
+      "category": "combat",
+      "class": "SkillContext",
+      "method": "CalculateIndividualHitDamage",
+      "il2cpp_name": "CQ_TOWN.Skill.SkillContext$$CalculateIndividualHitDamage",
+      "rva": "0x4D2990",
+      "va": "0x1804D2990",
+      "signature": "System_ValueTuple_float__bool__int__o CQ_TOWN_Skill_SkillContext__CalculateIndividualHitDamage (CQ_TOWN_Skill_SkillContext_o* __this, float baseDamage, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "先应用技能上下文倍率和溢出暴击倍率，再应用伤害浮动。"
+    },
+    {
+      "category": "combat",
+      "class": "SkillContext",
+      "method": "CalculateOverflowCrit",
+      "il2cpp_name": "CQ_TOWN.Skill.SkillContext$$CalculateOverflowCrit",
+      "rva": "0x4D2AE0",
+      "va": "0x1804D2AE0",
+      "signature": "System_ValueTuple_bool__float__int__o CQ_TOWN_Skill_SkillContext__CalculateOverflowCrit (float critProb, float critPower, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "暴击率超过 100% 后，整百溢出提供确定半份暴伤加成，余数再随机提供半份。"
+    },
+    {
+      "category": "combat",
+      "class": "DamageModule",
+      "method": "DealDamageToTarget",
+      "il2cpp_name": "CQ_TOWN.Skill.DamageModule$$DealDamageToTarget",
+      "rva": "0x4CB050",
+      "va": "0x1804CB050",
+      "signature": "void CQ_TOWN_Skill_DamageModule__DealDamageToTarget (CQ_TOWN_Skill_DamageModule_o* __this, CQ_TOWN_Skill_SkillContext_o* context, Unit_o* target, UnityEngine_Vector3_o damageCenter, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "基础伤害为施法者属性 * 模块倍率 + 固定附加伤害，然后进入上下文暴击/浮动。"
+    },
+    {
+      "category": "combat",
+      "class": "DamageModule",
+      "method": "ApplyDamageToUnit",
+      "il2cpp_name": "CQ_TOWN.Skill.DamageModule$$ApplyDamageToUnit",
+      "rva": "0x4CA6A0",
+      "va": "0x1804CA6A0",
+      "signature": "void CQ_TOWN_Skill_DamageModule__ApplyDamageToUnit (CQ_TOWN_Skill_DamageModule_o* __this, CQ_TOWN_Skill_SkillContext_o* context, Unit_o* target, float damage, bool isCritical, int32_t critLevel, UnityEngine_Vector3_o damageCenter, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "物理伤害走防御/物穿，魔法伤害走抗性/魔穿，真实伤害跳过减伤。"
+    },
+    {
+      "category": "stats",
+      "class": "UnitStat",
+      "method": "GetBaseStat",
+      "il2cpp_name": "UnitStat$$GetBaseStat",
+      "rva": "0x4BF890",
+      "va": "0x1804BF890",
+      "signature": "float UnitStat__GetBaseStat (UnitStat_o* __this, int32_t statType, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "有成长的战斗属性使用 Initial + (level - 1) * Growth；无成长属性直接读字段。"
+    },
+    {
+      "category": "stats",
+      "class": "UnitStat",
+      "method": "ApplyPercentBonus",
+      "il2cpp_name": "UnitStat$$ApplyPercentBonus",
+      "rva": "0x4ACA90",
+      "va": "0x1804ACA90",
+      "signature": "float UnitStat__ApplyPercentBonus (int32_t statType, float baseStat, float statValue, float percentBonus, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "百分比加成通常为乘法缩放，攻速有单独的负向过量处理。"
+    },
+    {
+      "category": "stats",
+      "class": "UnitStat",
+      "method": "RecalculateStats",
+      "il2cpp_name": "UnitStat$$RecalculateStats",
+      "rva": "0x4C0050",
+      "va": "0x1804C0050",
+      "signature": "void UnitStat__RecalculateStats (UnitStat_o* __this, const MethodInfo* method);",
+      "status": "located_not_fully_expanded",
+      "notes": "已定位修正器聚合入口；精确叠加顺序需要下一轮继续展开。"
+    },
+    {
+      "category": "stats",
+      "class": "UnitStat",
+      "method": "GetStat",
+      "il2cpp_name": "UnitStat$$GetStat",
+      "rva": "0x4BFC10",
+      "va": "0x1804BFC10",
+      "signature": "float UnitStat__GetStat (UnitStat_o* __this, int32_t statType, const MethodInfo* method);",
+      "status": "located",
+      "notes": "缓存属性访问器；脏标记存在时会触发重新计算。"
+    },
+    {
+      "category": "orchard",
+      "class": "OrchardTreeRuntime",
+      "method": "ComputeGrowthMultiplier",
+      "il2cpp_name": "OrchardTreeRuntime$$ComputeGrowthMultiplier",
+      "rva": "0x3EC230",
+      "va": "0x1803EC230",
+      "signature": "float OrchardTreeRuntime__ComputeGrowthMultiplier (int32_t totalGrade, float treeGrowthRateBonusPercent, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "生长速度倍率由工人/全局生长百分比与树等级加成共同组成。"
+    },
+    {
+      "category": "orchard",
+      "class": "OrchardTreeRuntime",
+      "method": "RecalculateGrowthSeconds",
+      "il2cpp_name": "OrchardTreeRuntime$$RecalculateGrowthSeconds",
+      "rva": "0x3EE9D0",
+      "va": "0x1803EE9D0",
+      "signature": "void OrchardTreeRuntime__RecalculateGrowthSeconds (BuildingBase_o* treeOwner, OrchardTreeState_o* state, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "实际生长秒数为基础秒数除以倍率，最低 5 秒。"
+    },
+    {
+      "category": "orchard",
+      "class": "OrchardTreeRuntime",
+      "method": "RollTreeGrade",
+      "il2cpp_name": "OrchardTreeRuntime$$RollTreeGrade",
+      "rva": "0x3EFDC0",
+      "va": "0x1803EFDC0",
+      "signature": "int32_t OrchardTreeRuntime__RollTreeGrade (System_Int32_array* weights, float grade5FlatChanceBonusPercent, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "种子权重会归一化；5 阶扁平概率加成直接加到 5 阶，低阶概率按比例压缩。"
+    },
+    {
+      "category": "orchard",
+      "class": "OrchardTreeRuntime",
+      "method": "ShouldForceLegendaryGrade",
+      "il2cpp_name": "OrchardTreeRuntime$$ShouldForceLegendaryGrade",
+      "rva": "0x3F05F0",
+      "va": "0x1803F05F0",
+      "signature": "bool OrchardTreeRuntime__ShouldForceLegendaryGrade (System_Int32_array* weights, float grade5FlatChanceBonusPercent, const MethodInfo* method);",
+      "status": "located_not_fully_expanded",
+      "notes": "已定位强制传奇等级分支，但尚未还原为最终条件表达式。"
+    },
+    {
+      "category": "orchard",
+      "class": "OrchardTreeRuntime",
+      "method": "TryPlantFromSoil",
+      "il2cpp_name": "OrchardTreeRuntime$$TryPlantFromSoil",
+      "rva": "0x3F18A0",
+      "va": "0x1803F18A0",
+      "signature": "bool OrchardTreeRuntime__TryPlantFromSoil (BuildingBase_o* soilOwner, SeedDefinition_o* seed, System_Collections_Generic_IReadOnlyList_Unit__o* assignedUnits, BuildingBase_o** plantedTree, bool consumeSeed, bool assignWorkersImmediately, const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "调用 RollTreeGrade 前会汇总工人 HighTierTreeChance 与全局果园加成。"
+    },
+    {
+      "category": "orchard",
+      "class": "OrchardTreeRuntime",
+      "method": "TryHarvest",
+      "il2cpp_name": "OrchardTreeRuntime$$TryHarvest",
+      "rva": "0x3F1530",
+      "va": "0x1803F1530",
+      "signature": "bool OrchardTreeRuntime__TryHarvest (BuildingBase_o* treeOwner, const MethodInfo* method);",
+      "status": "located_not_fully_expanded",
+      "notes": "已定位可收获判断与入库流程；掉落数量分支仍需继续展开。"
+    },
+    {
+      "category": "orchard",
+      "class": "OrchardTreeRuntime",
+      "method": "GrantTreeDrop",
+      "il2cpp_name": "OrchardTreeRuntime$$GrantTreeDrop",
+      "rva": "0x3EDC70",
+      "va": "0x1803EDC70",
+      "signature": "void OrchardTreeRuntime__GrantTreeDrop (System_String_o* dropId, UnityEngine_Vector3_o dropPosition, const MethodInfo* method);",
+      "status": "located_not_fully_expanded",
+      "notes": "已定位掉落定义分发；精确奖励分支仍需专项反汇编。"
+    },
+    {
+      "category": "orchard",
+      "class": "UserSkillEffectManager",
+      "method": "GetOrchardTreeGrowthBonus",
+      "il2cpp_name": "Manager.UserSkillEffectManager$$GetOrchardTreeGrowthBonus",
+      "rva": "0x580720",
+      "va": "0x180580720",
+      "signature": "float Manager_UserSkillEffectManager__GetOrchardTreeGrowthBonus (const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "返回缓存的全局果树生长百分比加成。"
+    },
+    {
+      "category": "orchard",
+      "class": "UserSkillEffectManager",
+      "method": "GetOrchardHighTierTreeChanceBonus",
+      "il2cpp_name": "Manager.UserSkillEffectManager$$GetOrchardHighTierTreeChanceBonus",
+      "rva": "0x5806D0",
+      "va": "0x1805806D0",
+      "signature": "float Manager_UserSkillEffectManager__GetOrchardHighTierTreeChanceBonus (const MethodInfo* method);",
+      "status": "disassembly_confirmed",
+      "notes": "返回缓存的高阶果树扁平概率加成。"
+    }
+  ]
+}

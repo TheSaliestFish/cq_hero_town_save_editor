@@ -1,0 +1,1702 @@
+# 公式与权重逆向锚点
+
+生成时间：`2026-06-06T19:48:17`
+
+## 当前结论
+
+本阶段先完成结构分析与关键字符串定位。已确认公式/权重相关名称存在于 IL2CPP metadata 和 Unity 数据中，但还没有把 `GameAssembly.dll` 的机器码反编译成可验证公式。后续需要用 Il2CppDumper/Cpp2IL/Ghidra/IDA 之一把 `global-metadata.dat + GameAssembly.dll` 对齐后，继续追踪这些锚点。
+
+## 关键分组
+
+### combat_damage
+
+**global_metadata**：`379` 条
+- `userSkills`
+- `ICharacterAttackEffect`
+- `.AnimationEventBridge: ICharacterDamageEffect`
+- `ICharacterDamageEffect`
+- `FunctionPopUP_SkillResearch.prefabAssets`
+- `InfoPopUp_Skill.prefabAssets`
+- `SkillAtlasAtlas`
+- `UserSkillAtlasAtlas`
+- `AttackAttempt`
+- `ConstraintsBasicAttackBasqueBasque`
+- `it.BlockSkillBlockerBlueBlue`
+- `HardIdleChangeBasicAttackStateChangeEndValue`
+- `CrimsonCritPowerCritProbCritical`
+- `KILL_ATKKILL_BOSSKILL_MONSTERKSC5601KSC_5601KannadaKannada`
+- `damage`
+- `count.SkSkillSkill`
+- `ModuleSkillDefinitionSkillDescSkillIconSkillNameSkills`
+- `TEXT_UI_ALLTEXT_UI_ALL_PVPTEXT_UI_ATTACK_POWERTEXT_UI_AUTO_PLANTINGTEXT_UI_BAKERY_LEVEL_UP_`
+- `UNKNOWN_SKILLUNLOCKUPGRADEUPN`
+- `[ChangeBasicAttack]`
+- `[ChangeBasicAttack] {0}: {1}`
+- `ChangeBasicAttack`
+- `[DamageModule] PureBasicDmgMult`
+- `DamageModule`
+- `baseDamage={1}`
+- `[DamageModule] chocoMult +{0}% (skill={1}, chainLevel={2}, isPassive={3}, isCurrentBasicAtk={4})`
+- `baseDamage`
+- `skill`
+- `baseDamage={5}[Debug Canvas - Persistent][Debug Canvas][Debug Updater]`
+- `[GameSaveManager] Skill research restored - SkillId: {0}, RemainingTime: {1}s`
+- `Skill`
+- `SkillId`
+- `[DiagSkill] {0}`
+- `DiagSkill`
+- `- skills={1}, percent=[{2}], flat=[{3}]`
+- `[DiagSkill]`
+- `skills`
+- `[Diag] {0} Lv.{1} \| HP={2:F0} ATK={3:F1} DEF={4:F1} ASPD={5:F2} \| traits={6} skillATK%={7:F3}`
+- `skillATK`
+- `userSkills={0}`
+- `[SaveDataConverter] Skill research saved - SkillId: {0}, RemainingTime: {1}s`
+- `[SkillData]`
+- `[SkillData] Skill has no ID! Name:`
+- `SkillData`
+- `[UIUpgradeFuncPopup] No skills found for type: {0} at institute level: {1}`
+- `[UserSkillEffectManager]`
+- `UserSkillEffectManager`
+- `- IsWalking:{0}, IsRunning:{1}, IsAttacking:{2}`
+- `IsAttacking`
+- `SwapIfGreaterWithItems`
+- `RefreshItems`
+- `UnityEngine.UIElements.IStyle.get_whiteSpace`
+- `UnityEngine.UIElements.IStyle.set_whiteSpace`
+- `UnityEngine.UIElements.IStyle.whiteSpace`
+- `UnityEngine.UIElements.IResolvedStyle.get_whiteSpace`
+- `UnityEngine.UIElements.IResolvedStyle.whiteSpace`
+- `HandleAttack`
+- `IS_ATTACKING_BOOL`
+- `attackDuration`
+- `attackCoroutine`
+- `<HandleAttack>d__17`
+- `PlayAttackEffect`
+- `PlayDamageEffect`
+- `ResetDamageEffectFlag`
+- `IsPlayingDamageEffect`
+- `attackData`
+- `damageData`
+- `attackEffectData`
+- `damageEffectData`
+- `attackEffectPool`
+- `damageEffectPool`
+- `activeAttackEffects`
+- `activeDamageEffects`
+- `isPlayingDamageEffect`
+- `<ResetDamageEffectFlag>d__24`
+- `skillId`
+- `GetResearchingSkillId`
+- `GetQueuedResearchSkillId`
+- `GetQueuedResearchSkillIds`
+- `skillDef`
+
+**gameassembly**：`9` 条
+- `UnityEngine.HDROutputSettings::GetPaperWhiteNits(System.Int32)`
+- `UnityEngine.ColorGamutUtility::GetWhitePoint(UnityEngine.ColorGamut)`
+- `UnityEngine.Texture2D::get_whiteTexture_Injected()`
+- `UnityEngine.PhysicsScene2D::Raycast_Internal_Injected(UnityEngine.PhysicsScene2D&,UnityEngine.Vector2&,UnityEngine.Vector2&,System.Single,UnityEngine.ContactFilter2D&,UnityEngine.RaycastHit2D&)`
+- `UnityEngine.RaycastHit2D`
+- `UnityEngine.PhysicsScene2D::GetRayIntersection_Internal_Injected(UnityEngine.PhysicsScene2D&,UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single,System.Int32,UnityEngine.RaycastHit2D&)`
+- `UnityEngine.Physics2D::get_queriesHitTriggers()`
+- `UnityEngine.PhysicsScene::Internal_Raycast_Injected(UnityEngine.PhysicsScene&,UnityEngine.Ray&,System.Single,UnityEngine.RaycastHit&,System.Int32,UnityEngine.QueryTriggerInteraction)`
+- `UnityEngine.RaycastHit`
+
+**data_unity3d**：`330` 条
+- `Qskill`
+- `passives/changebasicattackstate/pa_hu_crow_"`
+- `changebasicattackstate`
+- `skills/data/sk_boss_magmaslime_basic_atk`
+- `skills`
+- `ICharacterAttack8`
+- `YSkillIG`
+- `CQ_TOWN.Skill`
+- `serSkill`
+- `Q_TOWN.Skilld#`
+- `Q_TOWN.Skilld`
+- `Q_TOWN.Skill`
+- `DamageCalcula;`
+- `DamageCalcula`
+- `Skill`
+- `angeBasicAttack`
+- `Damage`
+- `Attack`
+- `_Damage`
+- `dDAMAGE;`
+- `dDAMAGE`
+- `ui_ingame_damage01txt_`
+- `ui_ingame_damage01txt_8+`
+- `ui_ingame_damage01txt_8`
+- `DamageTex`
+- `HItemH`
+- `UserSkills`
+- `fx_Ar_Gon_Skill`
+- `fx_WA_Randgrid_Skill_Dust_Rch`
+- `ime_attack_fragment_m&`
+- `ime_attack_fragment_m`
+- `qnAttack`
+- `Hu_Skill02_Bulletg`
+- `sandworm_skill_1_poisonsp`
+- `RSkill`
+- `Skill Research Lab`
+- `oAttack`
+- `_skill`
+- `YQSKILLp`
+- `oSkill`
+- `ATTACK_POWe`
+- `Attack PJ,]`
+- `various helpful skills.'`
+- `Damage i(#qs by 3,`
+- `will attack anyth/`
+- `attack`
+- `not very skilled in fighting`
+- `skilled`
+- `qattack,U`
+- `qattack`
+- `(ion process, only a few graduate every year. With skill`
+- `skill`
+- `is skill and prowess were legendary throughou`
+- `is attack`
+- `%pay off. With her excellent archery skills, she join`
+- `n":"One day, demons had attacked the clan,`
+- `attacked`
+- `bskills`
+- `;articularly beautiful under the moonlight, a monster appeared and attacked/`
+- `battack^`
+- `battack`
+- `.","en":"A valiant soldier of Valencia who has a habit of picking up strange people. Her extraordinary skill in gunmanship as well as leader`
+- `SKILL_WA_ROSKVA`
+- `Attack Damage.`
+- `Damage increased by 5%.%`
+- `Attack Speed`
+- `Skill Laborator`
+- `csDamage,`
+- `csDamage`
+- `DESC","image":"SKILL_ICON_MANAG`
+- `SKILL_ICON_MANAG`
+- `bATTACK1m`
+- `DESC","image":"SKILL_ICON`
+- `SKILL_ICON`
+- `%oAttack`
+- `odifiers":"[{\"statType\":\"Attack\",\(`
+- `TSkillQI`
+- `_skill2_movEC`
+- `TSkill@.`
+- `TSkill`
+
+**catalog_bin**：`2` 条
+- `FunctionPopUP_SkillResearch.prefab8`
+- `InfoPopUp_Skill.prefab`
+
+### stats_growth
+
+**global_metadata**：`500` 条
+- `CopyDepthPass.cs`
+- `XROcclusionMeshPass.cs`
+- `ICharacterAttackEffect`
+- `AttackAttempt`
+- `TouchPress`
+- `TouchPhase`
+- `ConstraintsBasicAttackBasqueBasque`
+- `HardIdleChangeBasicAttackStateChangeEndValue`
+- `DOCTYPEDOGotoAndPlayDOPunchPosition`
+- `DefenseDeferred`
+- `throughput`
+- `failedGrowthAttDmgGrowthDefenseGrowthHpGrowthPenetrateDefGrowthPenetrateRstGrowthResistGuidGuid`
+- `code.HashCodeProviderHashProviderHashSet`
+- `MonoTlsSettings.CertificateSearchPaths.Invalid`
+- `KnockBackResistanceRateKonkaniKonkani`
+- `VersionOccluderDepthDownscaleOccluderDepthPyramidConstantsOccluderOverlayOcclusion`
+- `DataPLANT_ORCHARDPLAYSTATION`
+- `PastePathPath`
+- `RequiredPcPdPePeachPuffPenPenetrateDefPenetrateRstPer`
+- `none.PoisonPolishPolish`
+- `TouchPrimary`
+- `mismatchPrivateKeyProCamera2D`
+- `string.PropertyPathProtocol`
+- `items.ResetDrawArgsResistResize`
+- `TEXT_UI_ALLTEXT_UI_ALL_PVPTEXT_UI_ATTACK_POWERTEXT_UI_AUTO_PLANTINGTEXT_UI_BAKERY_LEVEL_UP_`
+- `TextJob.GenerateTextTextJob.PrepareJobifiedTextJob.PrepareMainThreadTextJob.UpdateMainThreadTextMeshProTextMeshPro`
+- `BitmapTextMeshPro`
+- `FieldTextMeshPro`
+- `nullUnitStatDefinitionUnitVisualDefinitionUnity`
+- `[ChangeBasicAttack]`
+- `[ChangeBasicAttack] {0}: {1}`
+- `ChangeBasicAttack`
+- `HP: {1:N0}[Chocolabot MK2] StageDefinition not found: STAGE_ETC_FERCROW_TYPE2`
+- `[Diag] {0} Lv.{1} \| HP={2:F0} ATK={3:F1} DEF={4:F1} ASPD={5:F2} \| traits={6} skillATK%={7:F3}`
+- `[ReserveHeroInstance] UnitDefinition or StatDefinition is null!`
+- `[UIHeroHpSlot] Unit`
+- `UIHeroHpSlot`
+- `[UnitStat] statDefinition is null for unit`
+- `[Unit] StatDefinition`
+- `UnitStat`
+- `nameprimaryButtonprimaryColumnNameprimaryTouchprimaryTouchedprintprintScreenprintscreenprivateprocessContentsprocessing`
+- `trackingStatetrackpadtrackpadPressedtrackpadTouchedtrackstraitNumtransformtransform`
+- `- IsWalking:{0}, IsRunning:{1}, IsAttacking:{2}`
+- `IsAttacking`
+- `SequentialSearchPrimeGeneratorBase`
+- `FormatWithParameter`
+- `ThrowInvalidTypeWithPointersNotSupported`
+- `ArgumentWithParameter`
+- `TryComposeWithPreviousStarter`
+- `LoadWithPartialName`
+- `LoadWithPartialNameInternal`
+- `matchLengthPtr`
+- `get_YearMonthPattern`
+- `get_AllYearMonthPatterns`
+- `get_UnclonedYearMonthPatterns`
+- `monthPostfix`
+- `hashProbe`
+- `yearMonthPattern`
+- `allYearMonthPatterns`
+- `YearMonthPattern`
+- `AllYearMonthPatterns`
+- `UnclonedYearMonthPatterns`
+- `FoundMonthPatternFlag`
+- `DashPunctuation`
+- `keysOrderedInEachPartition`
+- `set_KeysOrderedInEachPartition`
+- `<KeysOrderedInEachPartition>k__BackingField`
+- `KeysOrderedInEachPartition`
+- `searchPath`
+- `RemoveExtendedPathPrefix`
+- `EndsWithPeriodOrSpace`
+- `searchPattern`
+- `MatchPattern`
+- `IDataSourceViewHashProvider`
+- `s_LabelBaseMinWidthProperty`
+- `maxLengthProperty`
+- `widthProperty`
+- `minWidthProperty`
+- `maxWidthProperty`
+- `RecomputeToMaxWidthProportionally`
+
+**gameassembly**：`110` 条
+- `HPE3`
+- `HcHpH`
+- `HpE3`
+- `L9hPt`
+- `L9hp`
+- `Php`
+- `hpi`
+- `HPM`
+- `HPL`
+- `hpD`
+- `XhP`
+- `rHP`
+- `H9HPu`
+- `H9HP`
+- `HpB`
+- `YhPE`
+- `hPL`
+- `hpD9`
+- `HPHc`
+- `XHpH`
+- `UnityEngine.AndroidJNI::CallStaticObjectMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticIntMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticBooleanMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticShortMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticSByteMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticCharMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticFloatMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticDoubleMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticLongMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::GetStaticMethodID_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.AndroidJNI::CallStaticStringMethodUnsafeInternal_Injected(System.IntPtr,System.IntPtr,UnityEngine.jvalue*,UnityEngine.AndroidJNI/JStringBinding&)`
+- `UnityEngine.Animation::GetStateAtIndex_Injected(System.IntPtr,System.Int32)`
+- `UnityEngine.Animation::GetStateCount_Injected(System.IntPtr)`
+- `UnityEngine.Animator::GetAnimatorStateInfo_Injected(System.IntPtr,System.Int32,UnityEngine.StateInfoIndex,UnityEngine.AnimatorStateInfo&)`
+- `UnityEngine.StateInfoIndex`
+- `UnityEngine.AnimatorStateInfo`
+- `UnityEngine.Animator::HasState_Injected(System.IntPtr,System.Int32,System.Int32)`
+- `UnityEngine.Animator::GetStats_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.Animator::GetAnimatorStateName_Injected(System.IntPtr,System.Int32,System.Boolean,UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.Animator::get_keepAnimatorStateOnDisable_Injected(System.IntPtr)`
+- `UnityEngine.Animator::set_keepAnimatorStateOnDisable_Injected(System.IntPtr,System.Boolean)`
+- `UnityEngine.AudioClip::get_loadState_Injected(System.IntPtr)`
+- `Unity.IO.LowLevel.Unsafe.ReadHandle::GetReadStatus_Injected(Unity.IO.LowLevel.Unsafe.ReadHandle&)`
+- `UnityEngine.Cursor::get_lockState()`
+- `UnityEngine.Random::InitState(System.Int32)`
+- `UnityEngine.Random::get_state_Injected(UnityEngine.Random/State&)`
+- `UnityEngine.Random::set_state_Injected(UnityEngine.Random/State&)`
+- `UnityEngine.GameObject::get_isStatic_Injected(System.IntPtr)`
+- `UnityEngine.GameObject::set_isStatic_Injected(System.IntPtr,System.Boolean)`
+- `UnityEngine.GameObject::get_isStaticBatchable_Injected(System.IntPtr)`
+- `UnityEngine.Object::Internal_CloneSingleWithParams_Injected(System.IntPtr,UnityEngine.InstantiateParameters&)`
+- `Internal_CloneSingleWithParams_Injected`
+- `UnityEngine.Object::Internal_InstantiateSingleWithParams_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&,UnityEngine.InstantiateParameters&)`
+- `Internal_InstantiateSingleWithParams_Injected`
+- `UnityEngine.Object::Internal_CloneSingleWithParent_Injected(System.IntPtr,System.IntPtr,System.Boolean)`
+- `Internal_CloneSingleWithParent_Injected`
+- `UnityEngine.Object::Internal_InstantiateAsyncWithParams_Injected(System.IntPtr,System.Int32,UnityEngine.InstantiateParameters&,System.IntPtr,System.Int32,System.IntPtr,System.Int32)`
+- `Internal_InstantiateAsyncWithParams_Injected`
+- `UnityEngine.Object::Internal_InstantiateSingleWithParent_Injected(System.IntPtr,System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&)`
+- `Internal_InstantiateSingleWithParent_Injected`
+- `UnityEngine.TouchScreenKeyboard::get_status_Injected(System.IntPtr)`
+- `UnityEngine.Transform::FindRelativeTransformWithPath_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,System.Boolean)`
+- `FindRelativeTransformWithPath_Injected`
+- `UnityEngine.Playables.PlayableHandle::GetPlayState()`
+- `UnityEngine.Rendering.CommandBuffer::SetLateLatchProjectionMatrices_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `SetLateLatchProjectionMatrices_Injected`
+- `UnityEngine.Rendering.ScriptableRenderContext::QueryRendererListStatus_Internal_Injected(UnityEngine.Rendering.ScriptableRenderContext&,UnityEngine.Rendering.RendererList&)`
+- `UnityEngine.Event::get_penStatus_Injected(System.IntPtr)`
+- `UnityEngine.GUIClip::Internal_PushParentClip_Injected(UnityEngine.Matrix4x4&,UnityEngine.Matrix4x4&,UnityEngine.Rect&)`
+- `Internal_PushParentClip_Injected`
+- `UnityEngine.GUIStyleState::Init()`
+- `UnityEngine.GUIStyleState`
+- `UnityEngine.GUIStyleState::set_textColor_Injected(System.IntPtr,UnityEngine.Color&)`
+- `UnityEngine.GUIStyleState::Cleanup_Injected(System.IntPtr)`
+- `UnityEngine.GUIStyle::GetStyleStatePtr_Injected(System.IntPtr,System.Int32)`
+- `UnityEngine.ObjectGUIState::Internal_Create()`
+- `UnityEngine.ObjectGUIState`
+- `UnityEngine.ObjectGUIState::Internal_Destroy(System.IntPtr)`
+- `UnityEngine.ParticleSystem::GetPlaybackState_Injected(System.IntPtr,UnityEngine.ParticleSystem/PlaybackState&)`
+- `UnityEngine.ParticleSystem::SetPlaybackState_Injected(System.IntPtr,UnityEngine.ParticleSystem/PlaybackState&)`
+
+**data_unity3d**：`500` 条
+- `BrushPrevie6`
+- `AMeshP`
+- `RHPBar`
+- `uMeshPro`
+- `Rhpbar`
+- `passives/changebasicattackstate/pa_hu_crow_"`
+- `changebasicattackstate`
+- `low_hp_atk_15`
+- `Chp_1`
+- `_hp`
+- `alow_hp`
+- `0*T_LighP`
+- `T_LighP`
+- `ICharacterAttack8`
+- `GraphParent6`
+- `ouchPhas`
+- `SwitchProq`
+- `dHeroHp`
+- `xtMeshPr`
+- `IGraphParenE`
+- `fhPseudoO`
+- `UIBossHPBa`
+- `pthPyramidConstan`
+- `angeBasicAttack`
+- `TextMeshProUGUI`
+- `aphPoin`
+- `HP8`
+- `Attack`
+- `MeshPro/Distance Field`
+- `MeshPro`
+- `2MeshPro/Mobile/Distance Field`
+- `(3>HPUWY`
+- `HPUWY`
+- `BFHP`
+- `[YSKA7,3>HPUWZ`
+- `HPUWZ`
+- `HPVX`
+- `d4?HPVXt+`
+- `HPVXt`
+- `HPUW`
+- `[YSKA7,3>HPUW^`
+- `HHHP`
+- `\PC64>HPVXs`
+- `HPVXs`
+- `(3>HPUWO`
+- `HPUWO`
+- `(3>HPUW[`
+- `)4?HPVXC`
+- `HPVXC`
+- `(3>HPUW$`
+- `(3>HPUWR`
+- `HPUWR`
+- `(3>HPUWM`
+- `HPUWM`
+- `0f?HPVX[`
+- `WzU>HPVX`
+- `hplaUI`
+- `)4>HPVX;`
+- `hhP`
+- `BHp`
+- `HP61`
+- `}dJEER\hhP`
+- `hPJ`
+- `hhp`
+- `Uhp`
+- `hhhP`
+- `LjhHP`
+- `hpCB`
+- `BHpT`
+- `kHp`
+- `wA~v?zu>vt=ss;or:lq9hp8dn6`m5]l4Yk2Uj0Ri/Ng.Jf,Ge+Cd*?c(;a&8`%4_$0^"-\!)\`
+- `lq9hp8dn6`
+- `M^~N]zN\wN[sOZpOYlPXhPVePUaQT^PSZQRWQQSRPPROLQNIQMERLARK>RJ:SI6SH3RG/SF,SE(SD$RB!SA`
+- `sOZpOYlPXhPVePUaQT`
+- `D^}D]zE\vE[sEZoFYlFXhFWeGVaGU^GTZGSVHRSHQOHPLHOHINEIMAJL>JK:JJ7JI3JG/JF,JE(JD%JC!JB`
+- `GTZGSVHRSHQOHPLHOHINEIMAJL`
+- `B^{B]xC\tC[qDZmDYjDXfEWcEV_FU\FSXFSUGQQHPNHOJHNFIMCIL?IK<JJ8JI5J`
+- `FSXFSUGQQHPNHOJHNFIMCIL`
+- `eq{gqxhpujorkoomnknnhpmeqlbrk_sk[ujXvjUxiRyhNzhK{gH\|fD~fA`
+- `gqxhpujorkoomnknnhpmeqlbrk_sk`
+
+**catalog_bin**：`1` 条
+- `Building/DECO_STATUE`
+
+### orchard_fruit
+
+**global_metadata**：`500` 条
+- `probably`
+- `FontWeightAdj`
+- `tree`
+- `migrate`
+- `ds.DataRow.set_RBTreeNodeId`
+- `separate`
+- `probes`
+- `probe`
+- `probes.A`
+- `data.ATGTextJobATGTextJob.GenerateTextATTAUTHAUTH`
+- `Probe`
+- `lightProbeProxyVolume`
+- `lightProbeUsage`
+- `lightProbes`
+- `occlusionProbes`
+- `Orchard`
+- `Orchard_01.prefabAssets`
+- `BuildingPopUp_Orchard.prefabAssets`
+- `Base_PopUp_Fruit_Confirm.prefabAssets`
+- `TreeAtlasAtlas`
+- `TreeFaceAtlasAtlas`
+- `operate`
+- `ProbesAuto`
+- `accurately`
+- `Generate`
+- `subtree.Cannot`
+- `Generated`
+- `problemConnection`
+- `accurately.Content`
+- `CrimsonCritPowerCritProbCritical`
+- `ProbesDisplay`
+- `problems`
+- `generated`
+- `PolyTree`
+- `Rate`
+- `parser.GeneratePropertyBagsForTypesQualifiedWithAttribute`
+- `type.GenerateVisualContentGenerated`
+- `failedGrowthAttDmgGrowthDefenseGrowthHpGrowthPenetrateDefGrowthPenetrateRstGrowthResistGuidGuid`
+- `mmHARVEST_ORCHARDHDRHDR`
+- `oversaturated.HDR`
+- `present.ITEM_FRUIT_`
+- `RateIndex`
+- `separated`
+- `failedIntervalTree`
+- `rate`
+- `Iterated`
+- `KnockBackResistanceRateKonkaniKonkani`
+- `mismatchLayoutUpdater.ComputeLayoutLayoutUpdater.DispatchChangeEventsLayoutUpdater.UpdateSubTreeLeader`
+- `FeaturesLightweightForwardLikeLimeLimeGreenLimit`
+- `ORCHARDORCHARD_ORCHARD_CABINORCHARD_MAINORCHARD_SOILORCHARD_TREEOUOU`
+- `DataPLANT_ORCHARDPLAYSTATION`
+- `RequiredPcPdPePeachPuffPenPenetrateDefPenetrateRstPer`
+- `extension.ProCamera2DShakeContainerProbe`
+- `VolumesProbe`
+- `ModeProbe`
+- `VisualizationProbe`
+- `initialized.Probe`
+- `generateVisualContent`
+- `weightsSMAA`
+- `WeightsSTP`
+- `TAASTREETSTREET`
+- `ScatterInitTransformMainScatterUpdateMotionMainScatterUpdateProbesMainScatterUpdateTransformMainScenario`
+- `ShaderTagIdShaderVariablesProbeVolumesShadow2D`
+- `enumerated`
+- `GenerateText`
+- `TextJob.GenerateTextTextJob.PrepareJobifiedTextJob.PrepareMainThreadTextJob.UpdateMainThreadTextMeshProTextMeshPro`
+- `LightProbesQuery`
+- `problem`
+- `accurate`
+- `Example: Timing.RunCoroutine(_foo().CancelWith(gameObject), Segment.EndOfFrame);This exception can probably be fixed by adding "CancelWith(gameObject)" when you run the coroutine.`
+- `Example: Timing.RunCoroutine(_foo().CancelWith(gameObject), Segment.FixedUpdate);This exception can probably be fixed by adding "CancelWith(gameObject)" when you run the coroutine.`
+- `Example: Timing.RunCoroutine(_foo().CancelWith(gameObject), Segment.LateFixedUpdate);This exception can probably be fixed by adding "CancelWith(gameObject)" when you run the coroutine.`
+- `Example: Timing.RunCoroutine(_foo().CancelWith(gameObject), Segment.LateUpdate);This exception can probably be fixed by adding "CancelWith(gameObject)" when you run the coroutine.`
+- `Example: Timing.RunCoroutine(_foo().CancelWith(gameObject), Segment.ManualTimeframe);This exception can probably be fixed by adding "CancelWith(gameObject)" when you run the coroutine.`
+- `Example: Timing.RunCoroutine(_foo().CancelWith(gameObject), Segment.RealtimeUpdate);This exception can probably be fixed by adding "CancelWith(gameObject)" when you run the coroutine.`
+- `Example: Timing.RunCoroutine(_foo().CancelWith(gameObject), Segment.SlowUpdate);This exception can probably be fixed by adding "CancelWith(gameObject)" when you run the coroutine.`
+- `instead.TranslateTransparentTreeTreeAtlas`
+- `TreeDefinitionTreeFaceAtlas`
+- `TreeViewDataPropertyTried`
+- `VisualTreeAsset`
+
+**gameassembly**：`104` 条
+- `UnityEngine.AnimationClip::get_frameRate_Injected(System.IntPtr)`
+- `get_frameRate_Injected`
+- `UnityEngine.AnimationClip::set_frameRate_Injected(System.IntPtr,System.Single)`
+- `set_frameRate_Injected`
+- `UnityEngine.Animator::get_gravityWeight_Injected(System.IntPtr)`
+- `get_gravityWeight_Injected`
+- `UnityEngine.Animator::GetGoalWeightPosition_Injected(System.IntPtr,UnityEngine.AvatarIKGoal)`
+- `GetGoalWeightPosition_Injected`
+- `UnityEngine.Animator::SetGoalWeightPosition_Injected(System.IntPtr,UnityEngine.AvatarIKGoal,System.Single)`
+- `SetGoalWeightPosition_Injected`
+- `UnityEngine.Animator::GetGoalWeightRotation_Injected(System.IntPtr,UnityEngine.AvatarIKGoal)`
+- `GetGoalWeightRotation_Injected`
+- `UnityEngine.Animator::SetGoalWeightRotation_Injected(System.IntPtr,UnityEngine.AvatarIKGoal,System.Single)`
+- `SetGoalWeightRotation_Injected`
+- `UnityEngine.Animator::GetHintWeightPosition_Injected(System.IntPtr,UnityEngine.AvatarIKHint)`
+- `GetHintWeightPosition_Injected`
+- `UnityEngine.Animator::SetHintWeightPosition_Injected(System.IntPtr,UnityEngine.AvatarIKHint,System.Single)`
+- `SetHintWeightPosition_Injected`
+- `UnityEngine.Animator::SetLookAtWeightInternal_Injected(System.IntPtr,System.Single,System.Single,System.Single,System.Single,System.Single)`
+- `SetLookAtWeightInternal_Injected`
+- `UnityEngine.Animator::GetLayerWeight_Injected(System.IntPtr,System.Int32)`
+- `GetLayerWeight_Injected`
+- `UnityEngine.Animator::SetLayerWeight_Injected(System.IntPtr,System.Int32,System.Single)`
+- `SetLayerWeight_Injected`
+- `UnityEngine.Animator::get_pivotWeight_Injected(System.IntPtr)`
+- `get_pivotWeight_Injected`
+- `UnityEngine.Animator::MatchTarget_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&,System.Int32,UnityEngine.MatchTargetWeightMask&,System.Single,System.Single,System.Boolean)`
+- `UnityEngine.MatchTargetWeightMask`
+- `UnityEngine.AvatarMask::GetTransformWeight_Injected(System.IntPtr,System.Int32)`
+- `GetTransformWeight_Injected`
+- `UnityEngine.Application::set_targetFrameRate(System.Int32)`
+- `set_targetFrameRate`
+- `UnityEngine.ReflectionProbe::get_refreshMode_Injected(System.IntPtr)`
+- `UnityEngine.ReflectionProbe`
+- `UnityEngine.ReflectionProbe::get_defaultTextureHDRDecodeValues_Injected(UnityEngine.Vector4&)`
+- `UnityEngine.ReflectionProbe::get_defaultTexture_Injected()`
+- `UnityEngine.LightProbesQuery::Create()`
+- `UnityEngine.LightProbesQuery`
+- `UnityEngine.LightProbesQuery::Destroy(System.IntPtr)`
+- `UnityEngine.LightProbesQuery::CalculateInterpolatedLightAndOcclusionProbes(System.IntPtr,System.IntPtr,System.IntPtr,System.IntPtr,System.IntPtr,System.Int32)`
+- `CalculateInterpolatedLightAndOcclusionProbes`
+- `UnityEngine.Screen::SetResolution_Injected(System.Int32,System.Int32,UnityEngine.FullScreenMode,UnityEngine.RefreshRate&)`
+- `UnityEngine.RefreshRate`
+- `UnityEngine.Rendering.LightProbeUsage`
+- `UnityEngine.RenderSettings::get_ambientProbe_Injected(UnityEngine.Rendering.SphericalHarmonicsL2&)`
+- `get_ambientProbe_Injected`
+- `UnityEngine.Texture2D::GenerateAtlasImpl_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32,System.Int32,UnityEngine.Bindings.BlittableArrayWrapper&)`
+- `GenerateAtlasImpl_Injected`
+- `UnityEngine.RenderTexture::get_autoGenerateMips_Injected(System.IntPtr)`
+- `get_autoGenerateMips_Injected`
+- `UnityEngine.RenderTexture::set_autoGenerateMips_Injected(System.IntPtr,System.Boolean)`
+- `set_autoGenerateMips_Injected`
+- `UnityEngine.Playables.PlayableHandle::SetInputWeightFromIndex(System.Int32,System.Single)`
+- `SetInputWeightFromIndex`
+- `UnityEngine.Playables.PlayableHandle::GetInputWeightFromIndex(System.Int32)`
+- `GetInputWeightFromIndex`
+- `UnityEngine.Playables.PlayableHandle::SetInputWeight_Injected(UnityEngine.Playables.PlayableHandle&,UnityEngine.Playables.PlayableHandle&,System.Single)`
+- `SetInputWeight_Injected`
+- `UnityEngine.Playables.PlayableOutputHandle::SetWeight(System.Single)`
+- `SetWeight`
+- `UnityEngine.Rendering.CullingResults::GetReflectionProbeIndexCount(System.IntPtr)`
+- `GetReflectionProbeIndexCount`
+- `UnityEngine.Rendering.CullingResults::FillLightAndReflectionProbeIndices_Injected(System.IntPtr,System.IntPtr)`
+- `FillLightAndReflectionProbeIndices_Injected`
+- `Unity.Hierarchy.HierarchyNodeTypeHandlerBase::IntegrateChanges_Injected(System.IntPtr,System.IntPtr)`
+- `IntegrateChanges_Injected`
+- `Unity.Hierarchy.Hierarchy::EnumerateChildrenPtr_Injected(System.IntPtr,Unity.Hierarchy.HierarchyNode&)`
+- `EnumerateChildrenPtr_Injected`
+- `UnityEngine.ParticleSystem::get_randomSeed_Injected(System.IntPtr)`
+- `UnityEngine.ParticleSystem::set_randomSeed_Injected(System.IntPtr,System.UInt32)`
+- `UnityEngine.ParticleSystem::get_useAutoRandomSeed_Injected(System.IntPtr)`
+- `UnityEngine.ParticleSystem::set_useAutoRandomSeed_Injected(System.IntPtr,System.Boolean)`
+- `UnityEngine.ParticleSystem/EmissionModule::get_rateOverTimeMultiplier()`
+- `EmissionModule::get_rateOverTimeMultiplier`
+- `UnityEngine.ParticleSystem/EmissionModule::get_rateOverDistanceMultiplier()`
+- `EmissionModule::get_rateOverDistanceMultiplier`
+- `UnityEngine.ParticleSystem/EmissionModule::set_rateOverTimeBlittable_Injected(UnityEngine.ParticleSystem/EmissionModule&,UnityEngine.ParticleSystem/MinMaxCurveBlittable&)`
+- `EmissionModule::set_rateOverTimeBlittable_Injected`
+- `UnityEngine.ParticleSystem/EmissionModule::get_rateOverDistanceBlittable_Injected(UnityEngine.ParticleSystem/EmissionModule&,UnityEngine.ParticleSystem/MinMaxCurveBlittable&)`
+- `EmissionModule::get_rateOverDistanceBlittable_Injected`
+
+**data_unity3d**：`275` 条
+- `DTree`
+- `Generate`
+- `Ftree`
+- `ProbeVolume`
+- `LIGHTPROBE_SH`
+- `TreeInstanceScale\`
+- `TreeInstanceScale`
+- `ReflectionProbes`
+- `ProbePosition`
+- `_TreeInstanceScalX`
+- `EngineBendTreel`
+- `WeightNormald`
+- `Prob`
+- `OrchardSoilLogDb`
+- `ITree`
+- `ProbeReferenceVolume.StreamE`
+- `ITreeInf`
+- `CullingStrateg``
+- `CullingStrateg`
+- `ETree`
+- `rchardTree`-`
+- `rchardTree`
+- `BaseCullingStrategy\`
+- `BaseCullingStrategy`
+- `OrchardReserveWorkx`
+- `OTree`
+- `dTreeHUV`
+- `eWeight`
+- `TreeSlot`
+- `IFruitConfirm"`
+- `IFruitConfirm`
+- `Strateg`
+- `ORate`
+- `FilterWeights`
+- `PROBE_VOLUMES_L1`
+- `ProbeVolumeSamplingDebug.>`
+- `ProbeVolumeSamplingDebug`
+- `BLENDWEIGHTS`
+- `bWeight`
+- `eProbes*`
+- `eProbes`
+- `rorchard`
+- `GravityWeightH`
+- `OrchardTreeBuilding`
+- `GravityWeight`
+- `OrchardTreed`
+- `ATree`
+- `treeSprit(`
+- `treeSprit`
+- `OrchardTreeb`
+- `UITreeHUD, Assembly-CSharp`
+- `UITreeHUD`
+- `BUD_ORCHARD_MAIN_NAMi`
+- `Kaguya_Tree_Di`
+- `sactx-0-256x256-DXT5\|BC3-TreeAtlas-58cfdeb9`
+- `TreeAtlas`
+- `_WeightsPower`
+- `Weights`
+- `LIGHTPROBE_SH4`
+- `NPROBE_SH~`
+- `NPROBE_SH`
+- `PROBE_SH`
+- `Tree`
+- `[{"id":"TREE_1","name":"TEXT_`
+- `TREE_1`
+- `":"tree_common_","face":`
+- `tree_common_`
+- `Street Lam`
+- `Street`
+- `Party block spawn rate`
+- `rate`
+- `c{FRUIT_1z`
+- `FRUIT_1z`
+- `fruit bit`
+- `fruit`
+- `Strategicn`
+- `CRIT_PROB`
+- `drop rate`
+- `probability`
+- `hay un problema y el`
+
+**catalog_bin**：`44` 条
+- `Orchard_01.prefab`
+- `Npc/OrchardE`
+- `OrchardE`
+- `DECO_BIGTREE_1`
+- `DECO_BIGTREE_1.prefab`
+- `DECO_DEAD_TREE_1`
+- `DECO_DEAD_TREE_1.prefab`
+- `DECO_ORNAMENTAL_TREE_1`
+- `DECO_ORNAMENTAL_TREE_1.prefab:`
+- `DECO_ORNAMENTAL_TREE_1.prefab`
+- `DECO_ORNAMENTAL_TREE_2_1`
+- `DECO_ORNAMENTAL_TREE_2_1.prefab`
+- `DECO_STONE_STREETLIGHT_1`
+- `DECO_STONE_STREETLIGHT_1.prefab`
+- `DECO_STREET_LAMP_1`
+- `DECO_STREET_LAMP_1.prefab`
+- `DECO_TREE_1.prefab`
+- `ORCHARD_CABIN_1d`
+- `ORCHARD_CABIN_1.prefab`
+- `ORCHARD_MAIN_1`
+- `ORCHARD_MAIN_1.prefab`
+- `ORCHARD_MAIN_1_Build`
+- `ORCHARD_MAIN_1_Build.prefab4`
+- `ORCHARD_SOIL_1w`
+- `ORCHARD_SOIL_1.prefab`
+- `BuildingPopUp_Orchard.prefab`
+- `FunctionPopUp_SeedHero.prefab`
+- `InfoPopUp_Tree.prefab@`
+- `InfoPopUp_Tree.prefab`
+- `Base_PopUp_Fruit_Confirm.prefab`
+- `BIGTREE_1`
+- `Building/DECO_DEAD_TREE_1`
+- `ORNAMENTAL_TREE_1%`
+- `ORNAMENTAL_TREE_1`
+- `TREE_2_1`
+- `STREETLIGHT_1`
+- `STREET_LAMP_1z`
+- `Building/ORCHARD_CABIN_1n`
+- `ORCHARD_CABIN_1n`
+- `Building/ORCHARD_MAIN_1`
+- `Building/ORCHARDU`
+- `ORCHARDU`
+- `Building/ORCHARD_SOIL_1`
+- `ORCHARD_SOIL_1`
+
+### items
+
+**global_metadata**：`500` 条
+- `_StencilWriteMask`
+- `item`
+- `voidArrayItemSetter1ArrayItemSetter2ArrayItemSetter3ArrayLengthArrayLength`
+- `InfoPopUp_ItemLibrary.prefabAssets`
+- `Base_PopUp_Fruit_Confirm.prefabAssets`
+- `ItemAtlasAtlas`
+- `AutoCompleteComboBoxAutoCompleteComboBox.AddItem`
+- `items`
+- `itemsSource`
+- `dataItemCodePageEncoding`
+- `dataItemEncoding`
+- `object.FieldItem`
+- `EndFieldItem`
+- `StartFieldItemPoolFieldObjFieldSetterFieldsFile`
+- `GetArrayItemGetAttributesGetBytesGetCachedRulesGetCertificateGetChainGetChildRows`
+- `present.ITEM_FRUIT_`
+- `ItemItem`
+- `Item`
+- `ItemArrayItemDefinitionItemTemplateItemsItem`
+- `ComboBoxItems`
+- `ListItemType`
+- `items.ResetDrawArgsResistResize`
+- `ShiftShineEffectShootRaycastModuleShootWireframeModuleShopItemShopItemDefinitionShortShort`
+- `itemType`
+- `WriteMask`
+- `System.Diagnostics.Trace.CorrelationManagerSlotSystem.Drawing.Design.ToolboxItem`
+- `item.Key`
+- `item.The`
+- `value.XmlArrayItemAttribute.Form`
+- `bindItem`
+- `makeItem`
+- `[DamageModule] PureBasicDmgMult`
+- `DamageModule`
+- `[DamageModule] chocoMult +{0}% (skill={1}, chainLevel={2}, isPassive={3}, isCurrentBasicAtk={4})`
+- `[GameSaveManager] Bakery shop list restored - {0} items`
+- `[GameSaveManager] Field items restored: {0}`
+- `[GameSaveManager] FieldItems`
+- `FieldItems`
+- `[GameSaveManager] Inventory restored - {0} items`
+- `[GameSaveManager] PoPo shop list restored - {0} items`
+- `[GameSaveManager] Smithy shop list restored - {0} items`
+- `[SaveDataConverter] ShopItemDefinition not found:`
+- `ShopItemDefinition`
+- `[UIItemInfoPopup]`
+- `[UIItemInfoPopup] Book`
+- `UIItemInfoPopup`
+- `[UIItemSlot] Book instance is null!`
+- `UIItemSlot`
+- `[UIShopBuySlot] Invalid shop item data.`
+- `[VirtualVerticalLayoutGroup] ItemPrefab does not have a component inheriting from IVirtualView, so no data binding can occur`
+- `[VirtualVerticalLayoutGroup] ItemPrefab must have a preferred size greater than 0`
+- `ItemPrefab`
+- `field__item__item`
+- `content__item`
+- `indent__item`
+- `indents__item`
+- `itemsalign`
+- `selfalignContentalignItemsalignSelfallall`
+- `rangebigbig5bin.base64bin.hexbinaryTypebindItembinderbindingbinding`
+- `sizedestinationArraydestinationIndexdestinationTimeZonedestinationTypedestroyItemdetaildevicedevice`
+- `fixedItemHeightfixedPaneIndexfixedPaneInitialDimensionfk_flagfldsflexflex`
+- `ITitalicitemitem`
+- `heightitem`
+- `templateitemHeightitemKeyitemTemplateitemTypeitem_item_codexitemsSourceiteratoriuiu`
+- `placeholderselectedIndexselectedIndicesselectedItemselectedItemsselectionselection`
+- `UAulongunaryTypeunbindItemunbound`
+- `get_Item`
+- `Item1`
+- `Item2`
+- `Item3`
+- `Item4`
+- `Item5`
+- `SplitOmitEmptyEntries`
+- `System.Collections.Generic.IList<T>.get_Item`
+- `System.Collections.Generic.IList<T>.set_Item`
+- `set_Item`
+- `System.Collections.Generic.IReadOnlyList<T>.get_Item`
+- `System.Collections.Generic.IList<T>.Item`
+- `System.Collections.Generic.IReadOnlyList<T>.Item`
+- `GenerateGlobalSeed`
+
+**gameassembly**：`54` 条
+- `UnityEngine.SpriteRenderer::set_maskInteraction_Injected(System.IntPtr,UnityEngine.SpriteMaskInteraction)`
+- `UnityEngine.SpriteMaskInteraction`
+- `UnityEngine.SpriteMeshType`
+- `UnityEngine.RenderTexture::SetSRGBReadWrite_Injected(System.IntPtr,System.Boolean)`
+- `UnityEngine.GameObject::InstantiateGameObjects_Injected(System.Int32,System.IntPtr,System.IntPtr,System.Int32,UnityEngine.SceneManagement.Scene&)`
+- `UnityEngine.SceneManagement.Scene`
+- `UnityEngine.GameObject::GetScene_Injected(System.Int32,UnityEngine.SceneManagement.Scene&)`
+- `UnityEngine.GameObject::get_scene_Injected(System.IntPtr,UnityEngine.SceneManagement.Scene&)`
+- `UnityEngine.Object::Internal_CloneSingleWithScene_Injected(System.IntPtr,UnityEngine.SceneManagement.Scene&)`
+- `UnityEngine.SceneManagement.Scene::IsValidInternal(System.Int32)`
+- `UnityEngine.SceneManagement.Scene::GetIsLoadedInternal(System.Int32)`
+- `UnityEngine.SceneManagement.Scene::GetBuildIndexInternal(System.Int32)`
+- `UnityEngine.SceneManagement.Scene::GetGUIDInternal_Injected(System.Int32,UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.SceneManagement.SceneManagerAPIInternal::LoadSceneAsyncNameIndexInternal_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32,UnityEngine.SceneManagement.LoadSceneParameters&,System.Boolean)`
+- `UnityEngine.SceneManagement.SceneManagerAPIInternal`
+- `UnityEngine.SceneManagement.LoadSceneParameters`
+- `UnityEngine.SceneManagement.SceneManager::get_sceneCount()`
+- `UnityEngine.SceneManagement.SceneManager`
+- `UnityEngine.SceneManagement.SceneManager::GetActiveScene_Injected(UnityEngine.SceneManagement.Scene&)`
+- `UnityEngine.SceneManagement.SceneManager::GetSceneByName_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.SceneManagement.Scene&)`
+- `UnityEngine.SceneManagement.SceneManager::GetSceneAt_Injected(System.Int32,UnityEngine.SceneManagement.Scene&)`
+- `UnityEngine.SceneManagement.SceneManager::UnloadSceneAsyncInternal_Injected(UnityEngine.SceneManagement.Scene&,UnityEngine.SceneManagement.UnloadSceneOptions)`
+- `UnityEngine.SceneManagement.UnloadSceneOptions`
+- `UnityEngine.ParticleSystem::get_randomSeed_Injected(System.IntPtr)`
+- `UnityEngine.ParticleSystem::set_randomSeed_Injected(System.IntPtr,System.UInt32)`
+- `UnityEngine.ParticleSystem::get_useAutoRandomSeed_Injected(System.IntPtr)`
+- `UnityEngine.ParticleSystem::set_useAutoRandomSeed_Injected(System.IntPtr,System.Boolean)`
+- `UnityEngine.ParticleSystemRenderer::set_maskInteraction_Injected(System.IntPtr,UnityEngine.SpriteMaskInteraction)`
+- `UnityEngine.SpriteMask::get_frontSortingLayerID_Injected(System.IntPtr)`
+- `UnityEngine.SpriteMask`
+- `UnityEngine.SpriteMask::set_frontSortingLayerID_Injected(System.IntPtr,System.Int32)`
+- `UnityEngine.SpriteMask::get_frontSortingOrder_Injected(System.IntPtr)`
+- `UnityEngine.SpriteMask::set_frontSortingOrder_Injected(System.IntPtr,System.Int32)`
+- `UnityEngine.SpriteMask::get_backSortingLayerID_Injected(System.IntPtr)`
+- `UnityEngine.SpriteMask::set_backSortingLayerID_Injected(System.IntPtr,System.Int32)`
+- `UnityEngine.SpriteMask::get_backSortingOrder_Injected(System.IntPtr)`
+- `UnityEngine.SpriteMask::set_backSortingOrder_Injected(System.IntPtr,System.Int32)`
+- `UnityEngine.SpriteMask::get_alphaCutoff_Injected(System.IntPtr)`
+- `UnityEngine.SpriteMask::set_alphaCutoff_Injected(System.IntPtr,System.Single)`
+- `UnityEngine.SpriteMask::get_sprite_Injected(System.IntPtr)`
+- `UnityEngine.SpriteMask::set_sprite_Injected(System.IntPtr,System.IntPtr)`
+- `UnityEngine.SpriteMask::get_isCustomRangeActive_Injected(System.IntPtr)`
+- `UnityEngine.SpriteMask::set_isCustomRangeActive_Injected(System.IntPtr,System.Boolean)`
+- `UnityEngine.SpriteMask::get_spriteSortPoint_Injected(System.IntPtr)`
+- `UnityEngine.SpriteMask::set_spriteSortPoint_Injected(System.IntPtr,UnityEngine.SpriteSortPoint)`
+- `UnityEngine.SpriteMask::get_maskSource_Injected(System.IntPtr)`
+- `UnityEngine.SpriteMask::set_maskSource_Injected(System.IntPtr,UnityEngine.SpriteMask/MaskSource)`
+- `UnityEngine.SpriteMask::get_cachedSupportedRenderer_Injected(System.IntPtr)`
+- `UnityEngine.SpriteMask::GetSpriteBounds_Injected(System.IntPtr,UnityEngine.Bounds&)`
+- `UnityEngine.SpriteMaskUtility::HasSpriteMaskInLayerRange_Injected(UnityEngine.Rendering.SortingLayerRange&)`
+- `UnityEngine.SpriteMaskUtility`
+- `HasSpriteMaskInLayerRange_Injected`
+- `UnityEngine.SpriteMaskModule.dll`
+- `UnsafeQueueCustomWorkItem`
+
+**data_unity3d**：`114` 条
+- `SItem`
+- `Fitem`
+- `Citem`
+- `WriteMask`
+- `RemoveListItemA$`
+- `RemoveListItemA`
+- `DItem`
+- `FItem`
+- `ShopItemDefini`
+- `BItem`
+- `=2gam[c_ritem`
+- `c_ritem`
+- `JItem`
+- `IItemSell`
+- `ItemTI`
+- `ItemDropGrad`
+- `oopItem`
+- `IFruitConfirm"`
+- `IFruitConfirm`
+- `Item BackgroundL`
+- `Item`
+- `uiTEM`
+- `iTEM`
+- `FieldItem@En`
+- `FieldItem`
+- `DropItemBase`
+- `FieldItem@Start`
+- `SpriteMas`
+- `HItemH`
+- `DropItemBas`
+- `AItem`
+- `WriteMask4`
+- `ForgeMaterial`
+- `WriteMask4v`
+- `ForgeMaterialInspector`
+- `ShopItem`
+- `SHOPITEM_BAKERY_BREADB`
+- `Lv":1,"appearRatio":10,"itemType":"Item"`
+- `itemType`
+- `Items for sa`
+- `Items`
+- `Shop for items`
+- `items`
+- `UI_CONFIRM_USE_ITEMJ`
+- `ITEM_TEX`
+- `eReallyp,Bsello,Oitem`
+- `Oitem`
+- `c{FRUIT_1z`
+- `FRUIT_1z`
+- `fruit bit`
+- `fruit`
+- `n":"Villains who sell the plundered items to o`
+- `r Kindheit zu ElitemD`
+- `ElitemD`
+- `litem`
+- `BITEM`
+- `item_fruit_common`
+- `YELLOWRAT_FRUIT_BLUi`
+- `YellowRat_Fruit_blu`
+- `UITEM_`
+- `u2_FRUIT`
+- `2_3_FRUITP`
+- `_3_FRUITP`
+- `!Rate":0.0},{"id":"DROP_STAGE_4_1_BREAD","type":"`
+- `f_FRUIT`
+- `ITEM_BREAD`
+- `GOLD","rate":100.0,"grades":[],"weight`
+- `item_fruit_green_01+`
+- `item_fruit_green_01`
+- `ItemAtlasK`
+- `CItem`
+- `SKILL_ICON_MANAGE_MON_GOLD_1o`
+- `item_fruit_yellow_02&`
+- `item_fruit_yellow_02`
+- `item_seed`
+- `ItemTr`
+- `item_gold"G`
+- `item_gold`
+- `item_fruit_blue`
+- `item_gold_0`
+
+**catalog_bin**：`9` 条
+- `UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider'`
+- `UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider`
+- `UnityEngine.ResourceManagement.ResourceProviders.SceneProvider`
+- `UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider`
+- `UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider`
+- `FunctionPopUp_SeedHero.prefab`
+- `InfoPopUp_Item.prefab`
+- `InfoPopUp_ItemLibrary.prefab`
+- `Base_PopUp_Fruit_Confirm.prefab`
+
+### heroes_units
+
+**global_metadata**：`500` 条
+- `Unity Cur.:`
+- `Unity`
+- `docs.unity3d.com`
+- `com.unity.render`
+- `unity3d`
+- `UnityPlayer`
+- `UnityUpgradable`
+- `UnityEngine`
+- `unitType`
+- `unity`
+- `HERO`
+- `FunctionPopUp_HeroCamp.prefabAssets`
+- `FunctionPopUp_HeroSelect.prefabAssets`
+- `FunctionPopUp_ReserveHeroCamp.prefabAssets`
+- `FunctionPopUp_ReturnHero.prefabAssets`
+- `InfoPopUp_FieldHero.prefabAssets`
+- `InfoPopUp_FieldUnit.prefabAssets`
+- `InfoPopUp_Hero.prefabAssets`
+- `InfoPopUp_HeroLibrary.prefabAssets`
+- `MenuPopUp_HeroList.prefabAssets`
+- `InfoPopUp_Portrait.prefabAssets`
+- `PortraitAtlasAtlas`
+- `UnityWebRequest`
+- `United`
+- `UnityTls`
+- `unit`
+- `values.FunctionKeyFunctionPopup_HeroRecruitGG`
+- `EmptyHEJSAHEROTOWN_SaveSnapshotsHERO_SWAPHHHH`
+- `com.unity.addressables`
+- `SystemMono.Unity.UnityTlsProviderMonoBehaviourMonoBtlsSslMonoBtlsX509StoreManager.Initialize`
+- `UniTask`
+- `UnityEngine.Component`
+- `UnityEngine.Object`
+- `RANK_UPRATIOS_OFFRC2RC4RECRUITREFLECTREGEX_DEFAULT_MATCH_TIMEOUTRENAMERESTRETRRETURN_HERORFC822`
+- `unity_builtin_extraResponseResponseCode`
+- `com.unity.collections`
+- `UnitySerializationHolder`
+- `ControllerTitleTitle_UnitTo`
+- `nullTrailerTraitTraitDefinitionTransfer`
+- `share.UNDERLAY_ONUNDYING_WILLUNITASK_MAX_POOLSIZEUNITY_BURST_DISABLE_COMPILATIONUNITY_UI_ALPHACLIPUNKNOWNUNKNOWN`
+- `thread.UniTaskLoopRunnerUpdateUnicodeUnicode`
+- `array.UniqueUnit`
+- `Unit`
+- `UnitDefinitionUnitDefinition`
+- `UnitSaveData`
+- `nullUnitStatDefinitionUnitVisualDefinitionUnity`
+- `alteredUnityWebRequest`
+- `handlerUnityWebRequest`
+- `timeoutUnityWebRequest`
+- `[AddUnitToAvailableParty] Party`
+- `AddUnitToAvailableParty`
+- `: Unit=[Alert: {0}:{1}][Ally 3-Chain]`
+- `[Debugger] UnitDefinition`
+- `UnitDefinition`
+- `! (Buildings/Units`
+- `Units`
+- `[GameSaveManager] Found {0} invalid unit(s) in save data:`
+- `[GameSaveManager] Invalid unit '{0}': {1}`
+- `[GameSaveManager] Missing category files - Core:{0}, Buildings:{1}, Units:{2}`
+- `[GameSaveManager] Moved {0}/{1} non-party unit(s) to reserve heroes.`
+- `[GameSaveManager] No party units to restore after reserve migration`
+- `[GameSaveManager] No reserve heroes to restore`
+- `[GameSaveManager] No units to restore`
+- `[GameSaveManager] No valid units to restore after validation`
+- `[GameSaveManager] Recruit list restored - {0} heroes`
+- `heroes`
+- `units`
+- `[GameSaveManager] Reserve heroes restored - {0} heroes`
+- `[GameSaveManager] RestoreUnitsFromSegmented - Units: {0}, Reserve: {1}`
+- `[GameSaveManager] Restoring {0} valid units (skipped {1} invalid)`
+- `RestoreUnitsFromSegmented`
+- `[GameSaveManager] Unit prefab not found:`
+- `[GameSaveManager] Units loaded`
+- `[GameSaveManager] Units restored - {0} valid units`
+- `[GameSaveManager] Units`
+- `[GameSaveManager] Units(sync)`
+- `(partyId={0}, unit={1}): {2}`
+- `(Core={0}, Buildings={1}, Units={2})`
+- `[Party] RemoveUnit: Promoted {0} to leader of Party {1}`
+- `[Party] RemoveUnit: Removing LEADER {0} from Party {1}. Members: {2}`
+
+**gameassembly**：`500` 条
+- `UnityEngine.Accessibility.AccessibilityAction::Internal_Destroy(System.IntPtr)`
+- `UnityEngine.Accessibility.AccessibilityAction`
+- `UnityEngine.Accessibility.AccessibilityManager::IsScreenReaderEnabled()`
+- `UnityEngine.Accessibility.AccessibilityManager`
+- `UnityEngine.Accessibility.AccessibilityManager::SendAccessibilityNotification(UnityEngine.Accessibility.AccessibilityNotificationContext&)`
+- `UnityEngine.Accessibility.AccessibilityNotificationContext`
+- `UnityEngine.Accessibility.AccessibilityManager::Lock()`
+- `UnityEngine.Accessibility.AccessibilityManager::Unlock()`
+- `UnityEngine.Accessibility.AccessibilityNodeManager::DestroyNativeNode(System.Int32,System.Int32)`
+- `UnityEngine.Accessibility.AccessibilityNodeManager`
+- `UnityEngine.Accessibility.AccessibilityNodeManager::SetActions(System.Int32,UnityEngine.Accessibility.AccessibilityAction[])`
+- `UnityEngine.Accessibility.AccessibilityNodeManager::SetFrame_Injected(System.Int32,UnityEngine.Rect&)`
+- `UnityEngine.Rect`
+- `UnityEngine.Accessibility.AccessibilityNodeManager::SetChildren_Injected(System.Int32,UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.Bindings.ManagedSpanWrapper`
+- `UnityEngine.AndroidJNI::FromReflectedMethod(System.IntPtr)`
+- `UnityEngine.AndroidJNI`
+- `UnityEngine.AndroidJNI::ExceptionOccurred()`
+- `UnityEngine.AndroidJNI::ExceptionClear()`
+- `UnityEngine.AndroidJNI::PushLocalFrame(System.Int32)`
+- `UnityEngine.AndroidJNI::PopLocalFrame(System.IntPtr)`
+- `UnityEngine.AndroidJNI::NewGlobalRef(System.IntPtr)`
+- `UnityEngine.AndroidJNI::QueueDeleteGlobalRef(System.IntPtr)`
+- `UnityEngine.AndroidJNI::NewWeakGlobalRef(System.IntPtr)`
+- `UnityEngine.AndroidJNI::DeleteWeakGlobalRef(System.IntPtr)`
+- `UnityEngine.AndroidJNI::NewLocalRef(System.IntPtr)`
+- `UnityEngine.AndroidJNI::DeleteLocalRef(System.IntPtr)`
+- `UnityEngine.AndroidJNI::IsSameObject(System.IntPtr,System.IntPtr)`
+- `UnityEngine.AndroidJNI::NewObjectA(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.jvalue`
+- `UnityEngine.AndroidJNI::GetObjectClass(System.IntPtr)`
+- `UnityEngine.AndroidJNI::CallObjectMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallIntMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallBooleanMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallShortMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallSByteMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallCharMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallFloatMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallDoubleMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallLongMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticObjectMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticIntMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticBooleanMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticShortMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticSByteMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticCharMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticFloatMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticDoubleMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::CallStaticLongMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)`
+- `UnityEngine.AndroidJNI::ToSByteArray(System.SByte*,System.Int32)`
+- `UnityEngine.AndroidJNI::ToCharArray(System.Char*,System.Int32)`
+- `UnityEngine.AndroidJNI::ToShortArray(System.Int16*,System.Int32)`
+- `UnityEngine.AndroidJNI::ToIntArray(System.Int32*,System.Int32)`
+- `UnityEngine.AndroidJNI::ToLongArray(System.Int64*,System.Int32)`
+- `UnityEngine.AndroidJNI::ToFloatArray(System.Single*,System.Int32)`
+- `UnityEngine.AndroidJNI::ToDoubleArray(System.Double*,System.Int32)`
+- `UnityEngine.AndroidJNI::ToObjectArray(System.IntPtr*,System.Int32,System.IntPtr)`
+- `UnityEngine.AndroidJNI::FromSByteArray(System.IntPtr)`
+- `UnityEngine.AndroidJNI::FromCharArray(System.IntPtr)`
+- `UnityEngine.AndroidJNI::FromShortArray(System.IntPtr)`
+- `UnityEngine.AndroidJNI::FromIntArray(System.IntPtr)`
+- `UnityEngine.AndroidJNI::FromLongArray(System.IntPtr)`
+- `UnityEngine.AndroidJNI::FromFloatArray(System.IntPtr)`
+- `UnityEngine.AndroidJNI::FromDoubleArray(System.IntPtr)`
+- `UnityEngine.AndroidJNI::GetArrayLength(System.IntPtr)`
+- `UnityEngine.AndroidJNI::NewObjectArray(System.Int32,System.IntPtr,System.IntPtr)`
+- `UnityEngine.AndroidJNI::GetObjectArrayElement(System.IntPtr,System.Int32)`
+- `UnityEngine.AndroidJNI::SetObjectArrayElement(System.IntPtr,System.Int32,System.IntPtr)`
+- `UnityEngine.AndroidJNI::ReleaseStringChars_Injected(UnityEngine.AndroidJNI/JStringBinding&)`
+- `UnityEngine.AndroidJNI::FindClass_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.AndroidJNI::GetMethodID_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.AndroidJNI::GetStaticMethodID_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.AndroidJNI::NewStringFromStr_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.AndroidJNI::GetStringCharsInternal_Injected(System.IntPtr,UnityEngine.AndroidJNI/JStringBinding&)`
+- `UnityEngine.AndroidJNI::CallStringMethodUnsafeInternal_Injected(System.IntPtr,System.IntPtr,UnityEngine.jvalue*,UnityEngine.AndroidJNI/JStringBinding&)`
+- `UnityEngine.AndroidJNI::CallStaticStringMethodUnsafeInternal_Injected(System.IntPtr,System.IntPtr,UnityEngine.jvalue*,UnityEngine.AndroidJNI/JStringBinding&)`
+- `UnityEngine.AndroidJNI::ConvertToBooleanArray_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.AndroidJNI::ToByteArray_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)`
+- `UnityEngine.AndroidJNI::FromBooleanArray_Injected(System.IntPtr,UnityEngine.Bindings.BlittableArrayWrapper&)`
+- `UnityEngine.Bindings.BlittableArrayWrapper`
+
+**data_unity3d**：`352` 条
+- `UnityFS`
+- `Resources/unity_builtin_extra2`
+- `unity_builtin_extra2`
+- `Library/unity default resource5`
+- `unity`
+- `CQ Hero Town*`
+- `Hero`
+- `AUnit`
+- `ForOpacityHero`
+- `Assets/Scenes/Title.unity`
+- `Title.unity`
+- `portraitL`
+- `oropacityherod`
+- `herodata`
+- `Rtrait`
+- `hero_house)`
+- `hero_house`
+- `UnityLighting`
+- `unity_`
+- `UNITY_SINGLE_PASS_*`
+- `UNITY_SINGLE_PASS_`
+- `UnityPer9`
+- `unity_MatrixVP(`
+- `unity_MatrixVP`
+- `UnityPerDraw`
+- `Toggle(UNITY_UI`
+- `UNITY_UI`
+- `UnityPerCamera`
+- `UNITY_UI_ALPHACLIP`
+- `qunity_M"`
+- `qunity_M`
+- `Library/unity default resources'`
+- `Unity.Burst.Intrinsics`
+- `IResultHerot`
+- `IFieldUnitInfo]`
+- `IFieldUnitInfo`
+- `FUnit`
+- `eUnit`
+- `Unity.VisualScripting`
+- `IUnitRela`
+- `lectUnit_T`
+- `FHerop`
+- `dHeroHp`
+- `UIHeroList`
+- `ghtUnitF3`
+- `UnitPortDefini`
+- `UnitInfo]`
+- `UnitInfo`
+- `Unit`
+- `Unity`
+- `HeroData`
+- `IUnitInvalidPor`
+- `IHeroFilter`
+- `rTraitSl`
+- `FrUnityOn`
+- `IHeroPortrai`
+- `VIUnit`
+- `IHero`
+- `OUnit`
+- `IHeroRecruit`
+- `UnityEngine.Localization.\`
+- `UnityEngine.Localization`
+- `ecialUnitAttribuZ`
+- `HeroRecruitD`
+- `serveHero`
+- `IReturnHeroC)`
+- `IReturnHeroC`
+- `iBHero-S`
+- `iBHero`
+- `YHUnitf`
+- `UnityEngine.UI.Extensions`
+- `math_unity_c`
+- `)bunity_`
+- `bunity_`
+- `unity_MatrixV`
+- `unity_FogStartm`
+- `unity_FogStart`
+- `UnityPerCamera,`
+- `unity_ObjectToWorld`
+- `UNIT_DISTANCE`
+
+**catalog_bin**：`71` 条
+- `UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider'`
+- `UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider`
+- `UnityD`
+- `UnityEngine`
+- `UnityEngine.ResourceManagement.ResourceProviders.SceneProvider`
+- `UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider`
+- `UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\594a6bba48654cb4919cc857f3757cf1_monoscripts_a47ff11a909e997d5db7b989685f6027.bundle`
+- `UnityEngine.AddressableAssets.Addressables.RuntimePath`
+- `594a6bba48654cb4919cc857f3757cf1_unitybuiltinassets_f5a375cdf6e5c2d699d3704e25945edc.bundle`
+- `a6bba48654cb4919cc857f3757cf1_unitybuiltinassets_f5a375cdf6e5c2d699d3704e25945edc.bundle`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\594a6bba48654cb4919cc857f3757cf1_unitybuiltinassets_f5a375cdf6e5c2d699d3704e25945edc.bundle`
+- `unitybuiltinassets`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\defaultlocalgroup_assets_all_455341cde1a32800b7f58e7647d9a120.bundleESA`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-assets-shared_assets_all.bundle`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-asset-tables-chinese(simplified)(zh)_assets_all.bundleI`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-asset-tables-chinese(traditional)(zh-tw)_assets_all.bundle\co`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-asset-tables-english(en)_assets_all.bundle`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-asset-tables-japanese(ja)_assets_all.bundle`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-asset-tables-korean(ko)_assets_all.bundle<`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-locales_assets_all.bundled`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-chinese(simplified)(zh)_assets_all.bundle`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-chinese(traditional)(zh-tw)_assets_all.bundle`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-english(en)_assets_all.bundle`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-french(fr)_assets_all.bundle9`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-german(de)_assets_all.bundle`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-japanese(ja)_assets_all.bundle\`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-korean(ko)_assets_all.bundle`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-portuguese(brazil)(pt-br)_assets_all.bundle`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-russian(ru)_assets_all_5649e94f5d9165e242d985913127a997.bundleVI`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-spanish(es)_assets_all.bundleY`
+- `{UnityEngine.AddressableAssets.Addressables.RuntimePath}\StandaloneWindows64\localization-string-tables-thai(th)_assets_all.bundleCLp`
+- `Hero/_Model`
+- `Hero`
+- `Char/Hero`
+- `Char/Hero/ArEL`
+- `Hero/Ar/GonZM`
+- `Hero/Ar/RcQ`
+- `Hero/Hu/CrowjS`
+- `Char/Hero/Hu`
+- `Hero/Hu/Maxi`
+- `Hero/Hu/No9`
+- `Char/Hero/Pa`
+- `Hero/Pa/Luci`
+- `Hero/Pa/Thor`
+- `Hero/Pa/V`
+- `Hero/Pr/Mew`
+- `Char/Hero/Pr'f`
+- `Char/Hero/Wa`
+- `Hero/Wa/Leon`
+- `Char/Hero/Wi`
+- `Hero_Common/Ar,z`
+- `Hero_Common`
+- `Hero_Common/Huz`
+- `Hero_Common/Pa`
+- `Hero_Common/Pr`
+- `Hero_Common/Wad`
+- `Hero_Common/Wi`
+- `FunctionPopUp_HeroCamp.prefab'`
+- `FunctionPopUp_HeroCamp.prefab`
+- `FunctionPopUp_HeroSelect.prefabt`
+- `FunctionPopUp_ReserveHeroCamp.prefab`
+- `FunctionPopUp_ReturnHero.prefab``
+- `FunctionPopUp_ReturnHero.prefab`
+- `FunctionPopUp_SeedHero.prefab`
+- `InfoPopUp_Hero.prefab`
+- `InfoPopUp_FieldHero.prefab`
+- `InfoPopUp_HeroField.prefab`
+- `InfoPopUp_HeroLibrary.prefab0`
+- `InfoPopUp_Portrait.prefab`
+- `MenuPopUp_HeroList.prefabc`
+
+### weapons_forges
+
+**global_metadata**：`360` 条
+- `weaponDefId`
+- `weapon`
+- `Base_PopUp_Sell_Weapon_Confirm.prefabAssets`
+- `FunctionPopUp_WeaponAutoSellSetting.prefabAssets`
+- `FunctionPopUp_WeaponList.prefabAssets`
+- `FunctionPopUp_WeaponTuning.prefabAssets`
+- `InfoPopUp_Weapon.prefabAssets`
+- `InfoPopUp_WeaponLibrary.prefabAssets`
+- `MenuPopUp_WeaponInven.prefabAssets`
+- `WeaponAtlasAtomic`
+- `forget`
+- `table.ForestGreenForgeForgeDefinitionForgeDefinition`
+- `Settings.WeWeaponWeaponDefinitionWeaponDefinition`
+- `forge`
+- `[GameSaveManager] Inventory weapons restored - {0} weapons`
+- `weapons`
+- `[SaveDataConverter] WeaponDefinition not found:`
+- `WeaponDefinition`
+- `[UIWeaponTuningFuncPopup]`
+- `UIWeaponTuningFuncPopup`
+- `foreachforestgreenforgecostformformatformatStringformatsformatterforwardButtonfrfr`
+- `forgeDef`
+- `get_forgeDef`
+- `<forgeDef>i__Field`
+- `<forgeDef>j__TPar`
+- `ForgetRuntimeAssignedWorkers`
+- `add_OnWeaponUpdate`
+- `remove_OnWeaponUpdate`
+- `InvokeWeaponUpdate`
+- `OnWeaponUpdate`
+- `GetWeaponSprite`
+- `weaponAtlas`
+- `totalForged`
+- `CheckForgeAchievements`
+- `CheckWeaponCodexAchievements`
+- `UnitWeaponCategory`
+- `CAT_MONSTER_WEAPON`
+- `WEAPON`
+- `GetWeaponResult`
+- `<GetWeaponResult>b__0`
+- `ForgeType`
+- `ForgeDefinition`
+- `Weapon`
+- `UNLOCK_MONSTER_WEAPON_CHANCE`
+- `weaponType`
+- `weaponSprite`
+- `forgecost`
+- `DiscoverWeapon`
+- `IsWeaponDiscovered`
+- `get_DiscoveredWeaponCount`
+- `_discoveredWeapons`
+- `DiscoveredWeaponCount`
+- `add_OnWeaponRedDotChanged`
+- `remove_OnWeaponRedDotChanged`
+- `HasNewWeapons`
+- `MarkAllWeaponsChecked`
+- `NotifyWeaponChanged`
+- `OnWeaponRedDotChanged`
+- `<HasNewWeapons>b__18_0`
+- `PlayPopupForge`
+- `PlayWeaponEquip`
+- `PlayWeaponReforge`
+- `sfxPopupForge`
+- `sfxWeaponEquip`
+- `sfxWeaponReforge`
+- `weaponDefs`
+- `UIForgeText`
+- `SetForgeSlot`
+- `SetWeapon`
+- `weaponTransform`
+- `weaponPortrait`
+- `weaponTooltipTrigger`
+- `_weapon`
+- `SetRewardWeapon`
+- `SetRewardWeaponRandomClass`
+- `weaponInfo`
+- `weaponSprites`
+- `randomClassWeapon`
+- `RequiresWeaponInventorySpace`
+- `SetWeaponGradeAndClass`
+
+**gameassembly**：`0` 条
+
+**data_unity3d**：`124` 条
+- `hweaponH`
+- `IWeaponSlo`
+- `WeaponAutoSell`
+- `UIWeaponToolti+`
+- `UIWeaponToolti`
+- `UIForge`
+- `Forge`
+- `WeaponSwitch`
+- `WeaponRect`
+- `WeaponInfoh`
+- `Btn_Black_Weapon`
+- `UI_WEAPON_INVENTOR`
+- `eWeapon`
+- `aWeapon`
+- `ForgeMaterial`
+- `TForgegd\|Inspect`
+- `TForgegd`
+- `ForgeMaterialInspector`
+- `SMITHY_WEAPON_SW_1R`
+- `iWeaponU`
+- `oweapon`
+- `UNLOCK_FORGE`
+- `Forge Efficienc`
+- `Forgeron venu d'une ville de f`
+- `Forgeron`
+- `r weapon`
+- `weapon`
+- `s that looked like weapons. He is now known`
+- `weapons`
+- `WEP_SW_1_1`
+- `Foogas's Forge`
+- `(Hero, Forge,8`
+- `oWEAPON\`
+- `oWEAPON`
+- `WEAPON"]},{"id":"`
+- `WEAPON`
+- `Weapon`
+- `WEP_SW_1_0"`
+- `WEP_SW_1_0`
+- `0,"forge`
+- `forge`
+- `weapon_R`
+- `WA_RB_BLAKE_WEAPON_`
+- `dWEP_WA`
+- `QWEP_P`
+- `WEP_HU_YS_HUMME`
+- `WA_LIMITED_RANNO_WEAPONv`
+- `weapon_L_temp`
+- `FORGE_0_0","ordera9`
+- `FORGE_0_0`
+- `nWEAPON`
+- `@fWEAPON`
+- `fWEAPON`
+- `+fWEAPON`
+- `IBRARY_WEP_SW_1_1]`
+- `IBRARY_WEP_SW_1_1`
+- `Sharkman_02_Weapon!`
+- `Sharkman_02_Weapon`
+- `WeaponAtlas1`
+- `5_Weapon_0`
+- `_Weapon_0`
+- `MON_WEAPON`
+- `Leon_5_Weapon_`
+- `fWeapon,`
+- `fWeapon`
+- `Dartagnan_5_Weapon_0`
+- `WeaponR`
+- `iWEAPON`
+- `Mon_Ogre_H_02_Weapon`
+- `Weaponr./`
+- `Weaponr`
+- `Neulsolgil_6_Weapon_0/`
+- `Neulsolgil_6_Weapon_0`
+- `MANAGE_MON_WEAPON_1y`
+- `Sigruna_6_Weapon_`
+- `Weapon_0"`
+- `Weapon_0`
+- `fWeapon&`
+- `Weaponiv/`
+- `Weaponiv`
+
+**catalog_bin**：`13` 条
+- `FunctionPopUp_WeaponInven.prefab`
+- `FunctionPopUp_WeaponInven_Select.prefab$`
+- `FunctionPopUp_WeaponInven_Select.prefab`
+- `FunctionPopUp_WeaponList.prefab{`
+- `FunctionPopUp_WeaponList.prefab`
+- `FunctionPopUp_WeaponTuning.prefab`
+- `InfoPopUp_Weapon.prefab`
+- `InfoPopUp_WeaponLibrary.prefab`
+- `MenuPopUp_WeaponInven.prefab`
+- `Base_PopUp_Sell_Bulk_Weapon_Confirm.prefab`
+- `Base_PopUp_Sell_Weapon_Confirm.prefab~`
+- `Base_PopUp_Sell_Weapon_Confirm.prefab`
+- `Bulk_Weapon`
+
+### buildings
+
+**global_metadata**：`321` 条
+- `Orchard_01.prefabAssets`
+- `Buildings`
+- `BuildingSprites`
+- `BuildingPopUp_Cabin.prefabAssets`
+- `BuildingPopUp_Deco.prefabAssets`
+- `BuildingPopUp_FameHall.prefabAssets`
+- `BuildingPopUp_Institute.prefabAssets`
+- `BuildingPopUp_Orchard.prefabAssets`
+- `BuildingPopUp_PoPo.prefabAssets`
+- `BuildingPopUp_Smithy.prefabAssets`
+- `BuildingPopUp_Wall.prefabAssets`
+- `MenuPopUP_Building.prefabAssets`
+- `BuildingPopUp_Arena.prefabAssets`
+- `PvpPopUp_Detail_Building.prefabAssets`
+- `Base_PopUp_Delete_Confirm_Building.prefabAssets`
+- `BuildingAtlasAtlas`
+- `wrong.BufferListBuildBuildCommandsListBuildMapCreatorBuildingBuildingDefinitionBuildingEffectPrefab`
+- `building`
+- `ORCHARDORCHARD_ORCHARD_CABINORCHARD_MAINORCHARD_SOILORCHARD_TREEOUOU`
+- `TEXT_UI_ALLTEXT_UI_ALL_PVPTEXT_UI_ATTACK_POWERTEXT_UI_AUTO_PLANTINGTEXT_UI_BAKERY_LEVEL_UP_`
+- `[BakeryLogics] Bakery initialized - Level: {0}, Capacity: {1}, FeedingTime: {2}s, ExpRate: {3}%`
+- `[BuildingBase] Failed to get sprite prefab for building: {0}, level: {1}`
+- `[BuildingBase] Failed to get sprite prefab on CompleteUpgrade: {0}, level: {1}`
+- `[BuildingBase] Failed to get sprite prefab on SetLevel: {0}, level: {1}`
+- `[BuildingBase] {0}`
+- `BuildingBase`
+- `[BuildingBase]`
+- `[BuildingManager] Initialized`
+- `[BuildingManager] Reset complete`
+- `[BuildingNpc] Failed to load Ferguroid prefab`
+- `[BuildingNpc] Failed to load NPC prefab:`
+- `[Building] [CDATA[`
+- `BuildingManager`
+- `BuildingNpc`
+- `Building`
+- `[GameManager] BuildingFactory`
+- `BuildingFactory`
+- `[GameSaveManager] Bakery shop list restored - {0} items`
+- `[GameSaveManager] Building restored: {0} (Level {1})`
+- `[GameSaveManager] BuildingFactory not found!`
+- `[GameSaveManager] Buildings restored - {0} buildings`
+- `[GameSaveManager] Buildings`
+- `buildings`
+- `[GameSaveManager] Buildings(sync)`
+- `! (Buildings/Units`
+- `[GameSaveManager] Failed to restore building`
+- `[GameSaveManager] Missing category files - Core:{0}, Buildings:{1}, Units:{2}`
+- `[GameSaveManager] No buildings to restore`
+- `[GameSaveManager] Smithy shop list restored - {0} items`
+- `(Core={0}, Buildings={1}, Units={2})`
+- `[OrchardTreeLogics] OrchardTreeView is missing on ORCHARD_TREE prefab.`
+- `ORCHARD_TREE`
+- `[ResourceManager] Building assets loaded: {0} (sprites: {1}, guide: {2})`
+- `[ResourceManager] Building effect prefab loaded:`
+- `[ResourceManager] Building effect prefab not found:`
+- `[ResourceManager] Building guide sprite prefab not found:`
+- `[ResourceManager] Building sprite not found for level {0}. Fallback to level 1: {1}`
+- `[ResourceManager] Building sprite prefab not found:`
+- `[ResourceManager] Failed to load Building_Build label:`
+- `[ResourceManager] Failed to load Building_Guide label:`
+- `[ResourceManager] Failed to load Building_Sprite label:`
+- `[ResourceManager] Invalid building effect name format:`
+- `[ResourceManager] Invalid building sprite name format:`
+- `Building_Build`
+- `Building_Guide`
+- `Building_Sprite`
+- `[SaveDataConverter] CreateBuildingsSaveData: ConvertBuildings`
+- `CreateBuildingsSaveData`
+- `ConvertBuildings`
+- `[UIBuildingBuySlot]`
+- `UIBuildingBuySlot`
+- `[UIOverlayHUD] Cannot save building edit mode while placement is active.`
+- `[Unit] GoToBakeryAsync error:`
+- `BuildingOutlineToggle`
+- `BasicBuilding`
+- `ResolveTargetBuilding`
+- `GetTargetBuilding`
+- `BuildingState`
+- `get_BuildingSprite`
+- `set_BuildingSprite`
+
+**gameassembly**：`0` 条
+
+**data_unity3d**：`60` 条
+- `BuildingClickFocusn`
+- `OrchardTreeBuilding`
+- `BuildingClickFocus`
+- `HUD_Buildingd`
+- `icBuilding#`
+- `icBuilding`
+- `TEXT_TOOLTIP_SELL_BUILDING`
+- `Building_Flag`
+- `Building_Bridge`
+- `SELL_BUILDINGH`
+- `LVUP_BUILDING`
+- `Buildingn`
+- `BUD_ORCHARD_MAIN_NAMi`
+- `BUD_TOWNHALL`
+- `BuildingPopUp_Hallt`
+- `Menu_BuildingD`
+- `BUD_ARENA_NAM`
+- `Building`
+- `SHOPITEM_BAKERY_BREADB`
+- `SMITHY_WEAPON_SW_1R`
+- `$Would you like to level up this building using {0}?`
+- `building`
+- `BUD_DECO`
+- `Building a T`
+- `Menu_Building`
+- `ORCHARD_DULLAHAs`
+- `Orchard_Dullahan=J`
+- `Orchard_Dullahan`
+- `Building,g`
+- `[{"id":"TOWNHALL","text":"TEXT_BUD_`
+- `TEXT_BUD_`
+- `"BUILDING","price":-1,"maxlevel":7,"`
+- `BUILDING`
+- `ORCHARD_MAIN`
+- `Building`4`
+- `Buildingh`
+- `Buildingr`
+- `BuildingL`
+- `Building\`
+- `Building^&B`
+- `deco_tree`
+- `Building3`
+- `deco_stone_streetlight36S`
+- `BuildingAtlasP`
+- `Building4:`
+- `Building4`
+- `deco_tree_1_legac`
+- `Buildingx`
+- `deco_ornamental_tree_2`
+- `BuildingAtlas3`
+- `Building8`
+- `Npc_Orchard_`
+- `BuildingzA?`
+- `BuildingzA`
+- `deco_bigtreeM`
+- `Building@i`
+- `Building<`
+- `MANAGE_ORCHARD_UNLOCK`
+- `orchard_main`
+- `orchard_m`
+
+**catalog_bin**：`87` 条
+- `Orchard_01.prefab`
+- `Building/ARENA_1S`
+- `Building`
+- `BuildingSprites`
+- `Buildings`
+- `BuildingSprites/DECOD`
+- `DECO_BIGTREE_1`
+- `DECO_BIGTREE_1.prefab`
+- `DECO_DEAD_TREE_1`
+- `DECO_DEAD_TREE_1.prefab`
+- `DECO_ORNAMENTAL_TREE_1`
+- `DECO_ORNAMENTAL_TREE_1.prefab:`
+- `DECO_ORNAMENTAL_TREE_1.prefab`
+- `DECO_ORNAMENTAL_TREE_2_1`
+- `DECO_ORNAMENTAL_TREE_2_1.prefab`
+- `DECO_STONE_STREETLIGHT_1`
+- `DECO_STONE_STREETLIGHT_1.prefab`
+- `DECO_STREET_LAMP_1`
+- `DECO_STREET_LAMP_1.prefab`
+- `DECO_TREE_1.prefab`
+- `ORCHARD_CABIN_1d`
+- `ORCHARD_CABIN_1.prefab`
+- `ORCHARD_MAIN_1`
+- `ORCHARD_MAIN_1.prefab`
+- `ORCHARD_MAIN_1_Build`
+- `ORCHARD_MAIN_1_Build.prefab4`
+- `ORCHARD_SOIL_1w`
+- `ORCHARD_SOIL_1.prefab`
+- `BuildingPopUp_Arena.prefab`
+- `BuildingPopUp_Cabin.prefab`
+- `BuildingPopUp_Deco.prefab`
+- `BuildingPopUp_FameHall.prefab<`
+- `BuildingPopUp_FameHall.prefab`
+- `BuildingPopUp_Institute.prefab`
+- `BuildingPopUp_Orchard.prefab`
+- `BuildingPopUp_PoPo.prefab#`
+- `BuildingPopUp_PoPo.prefab`
+- `BuildingPopUp_Smithy.prefabl`
+- `BuildingPopUp_Wall.prefab`
+- `MenuPopUP_Building.prefab`
+- `PvpPopUp_Detail_Building.prefab`
+- `Base_PopUp_Delete_Confirm_Building.prefab`
+- `Building_Sprite`
+- `Building/ARENA_1_Buildo`
+- `Building_Build`
+- `Building/BAKERY_1_Build`
+- `Building/BAKERY_2_BuildJ`
+- `Building/BAKERY_3_Build`
+- `Building/BARRACK_1_Build`
+- `Building/BARRACK_3_Build\|`
+- `Building/BARRACK_6_Build`
+- `Building/DECO`
+- `Building/DECO_BENCH_1`
+- `Building/DECO_CAT_1`
+- `Building/DECO_DEAD_TREE_1`
+- `Building/DECO_FENCE_1`
+- `Building/DECO_FLOWER`
+- `Building/DECO_LAB`
+- `Building/DECO_LIFT_1`
+- `Building/DECO_LOG_1,`
+- `Building/DECO_MEATS_1`
+- `Building/DECO_POISONr`
+- `Building/DECO_REAPER`
+- `Building/DECO_SIGNS_1.`
+- `Building/DECO_STATUE`
+- `Building/DECO_STONE`
+- `Building/DECO_WALL1_1`
+- `Building/DECO_WALL2_1e`
+- `Building/DECO_WALL3_1`
+- `Building/DECO_WARRIOR`
+- `Building/Guide_Hall_1`
+- `Building_GuideK`
+- `Building/Guide_Hall_2`
+- `Building/Guide`
+- `Building/INSTITUTE_1_Build`
+- `Building/ORCHARD_CABIN_1n`
+- `ORCHARD_CABIN_1n`
+- `Building/ORCHARD_MAIN_1`
+- `Building/ORCHARDU`
+- `Building/ORCHARD_SOIL_1`

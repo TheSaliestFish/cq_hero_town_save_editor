@@ -1,0 +1,5538 @@
+{
+  "save_dir": "C:\\Users\\qazws\\AppData\\LocalLow\\Loadcomplete\\CQ Hero Town\\76561199026769537",
+  "sections": {
+    "header": {
+      "file": "gamesave_header.dat",
+      "size": 336,
+      "last_write_time": "2026-06-06T19:23:14",
+      "checksum_ok": true,
+      "schema": {
+        "type": "dict",
+        "key_count": 6,
+        "keys": {
+          "buildingsTimestamp": "int",
+          "coreTimestamp": "int",
+          "lastSaveTimestamp": "int",
+          "settingsTimestamp": "int",
+          "unitsTimestamp": "int",
+          "version": "str"
+        }
+      }
+    },
+    "core": {
+      "file": "gamesave_core.dat",
+      "size": 487076,
+      "last_write_time": "2026-06-06T19:23:14",
+      "checksum_ok": true,
+      "schema": {
+        "type": "dict",
+        "key_count": 14,
+        "keys": {
+          "bakeryShopList": {
+            "type": "list",
+            "length": 3,
+            "sample_item_schemas": [
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "isSold": "bool",
+                  "priceGem": "int",
+                  "priceGold": "int",
+                  "priceHonor": "int",
+                  "shopItemDefId": "str"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "isSold": "bool",
+                  "priceGem": "int",
+                  "priceGold": "int",
+                  "priceHonor": "int",
+                  "shopItemDefId": "str"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "isSold": "bool",
+                  "priceGem": "int",
+                  "priceGold": "int",
+                  "priceHonor": "int",
+                  "shopItemDefId": "str"
+                }
+              }
+            ]
+          },
+          "fieldItems": {
+            "type": "list",
+            "length": 0,
+            "sample_item_schemas": []
+          },
+          "guideQuest": {
+            "type": "dict",
+            "key_count": 6,
+            "keys": {
+              "canClaimReward": "bool",
+              "currentProgress": "int",
+              "currentQuestOrder": "int",
+              "isCompleted": "bool",
+              "lastCompletedOrder": "int",
+              "loopQuestId": "str"
+            }
+          },
+          "inventoryItems": {
+            "type": "list",
+            "length": 19,
+            "sample_item_schemas": [
+              {
+                "type": "dict",
+                "key_count": 3,
+                "keys": {
+                  "count": "int",
+                  "itemId": "str",
+                  "newCount": "int"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 3,
+                "keys": {
+                  "count": "int",
+                  "itemId": "str",
+                  "newCount": "int"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 3,
+                "keys": {
+                  "count": "int",
+                  "itemId": "str",
+                  "newCount": "int"
+                }
+              }
+            ]
+          },
+          "inventoryWeapons": {
+            "type": "list",
+            "length": 375,
+            "sample_item_schemas": [
+              {
+                "type": "dict",
+                "key_count": 6,
+                "keys": {
+                  "forgeSlots": {
+                    "type": "list",
+                    "length": 2,
+                    "sample_item_schemas": [
+                      {
+                        "type": "dict",
+                        "key_count": 2,
+                        "keys": {
+                          "forgeDefId": "str",
+                          "isLocked": "bool"
+                        }
+                      },
+                      {
+                        "type": "dict",
+                        "key_count": 2,
+                        "keys": {
+                          "forgeDefId": "str",
+                          "isLocked": "bool"
+                        }
+                      }
+                    ]
+                  },
+                  "forgedCount": "int",
+                  "isNew": "bool",
+                  "isSellLocked": "bool",
+                  "resetCount": "int",
+                  "weaponDefId": "str"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 6,
+                "keys": {
+                  "forgeSlots": {
+                    "type": "list",
+                    "length": 2,
+                    "sample_item_schemas": [
+                      {
+                        "type": "dict",
+                        "key_count": 2,
+                        "keys": {
+                          "forgeDefId": "str",
+                          "isLocked": "bool"
+                        }
+                      },
+                      {
+                        "type": "dict",
+                        "key_count": 2,
+                        "keys": {
+                          "forgeDefId": "str",
+                          "isLocked": "bool"
+                        }
+                      }
+                    ]
+                  },
+                  "forgedCount": "int",
+                  "isNew": "bool",
+                  "isSellLocked": "bool",
+                  "resetCount": "int",
+                  "weaponDefId": "str"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 6,
+                "keys": {
+                  "forgeSlots": {
+                    "type": "list",
+                    "length": 2,
+                    "sample_item_schemas": [
+                      {
+                        "type": "dict",
+                        "key_count": 2,
+                        "keys": {
+                          "forgeDefId": "str",
+                          "isLocked": "bool"
+                        }
+                      },
+                      {
+                        "type": "dict",
+                        "key_count": 2,
+                        "keys": {
+                          "forgeDefId": "str",
+                          "isLocked": "bool"
+                        }
+                      }
+                    ]
+                  },
+                  "forgedCount": "int",
+                  "isNew": "bool",
+                  "isSellLocked": "bool",
+                  "resetCount": "int",
+                  "weaponDefId": "str"
+                }
+              }
+            ]
+          },
+          "library": {
+            "type": "dict",
+            "key_count": 5,
+            "keys": {
+              "claimedRewards": {
+                "type": "list",
+                "length": 505,
+                "sample_item_schemas": [
+                  "str",
+                  "str",
+                  "str"
+                ]
+              },
+              "discoveredHeroes": {
+                "type": "list",
+                "length": 294,
+                "sample_item_schemas": [
+                  "str",
+                  "str",
+                  "str"
+                ]
+              },
+              "discoveredItems": {
+                "type": "list",
+                "length": 25,
+                "sample_item_schemas": [
+                  "str",
+                  "str",
+                  "str"
+                ]
+              },
+              "discoveredMonsters": {
+                "type": "list",
+                "length": 102,
+                "sample_item_schemas": [
+                  "str",
+                  "str",
+                  "str"
+                ]
+              },
+              "discoveredWeapons": {
+                "type": "list",
+                "length": 84,
+                "sample_item_schemas": [
+                  "str",
+                  "str",
+                  "str"
+                ]
+              }
+            }
+          },
+          "monsterSummon": {
+            "type": "dict",
+            "key_count": 3,
+            "keys": {
+              "autoSummons": {
+                "type": "list",
+                "length": 0,
+                "sample_item_schemas": []
+              },
+              "portals": {
+                "type": "list",
+                "length": 3,
+                "sample_item_schemas": [
+                  {
+                    "type": "dict",
+                    "key_count": 5,
+                    "keys": {
+                      "autoSummons": {
+                        "type": "list",
+                        "length": 39,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "portalId": "str",
+                      "portalInstanceId": "str",
+                      "portalTileX": "int",
+                      "summonCounts": {
+                        "type": "list",
+                        "length": 1,
+                        "sample_item_schemas": [
+                          "dict"
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "type": "dict",
+                    "key_count": 5,
+                    "keys": {
+                      "autoSummons": {
+                        "type": "list",
+                        "length": 31,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "portalId": "str",
+                      "portalInstanceId": "str",
+                      "portalTileX": "int",
+                      "summonCounts": {
+                        "type": "list",
+                        "length": 1,
+                        "sample_item_schemas": [
+                          "dict"
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "type": "dict",
+                    "key_count": 5,
+                    "keys": {
+                      "autoSummons": {
+                        "type": "list",
+                        "length": 23,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "portalId": "str",
+                      "portalInstanceId": "str",
+                      "portalTileX": "int",
+                      "summonCounts": {
+                        "type": "list",
+                        "length": 1,
+                        "sample_item_schemas": [
+                          "dict"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "summonCounts": {
+                "type": "list",
+                "length": 0,
+                "sample_item_schemas": []
+              }
+            }
+          },
+          "popoShopList": {
+            "type": "list",
+            "length": 3,
+            "sample_item_schemas": [
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "isSold": "bool",
+                  "priceGem": "int",
+                  "priceGold": "int",
+                  "priceHonor": "int",
+                  "shopItemDefId": "str"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "isSold": "bool",
+                  "priceGem": "int",
+                  "priceGold": "int",
+                  "priceHonor": "int",
+                  "shopItemDefId": "str"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "isSold": "bool",
+                  "priceGem": "int",
+                  "priceGold": "int",
+                  "priceHonor": "int",
+                  "shopItemDefId": "str"
+                }
+              }
+            ]
+          },
+          "redDot": {
+            "type": "dict",
+            "key_count": 6,
+            "keys": {
+              "newBookIds": {
+                "type": "list",
+                "length": 0,
+                "sample_item_schemas": []
+              },
+              "newBuildingIds": {
+                "type": "list",
+                "length": 0,
+                "sample_item_schemas": []
+              },
+              "newLibraryIds": {
+                "type": "list",
+                "length": 0,
+                "sample_item_schemas": []
+              },
+              "newWeaponIds": {
+                "type": "list",
+                "length": 0,
+                "sample_item_schemas": []
+              },
+              "trackedPromotableUnitIds": {
+                "type": "list",
+                "length": 0,
+                "sample_item_schemas": []
+              },
+              "uncheckedPromotableUnitIds": {
+                "type": "list",
+                "length": 0,
+                "sample_item_schemas": []
+              }
+            }
+          },
+          "saveTimestamp": "int",
+          "smithyShopList": {
+            "type": "list",
+            "length": 3,
+            "sample_item_schemas": [
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "isSold": "bool",
+                  "priceGem": "int",
+                  "priceGold": "int",
+                  "priceHonor": "int",
+                  "shopItemDefId": "str"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "isSold": "bool",
+                  "priceGem": "int",
+                  "priceGold": "int",
+                  "priceHonor": "int",
+                  "shopItemDefId": "str"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "isSold": "bool",
+                  "priceGem": "int",
+                  "priceGold": "int",
+                  "priceHonor": "int",
+                  "shopItemDefId": "str"
+                }
+              }
+            ]
+          },
+          "stats": {
+            "type": "dict",
+            "key_count": 29,
+            "keys": {
+              "pvpRecords": {
+                "type": "list",
+                "length": 10,
+                "sample_item_schemas": [
+                  {
+                    "type": "dict",
+                    "key_count": 10,
+                    "keys": {
+                      "allyRecords": {
+                        "type": "list",
+                        "length": 12,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "battleDuration": "float",
+                      "enemyRecords": {
+                        "type": "list",
+                        "length": 12,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "isWin": "bool",
+                      "mvpDealerDefId": "str",
+                      "mvpHealerDefId": "str",
+                      "mvpTankerDefId": "str",
+                      "opponentId": "str",
+                      "opponentLevel": "int",
+                      "opponentName": "str"
+                    }
+                  },
+                  {
+                    "type": "dict",
+                    "key_count": 10,
+                    "keys": {
+                      "allyRecords": {
+                        "type": "list",
+                        "length": 12,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "battleDuration": "float",
+                      "enemyRecords": {
+                        "type": "list",
+                        "length": 12,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "isWin": "bool",
+                      "mvpDealerDefId": "str",
+                      "mvpHealerDefId": "str",
+                      "mvpTankerDefId": "str",
+                      "opponentId": "str",
+                      "opponentLevel": "int",
+                      "opponentName": "str"
+                    }
+                  },
+                  {
+                    "type": "dict",
+                    "key_count": 10,
+                    "keys": {
+                      "allyRecords": {
+                        "type": "list",
+                        "length": 3,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "battleDuration": "float",
+                      "enemyRecords": {
+                        "type": "list",
+                        "length": 3,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "isWin": "bool",
+                      "mvpDealerDefId": "str",
+                      "mvpHealerDefId": "str",
+                      "mvpTankerDefId": "str",
+                      "opponentId": "str",
+                      "opponentLevel": "int",
+                      "opponentName": "str"
+                    }
+                  }
+                ]
+              },
+              "totalBossChallenges": "int",
+              "totalBreadAcquired": "int",
+              "totalBreadUsed": "int",
+              "totalDecoBuilt": "int",
+              "totalDuelWins": "int",
+              "totalDuels": "int",
+              "totalFruitUsed": "int",
+              "totalGemEarned": "int",
+              "totalGemSpent": "int",
+              "totalGoldEarned": "int",
+              "totalGoldSpent": "int",
+              "totalGroupDuelWins": "int",
+              "totalGroupDuels": "int",
+              "totalHeroesRecruited": "int",
+              "totalHeroesReleased": "int",
+              "totalHonorEarned": "int",
+              "totalHonorSpent": "int",
+              "totalKills": "int",
+              "totalNormalDuelWins": "int",
+              "totalNormalDuels": "int",
+              "totalOrchardHarvested": "int",
+              "totalOrchardPlanted": "int",
+              "totalPromotions": "int",
+              "totalReturns": "int",
+              "totalWeaponsAcquired": "int",
+              "totalWeaponsEnhanced": "int",
+              "totalWeaponsForged": "int",
+              "totalWeaponsSold": "int"
+            }
+          },
+          "userData": {
+            "type": "dict",
+            "key_count": 42,
+            "keys": {
+              "bakeryManualRestockCount": "int",
+              "bakeryRestockRemainingTime": "float",
+              "bossStageCooldownEndTime": "int",
+              "bossStageCooldownRemainingTime": "float",
+              "chocolabotBestResult": {
+                "type": "dict",
+                "key_count": 7,
+                "keys": {
+                  "cardsByGrade": {
+                    "type": "list",
+                    "length": 5,
+                    "sample_item_schemas": [
+                      "int",
+                      "int",
+                      "int"
+                    ]
+                  },
+                  "partyUnitIds": {
+                    "type": "list",
+                    "length": 12,
+                    "sample_item_schemas": [
+                      "str",
+                      "str",
+                      "str"
+                    ]
+                  },
+                  "reachedStage": "int",
+                  "totalCalories": "int",
+                  "totalDamage": "float",
+                  "totalHeal": "float",
+                  "totalTaken": "float"
+                }
+              },
+              "chocolabotBestStage": "int",
+              "fameHallGoldCount": "int",
+              "fameHallLastGoldTime": "int",
+              "fieldSizeCurrentWidth": "int",
+              "fieldSizeLevel": "int",
+              "gem": "int",
+              "gold": "int",
+              "hardLevel": "int",
+              "hasFieldSizeCurrentWidth": "bool",
+              "honor": "int",
+              "honorGenElapsedTime": "float",
+              "level": "int",
+              "manualRestockCount": "int",
+              "nextBakeryRestockTime": "int",
+              "nextPopoRestockTime": "int",
+              "nextRestockTime": "int",
+              "nextSmithyRestockTime": "int",
+              "orchardLayoutApplied": "bool",
+              "orchardLayoutAppliedOffset": "int",
+              "popoFriendship": "int",
+              "popoManualRestockCount": "int",
+              "popoRestockRemainingTime": "float",
+              "popoShopLevel": "int",
+              "pvpSoloRating": "int",
+              "pvpTeamRating": "int",
+              "queuedResearchSkillId": "str",
+              "queuedResearchSkillIds": {
+                "type": "list",
+                "length": 0,
+                "sample_item_schemas": []
+              },
+              "researchRemainingTime": "float",
+              "researchingSkillId": "str",
+              "restockRemainingTime": "float",
+              "smithyManualRestockCount": "int",
+              "smithyRestockRemainingTime": "float",
+              "ticket": "int",
+              "userSkills": {
+                "type": "list",
+                "length": 283,
+                "sample_item_schemas": [
+                  "str",
+                  "str",
+                  "str"
+                ]
+              },
+              "weaponAutoSellEnabled": "bool",
+              "weaponAutoSellMaxForgeSlotCount": "int",
+              "weaponAutoSellMaxGrade": "int"
+            }
+          },
+          "version": "str"
+        }
+      }
+    },
+    "buildings": {
+      "file": "gamesave_buildings.dat",
+      "size": 180600,
+      "last_write_time": "2026-06-06T19:23:14",
+      "checksum_ok": true,
+      "schema": {
+        "type": "dict",
+        "key_count": 3,
+        "keys": {
+          "buildings": {
+            "type": "list",
+            "length": 133,
+            "sample_item_schemas": [
+              {
+                "type": "dict",
+                "key_count": 24,
+                "keys": {
+                  "assignedWorkerInstanceIds": {
+                    "type": "list",
+                    "length": 0,
+                    "sample_item_schemas": []
+                  },
+                  "buildingDefId": "str",
+                  "instanceId": "str",
+                  "isFlipped": "bool",
+                  "isUpgrading": "bool",
+                  "layer": "int",
+                  "level": "int",
+                  "occupiedTileXs": {
+                    "type": "list",
+                    "length": 6,
+                    "sample_item_schemas": [
+                      "int",
+                      "int",
+                      "int"
+                    ]
+                  },
+                  "orchardActiveGrowthSeconds": "float",
+                  "orchardAssignedHeroLevelSum": "int",
+                  "orchardBaseGrowthSeconds": "float",
+                  "orchardCabinAutoPlant": "bool",
+                  "orchardCabinRemainingPlantCount": "int",
+                  "orchardCabinSeedId": "str",
+                  "orchardDropId": "str",
+                  "orchardGrowthSeconds": "float",
+                  "orchardIsHarvestReady": "bool",
+                  "orchardLastGrowthTickUnixTime": "int",
+                  "orchardPlantedUnixTime": "int",
+                  "orchardSeedId": "str",
+                  "orchardTreeId": "str",
+                  "orchardVisualStage": "int",
+                  "targetLevel": "int",
+                  "upgradeRemainingTime": "float"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 24,
+                "keys": {
+                  "assignedWorkerInstanceIds": {
+                    "type": "list",
+                    "length": 0,
+                    "sample_item_schemas": []
+                  },
+                  "buildingDefId": "str",
+                  "instanceId": "str",
+                  "isFlipped": "bool",
+                  "isUpgrading": "bool",
+                  "layer": "int",
+                  "level": "int",
+                  "occupiedTileXs": {
+                    "type": "list",
+                    "length": 4,
+                    "sample_item_schemas": [
+                      "int",
+                      "int",
+                      "int"
+                    ]
+                  },
+                  "orchardActiveGrowthSeconds": "float",
+                  "orchardAssignedHeroLevelSum": "int",
+                  "orchardBaseGrowthSeconds": "float",
+                  "orchardCabinAutoPlant": "bool",
+                  "orchardCabinRemainingPlantCount": "int",
+                  "orchardCabinSeedId": "str",
+                  "orchardDropId": "str",
+                  "orchardGrowthSeconds": "float",
+                  "orchardIsHarvestReady": "bool",
+                  "orchardLastGrowthTickUnixTime": "int",
+                  "orchardPlantedUnixTime": "int",
+                  "orchardSeedId": "str",
+                  "orchardTreeId": "str",
+                  "orchardVisualStage": "int",
+                  "targetLevel": "int",
+                  "upgradeRemainingTime": "float"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 24,
+                "keys": {
+                  "assignedWorkerInstanceIds": {
+                    "type": "list",
+                    "length": 0,
+                    "sample_item_schemas": []
+                  },
+                  "buildingDefId": "str",
+                  "instanceId": "str",
+                  "isFlipped": "bool",
+                  "isUpgrading": "bool",
+                  "layer": "int",
+                  "level": "int",
+                  "occupiedTileXs": {
+                    "type": "list",
+                    "length": 3,
+                    "sample_item_schemas": [
+                      "int",
+                      "int",
+                      "int"
+                    ]
+                  },
+                  "orchardActiveGrowthSeconds": "float",
+                  "orchardAssignedHeroLevelSum": "int",
+                  "orchardBaseGrowthSeconds": "float",
+                  "orchardCabinAutoPlant": "bool",
+                  "orchardCabinRemainingPlantCount": "int",
+                  "orchardCabinSeedId": "str",
+                  "orchardDropId": "str",
+                  "orchardGrowthSeconds": "float",
+                  "orchardIsHarvestReady": "bool",
+                  "orchardLastGrowthTickUnixTime": "int",
+                  "orchardPlantedUnixTime": "int",
+                  "orchardSeedId": "str",
+                  "orchardTreeId": "str",
+                  "orchardVisualStage": "int",
+                  "targetLevel": "int",
+                  "upgradeRemainingTime": "float"
+                }
+              }
+            ]
+          },
+          "saveTimestamp": "int",
+          "version": "str"
+        }
+      }
+    },
+    "units": {
+      "file": "gamesave_units.dat",
+      "size": 147556,
+      "last_write_time": "2026-06-06T19:23:11",
+      "checksum_ok": true,
+      "schema": {
+        "type": "dict",
+        "key_count": 6,
+        "keys": {
+          "recruitList": {
+            "type": "list",
+            "length": 6,
+            "sample_item_schemas": [
+              {
+                "type": "dict",
+                "key_count": 6,
+                "keys": {
+                  "isSold": "bool",
+                  "price": "int",
+                  "traitIds": {
+                    "type": "list",
+                    "length": 3,
+                    "sample_item_schemas": [
+                      "str",
+                      "str",
+                      "str"
+                    ]
+                  },
+                  "unitDefId": "str",
+                  "unitLevel": "int",
+                  "unitName": "str"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 6,
+                "keys": {
+                  "isSold": "bool",
+                  "price": "int",
+                  "traitIds": {
+                    "type": "list",
+                    "length": 3,
+                    "sample_item_schemas": [
+                      "str",
+                      "str",
+                      "str"
+                    ]
+                  },
+                  "unitDefId": "str",
+                  "unitLevel": "int",
+                  "unitName": "str"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 6,
+                "keys": {
+                  "isSold": "bool",
+                  "price": "int",
+                  "traitIds": {
+                    "type": "list",
+                    "length": 3,
+                    "sample_item_schemas": [
+                      "str",
+                      "str",
+                      "str"
+                    ]
+                  },
+                  "unitDefId": "str",
+                  "unitLevel": "int",
+                  "unitName": "str"
+                }
+              }
+            ]
+          },
+          "reserveHeroes": {
+            "type": "list",
+            "length": 72,
+            "sample_item_schemas": [
+              {
+                "type": "dict",
+                "key_count": 12,
+                "keys": {
+                  "chainCount": "int",
+                  "exp": "float",
+                  "hp": "float",
+                  "instanceId": "str",
+                  "isLocked": "bool",
+                  "isTownWanderEnabled": "bool",
+                  "level": "int",
+                  "starve": "float",
+                  "traitIds": {
+                    "type": "list",
+                    "length": 3,
+                    "sample_item_schemas": [
+                      "str",
+                      "str",
+                      "str"
+                    ]
+                  },
+                  "unitDefId": "str",
+                  "unitName": "str",
+                  "weapon": {
+                    "type": "dict",
+                    "key_count": 6,
+                    "keys": {
+                      "forgeSlots": {
+                        "type": "list",
+                        "length": 0,
+                        "sample_item_schemas": []
+                      },
+                      "forgedCount": "int",
+                      "isNew": "bool",
+                      "isSellLocked": "bool",
+                      "resetCount": "int",
+                      "weaponDefId": "str"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 12,
+                "keys": {
+                  "chainCount": "int",
+                  "exp": "float",
+                  "hp": "float",
+                  "instanceId": "str",
+                  "isLocked": "bool",
+                  "isTownWanderEnabled": "bool",
+                  "level": "int",
+                  "starve": "float",
+                  "traitIds": {
+                    "type": "list",
+                    "length": 2,
+                    "sample_item_schemas": [
+                      "str",
+                      "str"
+                    ]
+                  },
+                  "unitDefId": "str",
+                  "unitName": "str",
+                  "weapon": {
+                    "type": "dict",
+                    "key_count": 6,
+                    "keys": {
+                      "forgeSlots": {
+                        "type": "list",
+                        "length": 0,
+                        "sample_item_schemas": []
+                      },
+                      "forgedCount": "int",
+                      "isNew": "bool",
+                      "isSellLocked": "bool",
+                      "resetCount": "int",
+                      "weaponDefId": "str"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 12,
+                "keys": {
+                  "chainCount": "int",
+                  "exp": "float",
+                  "hp": "float",
+                  "instanceId": "str",
+                  "isLocked": "bool",
+                  "isTownWanderEnabled": "bool",
+                  "level": "int",
+                  "starve": "float",
+                  "traitIds": {
+                    "type": "list",
+                    "length": 3,
+                    "sample_item_schemas": [
+                      "str",
+                      "str",
+                      "str"
+                    ]
+                  },
+                  "unitDefId": "str",
+                  "unitName": "str",
+                  "weapon": {
+                    "type": "dict",
+                    "key_count": 6,
+                    "keys": {
+                      "forgeSlots": {
+                        "type": "list",
+                        "length": 0,
+                        "sample_item_schemas": []
+                      },
+                      "forgedCount": "int",
+                      "isNew": "bool",
+                      "isSellLocked": "bool",
+                      "resetCount": "int",
+                      "weaponDefId": "str"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "returnedHeroes": {
+            "type": "list",
+            "length": 196,
+            "sample_item_schemas": [
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "id": "str",
+                  "level": "int",
+                  "name": "str",
+                  "portrait": "str",
+                  "rank": "int"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "id": "str",
+                  "level": "int",
+                  "name": "str",
+                  "portrait": "str",
+                  "rank": "int"
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 5,
+                "keys": {
+                  "id": "str",
+                  "level": "int",
+                  "name": "str",
+                  "portrait": "str",
+                  "rank": "int"
+                }
+              }
+            ]
+          },
+          "saveTimestamp": "int",
+          "units": {
+            "type": "list",
+            "length": 12,
+            "sample_item_schemas": [
+              {
+                "type": "dict",
+                "key_count": 18,
+                "keys": {
+                  "chainCount": "int",
+                  "exp": "float",
+                  "fatigue": "int",
+                  "hp": "float",
+                  "instanceId": "str",
+                  "isDead": "bool",
+                  "isLeader": "bool",
+                  "isLocked": "bool",
+                  "level": "int",
+                  "partyId": "int",
+                  "positionX": "float",
+                  "positionY": "float",
+                  "respawnRemainingTime": "float",
+                  "starve": "float",
+                  "traitIds": {
+                    "type": "list",
+                    "length": 3,
+                    "sample_item_schemas": [
+                      "str",
+                      "str",
+                      "str"
+                    ]
+                  },
+                  "unitDefId": "str",
+                  "unitName": "str",
+                  "weapon": {
+                    "type": "dict",
+                    "key_count": 6,
+                    "keys": {
+                      "forgeSlots": {
+                        "type": "list",
+                        "length": 2,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "forgedCount": "int",
+                      "isNew": "bool",
+                      "isSellLocked": "bool",
+                      "resetCount": "int",
+                      "weaponDefId": "str"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 18,
+                "keys": {
+                  "chainCount": "int",
+                  "exp": "float",
+                  "fatigue": "int",
+                  "hp": "float",
+                  "instanceId": "str",
+                  "isDead": "bool",
+                  "isLeader": "bool",
+                  "isLocked": "bool",
+                  "level": "int",
+                  "partyId": "int",
+                  "positionX": "float",
+                  "positionY": "float",
+                  "respawnRemainingTime": "float",
+                  "starve": "float",
+                  "traitIds": {
+                    "type": "list",
+                    "length": 3,
+                    "sample_item_schemas": [
+                      "str",
+                      "str",
+                      "str"
+                    ]
+                  },
+                  "unitDefId": "str",
+                  "unitName": "str",
+                  "weapon": {
+                    "type": "dict",
+                    "key_count": 6,
+                    "keys": {
+                      "forgeSlots": {
+                        "type": "list",
+                        "length": 2,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "forgedCount": "int",
+                      "isNew": "bool",
+                      "isSellLocked": "bool",
+                      "resetCount": "int",
+                      "weaponDefId": "str"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "dict",
+                "key_count": 18,
+                "keys": {
+                  "chainCount": "int",
+                  "exp": "float",
+                  "fatigue": "int",
+                  "hp": "float",
+                  "instanceId": "str",
+                  "isDead": "bool",
+                  "isLeader": "bool",
+                  "isLocked": "bool",
+                  "level": "int",
+                  "partyId": "int",
+                  "positionX": "float",
+                  "positionY": "float",
+                  "respawnRemainingTime": "float",
+                  "starve": "float",
+                  "traitIds": {
+                    "type": "list",
+                    "length": 3,
+                    "sample_item_schemas": [
+                      "str",
+                      "str",
+                      "str"
+                    ]
+                  },
+                  "unitDefId": "str",
+                  "unitName": "str",
+                  "weapon": {
+                    "type": "dict",
+                    "key_count": 6,
+                    "keys": {
+                      "forgeSlots": {
+                        "type": "list",
+                        "length": 2,
+                        "sample_item_schemas": [
+                          "dict",
+                          "dict"
+                        ]
+                      },
+                      "forgedCount": "int",
+                      "isNew": "bool",
+                      "isSellLocked": "bool",
+                      "resetCount": "int",
+                      "weaponDefId": "str"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "version": "str"
+        }
+      }
+    },
+    "settings": {
+      "file": "gamesave_settings.dat",
+      "size": 1272,
+      "last_write_time": "2026-06-06T19:23:11",
+      "checksum_ok": true,
+      "schema": {
+        "type": "dict",
+        "key_count": 3,
+        "keys": {
+          "saveTimestamp": "int",
+          "userSettings": {
+            "type": "dict",
+            "key_count": 27,
+            "keys": {
+              "background": "bool",
+              "hasWindowFrame": "bool",
+              "isBgmMute": "bool",
+              "isBorder": "bool",
+              "isCameraAutoMove": "bool",
+              "isCloud": "bool",
+              "isDamageText": "bool",
+              "isFullscreen": "bool",
+              "isMasterMute": "bool",
+              "isMute": "bool",
+              "isSfxMute": "bool",
+              "isWindowTop": "bool",
+              "languageIndex": "int",
+              "masterVolume": "float",
+              "mouseScrollSpeed": "float",
+              "musicIndex": "int",
+              "musicVolume": "float",
+              "questPopupPosX": "float",
+              "questPopupPosY": "float",
+              "scrollSpeed": "float",
+              "sfxVolume": "float",
+              "uiScale": "float",
+              "windowH": "float",
+              "windowW": "float",
+              "windowX": "float",
+              "windowY": "float",
+              "worldScale": "float"
+            }
+          },
+          "version": "str"
+        }
+      }
+    }
+  },
+  "observed_ids": {
+    "itemIds": [
+      "ITEM_BREAD_4",
+      "ITEM_BREAD_5",
+      "ITEM_BREAD_6",
+      "ITEM_FRUIT_2_1",
+      "ITEM_FRUIT_2_2",
+      "ITEM_FRUIT_3_1",
+      "ITEM_FRUIT_3_2",
+      "ITEM_FRUIT_4_1",
+      "ITEM_FRUIT_4_2",
+      "ITEM_FRUIT_4_3",
+      "ITEM_FRUIT_5_3",
+      "ITEM_GOLD_1",
+      "ITEM_GOLD_2",
+      "ITEM_GOLD_3",
+      "ITEM_SEED_1",
+      "ITEM_SEED_2",
+      "ITEM_SEED_3",
+      "ITEM_SEED_4",
+      "ITEM_SEED_5"
+    ],
+    "inventoryWeaponDefIds": [
+      "WEP_BO_6_1",
+      "WEP_GU_6_1",
+      "WEP_HA_6_1",
+      "WEP_OR_6_1",
+      "WEP_ST_6_1",
+      "WEP_SW_6_1"
+    ],
+    "inventoryForgeDefIds": [
+      "FORGE_0_0"
+    ],
+    "heroGroups": {
+      "units": {
+        "count": 12,
+        "fields": {
+          "chainCount": 12,
+          "exp": 12,
+          "fatigue": 12,
+          "hp": 12,
+          "instanceId": 12,
+          "isDead": 12,
+          "isLeader": 12,
+          "isLocked": 12,
+          "level": 12,
+          "partyId": 12,
+          "positionX": 12,
+          "positionY": 12,
+          "respawnRemainingTime": 12,
+          "starve": 12,
+          "traitIds": 12,
+          "unitDefId": 12,
+          "unitName": 12,
+          "weapon": 12
+        },
+        "units": [
+          {
+            "unitDefId": "CHA_AR_6_3",
+            "unitName": "月弓一号"
+          },
+          {
+            "unitDefId": "CHA_AR_6_3",
+            "unitName": "月弓二号"
+          },
+          {
+            "unitDefId": "CHA_HU_6_7",
+            "unitName": "乌鸦一号"
+          },
+          {
+            "unitDefId": "CHA_HU_6_7",
+            "unitName": "乌鸦二号"
+          },
+          {
+            "unitDefId": "CHA_PR_6_1",
+            "unitName": "玛丽亚一号"
+          },
+          {
+            "unitDefId": "CHA_PR_6_1",
+            "unitName": "玛丽亚二号"
+          },
+          {
+            "unitDefId": "CHA_PR_6_5",
+            "unitName": "南丁一号"
+          },
+          {
+            "unitDefId": "CHA_PR_6_5",
+            "unitName": "南丁二号"
+          },
+          {
+            "unitDefId": "CHA_WA_6_4",
+            "unitName": "瘸奈一号"
+          },
+          {
+            "unitDefId": "CHA_WA_6_4",
+            "unitName": "瘸奈二号"
+          },
+          {
+            "unitDefId": "CHA_WI_6_2",
+            "unitName": "瑞秋一号"
+          },
+          {
+            "unitDefId": "CHA_WI_6_2",
+            "unitName": "瑞秋二号"
+          }
+        ]
+      },
+      "reserveHeroes": {
+        "count": 72,
+        "fields": {
+          "chainCount": 72,
+          "exp": 72,
+          "hp": 72,
+          "instanceId": 72,
+          "isLocked": 72,
+          "isTownWanderEnabled": 72,
+          "level": 72,
+          "starve": 72,
+          "traitIds": 72,
+          "unitDefId": 72,
+          "unitName": 72,
+          "weapon": 72
+        },
+        "units": [
+          {
+            "unitDefId": "CHA_AR_2_6",
+            "unitName": "半精灵"
+          },
+          {
+            "unitDefId": "CHA_AR_3_1",
+            "unitName": "狐狸射手"
+          },
+          {
+            "unitDefId": "CHA_AR_3_4",
+            "unitName": "丝绒射手"
+          },
+          {
+            "unitDefId": "CHA_AR_3_5",
+            "unitName": "动物同好会"
+          },
+          {
+            "unitDefId": "CHA_AR_3_6",
+            "unitName": "扭蛋战队外"
+          },
+          {
+            "unitDefId": "CHA_AR_3_6",
+            "unitName": "扭蛋战队外"
+          },
+          {
+            "unitDefId": "CHA_AR_3_8",
+            "unitName": "弓道社员"
+          },
+          {
+            "unitDefId": "CHA_AR_6_1",
+            "unitName": "溪谷莉娜"
+          },
+          {
+            "unitDefId": "CHA_AR_6_2",
+            "unitName": "阿尔-零号机"
+          },
+          {
+            "unitDefId": "CHA_AR_6_3",
+            "unitName": "阿塔兰特"
+          },
+          {
+            "unitDefId": "CHA_AR_6_4",
+            "unitName": "辉夜姬"
+          },
+          {
+            "unitDefId": "CHA_AR_6_5",
+            "unitName": "园丁一号"
+          },
+          {
+            "unitDefId": "CHA_AR_6_5",
+            "unitName": "坤"
+          },
+          {
+            "unitDefId": "CHA_AR_6_7",
+            "unitName": "半藏"
+          },
+          {
+            "unitDefId": "CHA_HU_4_3",
+            "unitName": "斯嘉丽"
+          },
+          {
+            "unitDefId": "CHA_HU_4_4",
+            "unitName": "九妹"
+          },
+          {
+            "unitDefId": "CHA_HU_4_5",
+            "unitName": "斯派洛"
+          },
+          {
+            "unitDefId": "CHA_HU_4_7",
+            "unitName": "乌鸦"
+          },
+          {
+            "unitDefId": "CHA_HU_4_7",
+            "unitName": "乌鸦"
+          },
+          {
+            "unitDefId": "CHA_HU_6_1",
+            "unitName": "达达一号"
+          },
+          {
+            "unitDefId": "CHA_HU_6_3",
+            "unitName": "斯嘉丽"
+          },
+          {
+            "unitDefId": "CHA_HU_6_4",
+            "unitName": "九妹"
+          },
+          {
+            "unitDefId": "CHA_HU_6_5",
+            "unitName": "斯派洛"
+          },
+          {
+            "unitDefId": "CHA_HU_6_6",
+            "unitName": "麦茜"
+          },
+          {
+            "unitDefId": "CHA_PA_3_1",
+            "unitName": "罗曼士兵"
+          },
+          {
+            "unitDefId": "CHA_PA_3_12",
+            "unitName": "记者"
+          },
+          {
+            "unitDefId": "CHA_PA_3_2",
+            "unitName": "皇家亲卫队"
+          },
+          {
+            "unitDefId": "CHA_PA_3_4",
+            "unitName": "贝尔・格里尔斯"
+          },
+          {
+            "unitDefId": "CHA_PA_6_1",
+            "unitName": "罗兰"
+          },
+          {
+            "unitDefId": "CHA_PA_6_2",
+            "unitName": "雅典娜"
+          },
+          {
+            "unitDefId": "CHA_PA_6_3",
+            "unitName": "露西"
+          },
+          {
+            "unitDefId": "CHA_PA_6_4",
+            "unitName": "船长一号"
+          },
+          {
+            "unitDefId": "CHA_PA_6_5",
+            "unitName": "托尔"
+          },
+          {
+            "unitDefId": "CHA_PA_6_6",
+            "unitName": "亚历山大"
+          },
+          {
+            "unitDefId": "CHA_PA_6_7",
+            "unitName": "V"
+          },
+          {
+            "unitDefId": "CHA_PR_6_2",
+            "unitName": "喵"
+          },
+          {
+            "unitDefId": "CHA_PR_6_2",
+            "unitName": "喵"
+          },
+          {
+            "unitDefId": "CHA_PR_6_3",
+            "unitName": "阿狸"
+          },
+          {
+            "unitDefId": "CHA_PR_6_4",
+            "unitName": "园丁三号"
+          },
+          {
+            "unitDefId": "CHA_PR_6_5",
+            "unitName": "南丁三号"
+          },
+          {
+            "unitDefId": "CHA_PR_6_5",
+            "unitName": "南丁格尔"
+          },
+          {
+            "unitDefId": "CHA_PR_6_5",
+            "unitName": "南丁格尔"
+          },
+          {
+            "unitDefId": "CHA_PR_6_7",
+            "unitName": "卑弥呼"
+          },
+          {
+            "unitDefId": "CHA_WA_3_12",
+            "unitName": "瓦伦西亚骑士"
+          },
+          {
+            "unitDefId": "CHA_WA_3_2",
+            "unitName": "南方警备队员"
+          },
+          {
+            "unitDefId": "CHA_WA_3_3",
+            "unitName": "修道院守护者"
+          },
+          {
+            "unitDefId": "CHA_WA_6_2",
+            "unitName": "圣女贞德"
+          },
+          {
+            "unitDefId": "CHA_WA_6_4",
+            "unitName": "乌鸦"
+          },
+          {
+            "unitDefId": "CHA_WA_6_4",
+            "unitName": "园丁二号"
+          },
+          {
+            "unitDefId": "CHA_WA_6_4",
+            "unitName": "泉奈"
+          },
+          {
+            "unitDefId": "CHA_WA_6_4",
+            "unitName": "泉奈"
+          },
+          {
+            "unitDefId": "CHA_WA_6_4",
+            "unitName": "瘸奈三号"
+          },
+          {
+            "unitDefId": "CHA_WA_6_5",
+            "unitName": "香织"
+          },
+          {
+            "unitDefId": "CHA_WA_6_6",
+            "unitName": "须佐之男"
+          },
+          {
+            "unitDefId": "CHA_WA_6_6",
+            "unitName": "须佐之男"
+          },
+          {
+            "unitDefId": "CHA_WA_6_7",
+            "unitName": "薇薇安"
+          },
+          {
+            "unitDefId": "CHA_WI_3_10",
+            "unitName": "霜之魔法师"
+          },
+          {
+            "unitDefId": "CHA_WI_3_10",
+            "unitName": "霜之魔法师"
+          },
+          {
+            "unitDefId": "CHA_WI_3_12",
+            "unitName": "播音员"
+          },
+          {
+            "unitDefId": "CHA_WI_3_2",
+            "unitName": "涅斯军团女巫"
+          },
+          {
+            "unitDefId": "CHA_WI_3_4",
+            "unitName": "阿尔卑斯少女"
+          },
+          {
+            "unitDefId": "CHA_WI_3_5",
+            "unitName": "扭蛋战队比"
+          },
+          {
+            "unitDefId": "CHA_WI_3_7",
+            "unitName": "机械少女-零"
+          },
+          {
+            "unitDefId": "CHA_WI_3_9",
+            "unitName": "圣诞老人"
+          },
+          {
+            "unitDefId": "CHA_WI_6_1",
+            "unitName": "桃乐丝"
+          },
+          {
+            "unitDefId": "CHA_WI_6_2",
+            "unitName": "瑞秋三号"
+          },
+          {
+            "unitDefId": "CHA_WI_6_2",
+            "unitName": "瑞秋四号"
+          },
+          {
+            "unitDefId": "CHA_WI_6_3",
+            "unitName": "萨斯夸奇"
+          },
+          {
+            "unitDefId": "CHA_WI_6_4",
+            "unitName": "雅甘"
+          },
+          {
+            "unitDefId": "CHA_WI_6_5",
+            "unitName": "桂香"
+          },
+          {
+            "unitDefId": "CHA_WI_6_6",
+            "unitName": "莉莉丝"
+          },
+          {
+            "unitDefId": "CHA_WI_6_7",
+            "unitName": "爱丽丝"
+          }
+        ]
+      },
+      "returnedHeroes": {
+        "count": 196,
+        "fields": {
+          "id": 196,
+          "level": 196,
+          "name": 196,
+          "portrait": 196,
+          "rank": 196
+        },
+        "units": [
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          },
+          {
+            "unitDefId": null,
+            "unitName": null
+          }
+        ]
+      }
+    },
+    "unitDefIds": [
+      "CHA_AR_2_6",
+      "CHA_AR_3_1",
+      "CHA_AR_3_4",
+      "CHA_AR_3_5",
+      "CHA_AR_3_6",
+      "CHA_AR_3_8",
+      "CHA_AR_6_1",
+      "CHA_AR_6_2",
+      "CHA_AR_6_3",
+      "CHA_AR_6_4",
+      "CHA_AR_6_5",
+      "CHA_AR_6_7",
+      "CHA_HU_4_3",
+      "CHA_HU_4_4",
+      "CHA_HU_4_5",
+      "CHA_HU_4_7",
+      "CHA_HU_6_1",
+      "CHA_HU_6_3",
+      "CHA_HU_6_4",
+      "CHA_HU_6_5",
+      "CHA_HU_6_6",
+      "CHA_HU_6_7",
+      "CHA_PA_3_1",
+      "CHA_PA_3_12",
+      "CHA_PA_3_2",
+      "CHA_PA_3_4",
+      "CHA_PA_6_1",
+      "CHA_PA_6_2",
+      "CHA_PA_6_3",
+      "CHA_PA_6_4",
+      "CHA_PA_6_5",
+      "CHA_PA_6_6",
+      "CHA_PA_6_7",
+      "CHA_PR_6_1",
+      "CHA_PR_6_2",
+      "CHA_PR_6_3",
+      "CHA_PR_6_4",
+      "CHA_PR_6_5",
+      "CHA_PR_6_7",
+      "CHA_WA_3_12",
+      "CHA_WA_3_2",
+      "CHA_WA_3_3",
+      "CHA_WA_6_2",
+      "CHA_WA_6_4",
+      "CHA_WA_6_5",
+      "CHA_WA_6_6",
+      "CHA_WA_6_7",
+      "CHA_WI_3_10",
+      "CHA_WI_3_12",
+      "CHA_WI_3_2",
+      "CHA_WI_3_4",
+      "CHA_WI_3_5",
+      "CHA_WI_3_7",
+      "CHA_WI_3_9",
+      "CHA_WI_6_1",
+      "CHA_WI_6_2",
+      "CHA_WI_6_3",
+      "CHA_WI_6_4",
+      "CHA_WI_6_5",
+      "CHA_WI_6_6",
+      "CHA_WI_6_7"
+    ],
+    "traitIds": [
+      "TRAIT_GRADE1_TYPE1",
+      "TRAIT_GRADE1_TYPE10",
+      "TRAIT_GRADE1_TYPE11",
+      "TRAIT_GRADE1_TYPE13",
+      "TRAIT_GRADE1_TYPE2",
+      "TRAIT_GRADE1_TYPE3",
+      "TRAIT_GRADE1_TYPE4",
+      "TRAIT_GRADE1_TYPE5",
+      "TRAIT_GRADE1_TYPE6",
+      "TRAIT_GRADE1_TYPE7",
+      "TRAIT_GRADE1_TYPE8",
+      "TRAIT_GRADE1_TYPE9",
+      "TRAIT_GRADE2_TYPE1",
+      "TRAIT_GRADE2_TYPE11",
+      "TRAIT_GRADE2_TYPE16",
+      "TRAIT_GRADE2_TYPE18",
+      "TRAIT_GRADE2_TYPE19",
+      "TRAIT_GRADE2_TYPE2",
+      "TRAIT_GRADE2_TYPE21",
+      "TRAIT_GRADE2_TYPE23",
+      "TRAIT_GRADE2_TYPE24",
+      "TRAIT_GRADE2_TYPE25",
+      "TRAIT_GRADE2_TYPE26",
+      "TRAIT_GRADE2_TYPE27",
+      "TRAIT_GRADE2_TYPE28",
+      "TRAIT_GRADE2_TYPE29",
+      "TRAIT_GRADE2_TYPE3",
+      "TRAIT_GRADE2_TYPE30",
+      "TRAIT_GRADE2_TYPE33",
+      "TRAIT_GRADE2_TYPE5",
+      "TRAIT_GRADE2_TYPE6",
+      "TRAIT_GRADE2_TYPE7",
+      "TRAIT_GRADE3_TYPE1",
+      "TRAIT_GRADE3_TYPE13",
+      "TRAIT_GRADE3_TYPE14",
+      "TRAIT_GRADE3_TYPE15",
+      "TRAIT_GRADE3_TYPE16",
+      "TRAIT_GRADE3_TYPE18",
+      "TRAIT_GRADE3_TYPE2",
+      "TRAIT_GRADE3_TYPE20",
+      "TRAIT_GRADE3_TYPE21",
+      "TRAIT_GRADE3_TYPE22",
+      "TRAIT_GRADE3_TYPE24",
+      "TRAIT_GRADE3_TYPE25",
+      "TRAIT_GRADE3_TYPE26",
+      "TRAIT_GRADE3_TYPE27",
+      "TRAIT_GRADE3_TYPE29",
+      "TRAIT_GRADE3_TYPE3",
+      "TRAIT_GRADE3_TYPE34",
+      "TRAIT_GRADE3_TYPE4",
+      "TRAIT_GRADE3_TYPE5",
+      "TRAIT_GRADE3_TYPE7",
+      "TRAIT_GRADE4_TYPE1",
+      "TRAIT_GRADE4_TYPE10",
+      "TRAIT_GRADE4_TYPE13",
+      "TRAIT_GRADE4_TYPE15",
+      "TRAIT_GRADE4_TYPE16",
+      "TRAIT_GRADE4_TYPE18",
+      "TRAIT_GRADE4_TYPE2",
+      "TRAIT_GRADE4_TYPE26",
+      "TRAIT_GRADE4_TYPE28",
+      "TRAIT_GRADE4_TYPE30",
+      "TRAIT_GRADE4_TYPE31",
+      "TRAIT_GRADE4_TYPE33",
+      "TRAIT_GRADE4_TYPE35",
+      "TRAIT_GRADE4_TYPE38",
+      "TRAIT_GRADE4_TYPE39",
+      "TRAIT_GRADE4_TYPE4",
+      "TRAIT_GRADE4_TYPE41",
+      "TRAIT_GRADE4_TYPE5",
+      "TRAIT_GRADE5_TYPE1",
+      "TRAIT_GRADE5_TYPE10",
+      "TRAIT_GRADE5_TYPE11",
+      "TRAIT_GRADE5_TYPE14",
+      "TRAIT_GRADE5_TYPE15",
+      "TRAIT_GRADE5_TYPE16",
+      "TRAIT_GRADE5_TYPE17",
+      "TRAIT_GRADE5_TYPE18",
+      "TRAIT_GRADE5_TYPE2",
+      "TRAIT_GRADE5_TYPE20",
+      "TRAIT_GRADE5_TYPE21",
+      "TRAIT_GRADE5_TYPE22",
+      "TRAIT_GRADE5_TYPE23",
+      "TRAIT_GRADE5_TYPE24",
+      "TRAIT_GRADE5_TYPE25",
+      "TRAIT_GRADE5_TYPE26",
+      "TRAIT_GRADE5_TYPE27",
+      "TRAIT_GRADE5_TYPE29",
+      "TRAIT_GRADE5_TYPE30",
+      "TRAIT_GRADE5_TYPE31",
+      "TRAIT_GRADE5_TYPE33",
+      "TRAIT_GRADE5_TYPE34",
+      "TRAIT_GRADE5_TYPE35",
+      "TRAIT_GRADE5_TYPE36",
+      "TRAIT_GRADE5_TYPE37",
+      "TRAIT_GRADE5_TYPE38",
+      "TRAIT_GRADE5_TYPE39",
+      "TRAIT_GRADE5_TYPE4",
+      "TRAIT_GRADE5_TYPE42",
+      "TRAIT_GRADE5_TYPE43",
+      "TRAIT_GRADE5_TYPE44",
+      "TRAIT_GRADE5_TYPE45",
+      "TRAIT_GRADE5_TYPE46",
+      "TRAIT_GRADE5_TYPE5",
+      "TRAIT_GRADE5_TYPE6"
+    ],
+    "heroWeaponDefIds": [
+      "WEP_BO_1_0",
+      "WEP_BO_4_1",
+      "WEP_BO_6_1",
+      "WEP_GU_1_0",
+      "WEP_GU_6_1",
+      "WEP_HA_1_0",
+      "WEP_HA_4_2",
+      "WEP_HA_6_1",
+      "WEP_OR_1_0",
+      "WEP_OR_5_3",
+      "WEP_OR_6_1",
+      "WEP_ST_1_0",
+      "WEP_ST_5_1",
+      "WEP_ST_6_1",
+      "WEP_SW_1_0",
+      "WEP_SW_4_1",
+      "WEP_SW_6_1"
+    ],
+    "heroForgeDefIds": [
+      "FORGE_0_0",
+      "FORGE_ATT_1_13",
+      "FORGE_ATT_2_14",
+      "FORGE_ATT_3_10",
+      "FORGE_ATT_3_11",
+      "FORGE_ATT_3_15",
+      "FORGE_ATT_3_2",
+      "FORGE_DEF_1_13",
+      "FORGE_DEF_1_14",
+      "FORGE_DEF_1_2",
+      "FORGE_DEF_1_4",
+      "FORGE_DEF_1_9",
+      "FORGE_DEF_2_3",
+      "FORGE_DEF_3_12",
+      "FORGE_DEF_3_16",
+      "FORGE_DEF_3_2",
+      "FORGE_DEF_3_3",
+      "FORGE_DEF_3_7",
+      "FORGE_UTL_1_20",
+      "FORGE_UTL_2_10",
+      "FORGE_UTL_2_20",
+      "FORGE_UTL_2_21",
+      "FORGE_UTL_2_5",
+      "FORGE_UTL_3_10",
+      "FORGE_UTL_3_20",
+      "FORGE_UTL_3_8",
+      "FORGE_UTL_3_9"
+    ],
+    "buildingDefIds": [
+      "ARENA",
+      "BAKERY",
+      "BARRACK",
+      "DECO_BIGLOG",
+      "DECO_BIGTREE",
+      "DECO_BUSH",
+      "DECO_CAMPING_POT",
+      "DECO_CAT",
+      "DECO_CHOCOLAT_03_01",
+      "DECO_CHOCOLAT_03_02",
+      "DECO_CHOCOLAT_03_03",
+      "DECO_FENCE",
+      "DECO_FLOWER1",
+      "DECO_FLOWER2",
+      "DECO_FLOWER3",
+      "DECO_FLOWER4",
+      "DECO_FLOWERBED",
+      "DECO_FLOWER_BASKET",
+      "DECO_FLOWER_GRAVESTONE",
+      "DECO_FOUNTAIN2",
+      "DECO_GRAVESTONE",
+      "DECO_HAMMOCK",
+      "DECO_LOG",
+      "DECO_MEATS",
+      "DECO_OAKBARREL",
+      "DECO_PILLAR",
+      "DECO_STATUE_DALTON",
+      "DECO_STATUE_KUHILIM",
+      "DECO_STATUE_L",
+      "DECO_STATUE_MARIN",
+      "DECO_STATUE_OREN",
+      "DECO_STATUE_ROSANNA",
+      "DECO_STATUE_SIGRUN",
+      "DECO_STONE_BENCH",
+      "DECO_STONE_STREETLIGHT",
+      "DECO_STRAWBALE",
+      "DECO_TREASURECHEST",
+      "DECO_TREE",
+      "DECO_WALL2",
+      "DECO_WALL3",
+      "DECO_WARNING_SIGN",
+      "DECO_WOODEN_BENCH",
+      "INSTITUTE",
+      "ORCHARD_MAIN",
+      "ORCHARD_TREE",
+      "PORTAL",
+      "SMITHY",
+      "STATUEOFFAME",
+      "TOWNHALL"
+    ],
+    "buildingFields": [
+      "assignedWorkerInstanceIds",
+      "buildingDefId",
+      "instanceId",
+      "isFlipped",
+      "isUpgrading",
+      "layer",
+      "level",
+      "occupiedTileXs",
+      "orchardActiveGrowthSeconds",
+      "orchardAssignedHeroLevelSum",
+      "orchardBaseGrowthSeconds",
+      "orchardCabinAutoPlant",
+      "orchardCabinRemainingPlantCount",
+      "orchardCabinSeedId",
+      "orchardDropId",
+      "orchardGrowthSeconds",
+      "orchardIsHarvestReady",
+      "orchardLastGrowthTickUnixTime",
+      "orchardPlantedUnixTime",
+      "orchardSeedId",
+      "orchardTreeId",
+      "orchardVisualStage",
+      "targetLevel",
+      "upgradeRemainingTime"
+    ]
+  },
+  "localization_candidates": {
+    "itemIds": {
+      "ITEM_BREAD_4": [
+        {
+          "key": "TEXT_ITEM_BREAD_4_DESC",
+          "zh": "松软的面包里填满了鲜奶油。入口即化的柔嫩口感。"
+        },
+        {
+          "key": "TEXT_ITEM_BREAD_4_NAME",
+          "zh": "奶油面包"
+        }
+      ],
+      "ITEM_BREAD_5": [
+        {
+          "key": "TEXT_ITEM_BREAD_5_DESC",
+          "zh": "烤得酥脆的派里流出清爽的草莓酱。可以咀嚼到果肉的愉悦滋味。"
+        },
+        {
+          "key": "TEXT_ITEM_BREAD_5_NAME",
+          "zh": "草莓派"
+        }
+      ],
+      "ITEM_BREAD_6": [
+        {
+          "key": "TEXT_ITEM_BREAD_6_DESC",
+          "zh": "外酥内软的口感十分协调。点亮下午茶时光的缤纷甜点。"
+        },
+        {
+          "key": "TEXT_ITEM_BREAD_6_NAME",
+          "zh": "马卡龙"
+        }
+      ],
+      "ITEM_FRUIT_2_1": [
+        {
+          "key": "TEXT_ITEM_FRUIT_2_1_DESC",
+          "zh": "可随机习得单一高级特性。"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_2_1_NAME",
+          "zh": "结实的高级果实"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_2_1_TRAIT",
+          "zh": "单一高级特性"
+        }
+      ],
+      "ITEM_FRUIT_2_2": [
+        {
+          "key": "TEXT_ITEM_FRUIT_2_2_DESC",
+          "zh": "可随机习得双重高级特性。"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_2_2_NAME",
+          "zh": "丰盈的高级果实"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_2_2_TRAIT",
+          "zh": "双重高级特性"
+        }
+      ],
+      "ITEM_FRUIT_3_1": [
+        {
+          "key": "TEXT_ITEM_FRUIT_3_1_DESC",
+          "zh": "可随机习得单一稀有特性。"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_3_1_NAME",
+          "zh": "结实的稀有果实"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_3_1_TRAIT",
+          "zh": "单一稀有特性"
+        }
+      ],
+      "ITEM_FRUIT_3_2": [
+        {
+          "key": "TEXT_ITEM_FRUIT_3_2_DESC",
+          "zh": "可随机习得双重稀有特性。"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_3_2_NAME",
+          "zh": "丰盈的稀有果实"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_3_2_TRAIT",
+          "zh": "双重稀有特性"
+        }
+      ],
+      "ITEM_FRUIT_4_1": [
+        {
+          "key": "TEXT_ITEM_FRUIT_4_1_DESC",
+          "zh": "可随机习得单一史诗特性。"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_4_1_NAME",
+          "zh": "结实的史诗果实"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_4_1_TRAIT",
+          "zh": "单一史诗特性"
+        }
+      ],
+      "ITEM_FRUIT_4_2": [
+        {
+          "key": "TEXT_ITEM_FRUIT_4_2_DESC",
+          "zh": "可随机习得双重史诗特性。"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_4_2_NAME",
+          "zh": "丰盈的史诗果实"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_4_2_TRAIT",
+          "zh": "双重史诗特性"
+        }
+      ],
+      "ITEM_FRUIT_4_3": [
+        {
+          "key": "TEXT_ITEM_FRUIT_4_3_DESC",
+          "zh": "可随机习得三重史诗特性。"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_4_3_NAME",
+          "zh": "丰盛的史诗果实"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_4_3_TRAIT",
+          "zh": "三重史诗特性"
+        }
+      ],
+      "ITEM_FRUIT_5_3": [
+        {
+          "key": "TEXT_ITEM_FRUIT_5_3_DESC",
+          "zh": "可随机习得三重传说特性。"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_5_3_NAME",
+          "zh": "丰盛的传说果实"
+        },
+        {
+          "key": "TEXT_ITEM_FRUIT_5_3_TRAIT",
+          "zh": "三重传说特性"
+        }
+      ],
+      "ITEM_GOLD_1": [
+        {
+          "key": "TEXT_ITEM_GOLD_1_DESC",
+          "zh": "出售可获得少量金币。"
+        },
+        {
+          "key": "TEXT_ITEM_GOLD_1_NAME",
+          "zh": "金币堆"
+        }
+      ],
+      "ITEM_GOLD_2": [
+        {
+          "key": "TEXT_ITEM_GOLD_2_DESC",
+          "zh": "出售可获得适量金币。"
+        },
+        {
+          "key": "TEXT_ITEM_GOLD_2_NAME",
+          "zh": "金币袋"
+        }
+      ],
+      "ITEM_GOLD_3": [
+        {
+          "key": "TEXT_ITEM_GOLD_3_DESC",
+          "zh": "出售可获得大量金币。"
+        },
+        {
+          "key": "TEXT_ITEM_GOLD_3_NAME",
+          "zh": "金币箱"
+        }
+      ],
+      "ITEM_SEED_1": [
+        {
+          "key": "TEXT_ITEM_SEED_1_DESC",
+          "zh": "极低概率出现高等级树木。"
+        },
+        {
+          "key": "TEXT_ITEM_SEED_1_NAME",
+          "zh": "普通种子"
+        }
+      ],
+      "ITEM_SEED_2": [
+        {
+          "key": "TEXT_ITEM_SEED_2_DESC",
+          "zh": "低概率出现高等级树木。"
+        },
+        {
+          "key": "TEXT_ITEM_SEED_2_NAME",
+          "zh": "高级种子"
+        }
+      ],
+      "ITEM_SEED_3": [
+        {
+          "key": "TEXT_ITEM_SEED_3_DESC",
+          "zh": "有时出现高等级树木。"
+        },
+        {
+          "key": "TEXT_ITEM_SEED_3_NAME",
+          "zh": "稀有种子"
+        }
+      ],
+      "ITEM_SEED_4": [
+        {
+          "key": "TEXT_ITEM_SEED_4_DESC",
+          "zh": "高概率出现高等级树木。"
+        },
+        {
+          "key": "TEXT_ITEM_SEED_4_NAME",
+          "zh": "史诗种子"
+        }
+      ],
+      "ITEM_SEED_5": [
+        {
+          "key": "TEXT_ITEM_SEED_5_DESC",
+          "zh": "极高概率出现高等级树木。"
+        },
+        {
+          "key": "TEXT_ITEM_SEED_5_NAME",
+          "zh": "传说种子"
+        }
+      ]
+    },
+    "unitDefIds": {
+      "CHA_AR_2_6": [
+        {
+          "key": "TEXT_CHA_AR_2_6_DESC",
+          "zh": "人类与精灵所生的混血。精灵社会排斥半精灵，因此他们大多混在人类之中生活。"
+        },
+        {
+          "key": "TEXT_CHA_AR_2_6_NAME",
+          "zh": "半精灵"
+        }
+      ],
+      "CHA_AR_3_1": [
+        {
+          "key": "TEXT_CHA_AR_3_10_DESC",
+          "zh": "诺斯加德的霜精灵女性没有角，无法使用魔法。为了生存，她们必须习得战斗技术，于是狩猎和采集主要就成了女性的职责。"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_10_NAME",
+          "zh": "霜之弓手"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_11_DESC",
+          "zh": "雅典娜直属部队——黄道十二军中拥有最美容貌的成员。也正因如此招来不少哭笑不得的事件，代表性的就是被射手告白「哪怕你是男的我也无所谓!!!」这一事。"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_11_NAME",
+          "zh": "黄道军处女"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_12_DESC",
+          "zh": "将炸弹装于箭头使用的内斯革命军弓手。擅长对付内斯军主力投入的魔导兵器和机械兵器。因不使用枪械，采用悄然攻击内斯军后撤退的游击战术。"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_12_NAME",
+          "zh": "内斯革命军弓手"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_1_DESC",
+          "zh": "虽然表情看似很不耐烦，但其实这是为了让对方掉以轻心，他希望大家叫他狐狸射手。"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_1_NAME",
+          "zh": "狐狸射手"
+        }
+      ],
+      "CHA_AR_3_4": [
+        {
+          "key": "TEXT_CHA_AR_3_4_DESC",
+          "zh": "这个有名的射手团以红绢制成的制服做为标志。所有成员都具有出色的外表，只要她们一出现，都争先恐后地想占个好位置来看她们。"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_4_NAME",
+          "zh": "丝绒射手"
+        }
+      ],
+      "CHA_AR_3_5": [
+        {
+          "key": "TEXT_CHA_AR_3_5_DESC",
+          "zh": "超级喜欢动物的探险家。听说他们不只喜欢可爱小动物，也喜欢凶猛的野兽，甚至连龙都喜欢，最讨厌坤。"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_5_NAME",
+          "zh": "动物同好会"
+        }
+      ],
+      "CHA_AR_3_6": [
+        {
+          "key": "TEXT_CHA_AR_3_6_DESC",
+          "zh": "扭蛋战队的黄色队员。讨厌提重物，在全员集合使用“必歼！六星加农炮”时，会偷偷地把手放下来。"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_6_NAME",
+          "zh": "扭蛋战队外"
+        }
+      ],
+      "CHA_AR_3_8": [
+        {
+          "key": "TEXT_CHA_AR_3_8_DESC",
+          "zh": "暗恋剑道社的一名学员，经过一番思想斗争后终于下定决心要转到剑道社了，但后来听说暗恋的人已转到弓道社而备受打击。"
+        },
+        {
+          "key": "TEXT_CHA_AR_3_8_NAME",
+          "zh": "弓道社员"
+        }
+      ],
+      "CHA_AR_6_1": [
+        {
+          "key": "TEXT_CHA_AR_6_1_DESC",
+          "zh": "某天恶魔们袭击了部落，在战斗中溪谷莉娜射死了许多恶魔，她就像是为了屠魔而降生到这世上的人，正当她在拉紧弓弦时，女神降临到溪谷莉娜的眼前，并表示希望她用这股力量来拯救世界。"
+        }
+      ],
+      "CHA_AR_6_2": [
+        {
+          "key": "TEXT_CHA_AR_6_2_DESC",
+          "zh": "由于阿尔-一号机的研制成功，路德产业获得了帝国的各种援助，并在国家大规模的援助下终于开发出终极机器人阿尔-零号机。但是阿尔-零号机仍保留着对阿尔-四九号机的以往记忆，于是开始探索自己存在的根源。"
+        }
+      ],
+      "CHA_AR_6_3": [
+        {
+          "key": "TEXT_CHA_AR_6_3_DESC",
+          "zh": "受雅典娜的命令，阿塔兰特去追击使徒。因为雅典娜知道，只有阿塔兰特才能找到销声匿迹的使徒。阿塔兰特借助月光的力量，踏上了追寻之路。"
+        }
+      ],
+      "CHA_AR_6_4": [
+        {
+          "key": "TEXT_CHA_AR_6_4_DESC",
+          "zh": "唯独樱花盛开的某天夜晚，妖怪出现在乡镇里，并攻击了居民，使大家非常恐慌。这时候，辉夜姬持着弓箭出现在现场，并一箭射中怪物。这样的场面一直留在大家的记忆里。"
+        }
+      ],
+      "CHA_AR_6_5": [
+        {
+          "key": "TEXT_CHA_AR_6_5_DESC",
+          "zh": "坤成功战胜了部落最大的天敌“帝卡”，并且把它的尖角插在了沃尔克的头上，其翅膀的骨头装在了自己的背上，以此来证明自己是部落最强的战士。"
+        }
+      ],
+      "CHA_AR_6_7": [
+        {
+          "key": "TEXT_CHA_AR_6_7_DESC",
+          "zh": "与疾风的对决以仅仅一份报纸之差取胜的半藏。他继承了疾风的名号，坐上了第23代送报员首领之位。"
+        }
+      ],
+      "CHA_HU_4_3": [
+        {
+          "key": "TEXT_CHA_HU_4_3_DESC",
+          "zh": "巴伦西亚出身的女上将。从小开始以出色的枪法与指挥能力受到了关注，但是为了成为海盗而离家出走了。常常捡来奇怪的生物，这次的目标是一个叫德雷克的海盗。"
+        },
+        {
+          "key": "TEXT_CHA_HU_4_3_NAME",
+          "zh": "斯嘉丽"
+        }
+      ],
+      "CHA_HU_4_4": [
+        {
+          "key": "TEXT_CHA_HU_4_4_DESC",
+          "zh": "猎鹰队第9分队队长。与涅斯帝国军的战斗中失去了所有部下的她，为了复仇与恶魔签下了契约。恶魔提供她必中的魔弹，作为交换条件她需要交出被击中目标的灵魂。"
+        },
+        {
+          "key": "TEXT_CHA_HU_4_4_NAME",
+          "zh": "九妹"
+        }
+      ],
+      "CHA_HU_4_5": [
+        {
+          "key": "TEXT_CHA_HU_4_5_DESC",
+          "zh": "涅斯秘密组织“涅.秘.团”的成员之一。非常崇拜斯内克，并跟随他在该组织工作。"
+        },
+        {
+          "key": "TEXT_CHA_HU_4_5_NAME",
+          "zh": "斯派洛"
+        }
+      ],
+      "CHA_HU_4_7": [
+        {
+          "key": "TEXT_CHA_HU_4_7_DESC",
+          "zh": "戴着白色面具的怪物猎人。姓名不详，被称为「乌鸦」。实力不俗，但手段过于残忍，连委托人都相当忌讳。"
+        },
+        {
+          "key": "TEXT_CHA_HU_4_7_NAME",
+          "zh": "乌鸦"
+        }
+      ],
+      "CHA_HU_6_1": [
+        {
+          "key": "TEXT_CHA_HU_6_1_DESC",
+          "zh": "即使在死亡面前也绝不放弃自己信念的达达尼昂，已是众人所崇敬的对象，更是西方国家的榜样。"
+        }
+      ],
+      "CHA_HU_6_3": [
+        {
+          "key": "TEXT_CHA_HU_6_3_DESC",
+          "zh": "某天德雷克又回去当海盗，斯嘉丽这次为了抓住德雷克回到巴伦西亚加入了海军。能力备受肯定的她快速当上了提督。只要有斯嘉丽在，巴伦西亚的海上就非常和平。"
+        }
+      ],
+      "CHA_HU_6_4": [
+        {
+          "key": "TEXT_CHA_HU_6_4_DESC",
+          "zh": "虽然完成了复仇，但是每当夜晚来临时，她总是会出现因魔弹而死的怨魂来找她的幻觉，而这一幻觉只有当九妹杀死了新的敌人才会暂时消失。于是她终于明白其实自己是在替恶魔收集亡魂，而且自己永远都也无法脱离这片战场，因此她最后成为了“噬魂射手”。"
+        }
+      ],
+      "CHA_HU_6_5": [
+        {
+          "key": "TEXT_CHA_HU_6_5_DESC",
+          "zh": "看到斯内克与涅斯军对战的斯派洛感到十分失望，于是主动申请与斯内克对战，因而成为了“涅.秘.团”的司令官。"
+        }
+      ],
+      "CHA_HU_6_6": [
+        {
+          "key": "TEXT_CHA_HU_6_6_DESC",
+          "zh": "在「赶牛作战」中大放异彩的麦茜。凭此功绩，她被授予「荣誉马首饰」，本是供家中陈列之物，她却总把它背在背上。对亡命徒而言，「马首饰」已成为恐惧的象征。"
+        }
+      ],
+      "CHA_HU_6_7": [
+        {
+          "key": "TEXT_CHA_HU_6_7_DESC",
+          "zh": "恶名仍在不断扩散，乌鸦开始怀疑是处理怪物后留下的尸体作祟，干脆连棺材都背上，事后处理一并完成。这次被委托清除的怪物无声无息地消失，人们于是说：「是恶灵来过」。"
+        }
+      ],
+      "CHA_PA_3_1": [
+        {
+          "key": "TEXT_CHA_PA_3_10_DESC",
+          "zh": "北方国度的冰层中有一种坚硬且难以融化的资源，称为冰结石。冰矿工正是采集这种资源的工人。"
+        },
+        {
+          "key": "TEXT_CHA_PA_3_10_NAME",
+          "zh": "冰矿工"
+        },
+        {
+          "key": "TEXT_CHA_PA_3_11_DESC",
+          "zh": "雅典娜直属部队——黄道十二军的硬汉代表！肌肉爆棚！黄道十二军成员除本名外都有别称，入团时由雅典娜赐予。雅典娜说他像牛一样的男人，于是给他起了「金牛」这个别称。"
+        },
+        {
+          "key": "TEXT_CHA_PA_3_11_NAME",
+          "zh": "黄道军金牛"
+        },
+        {
+          "key": "TEXT_CHA_PA_3_12_DESC",
+          "zh": "负责哈斯拉独家新闻的女记者。据传为了抓到古今中外的独家她甚至乘过时光机，如此执着。最近在采访一位据说当年是传奇魔法师的老爷爷时，被村民们拦了下来。"
+        },
+        {
+          "key": "TEXT_CHA_PA_3_12_NAME",
+          "zh": "记者"
+        },
+        {
+          "key": "TEXT_CHA_PA_3_1_DESC",
+          "zh": "守护罗曼共和国的士兵们，正高喊着要在自己的头盔上装饰红色鬃毛呢。"
+        },
+        {
+          "key": "TEXT_CHA_PA_3_1_NAME",
+          "zh": "罗曼士兵"
+        }
+      ],
+      "CHA_PA_3_12": [
+        {
+          "key": "TEXT_CHA_PA_3_12_DESC",
+          "zh": "负责哈斯拉独家新闻的女记者。据传为了抓到古今中外的独家她甚至乘过时光机，如此执着。最近在采访一位据说当年是传奇魔法师的老爷爷时，被村民们拦了下来。"
+        },
+        {
+          "key": "TEXT_CHA_PA_3_12_NAME",
+          "zh": "记者"
+        }
+      ],
+      "CHA_PA_3_2": [
+        {
+          "key": "TEXT_CHA_PA_3_2_DESC",
+          "zh": "皇家亲卫队与一般的亲卫队不同，他们的头盔上有红色的鬃毛装饰，这个装饰是他们自豪的象征，所以大多数时间都花在整理鬃毛。"
+        },
+        {
+          "key": "TEXT_CHA_PA_3_2_NAME",
+          "zh": "皇家亲卫队"
+        }
+      ],
+      "CHA_PA_3_4": [
+        {
+          "key": "TEXT_CHA_PA_3_4_DESC",
+          "zh": "虽然表情有点呆滞，但却是一位在严酷的环境下生存下来的专家，他的座右铭是“现在是我的午餐时间”。"
+        },
+        {
+          "key": "TEXT_CHA_PA_3_4_NAME",
+          "zh": "贝尔・格里尔斯"
+        }
+      ],
+      "CHA_PA_6_1": [
+        {
+          "key": "TEXT_CHA_PA_6_1_DESC",
+          "zh": "罗兰总是与玛利亚上下一条心，且对其爱护有加，因而荣升为守护骑士团团长。由于其突出的表现，除了守护光之圣女团以外，女神教还委托他担任其他任务。最近他接受了一项除掉背叛者的任务。"
+        }
+      ],
+      "CHA_PA_6_2": [
+        {
+          "key": "TEXT_CHA_PA_6_2_DESC",
+          "zh": "雅典娜的战斗还能感受到崇高感和神圣感。她决不能饶恕给名誉抹黑的事情。她会给被卖出去的战士讲名誉和骄傲的事。不知不觉中战士们都称她为战场上的圣女。"
+        }
+      ],
+      "CHA_PA_6_3": [
+        {
+          "key": "TEXT_CHA_PA_6_3_DESC",
+          "zh": "即使被德布兰相救，露西仍然不信任她。直到露西到魔界亲眼看到一片欣欣向荣，和平温馨的景象，才恍然大悟是自己错了。魔族和恶魔不同，魔族善良且拥有坚定的意志，足以抵抗罪恶的诱惑。露西想要为之前将无辜的魔族送去审判的事情赎罪，决心一生守护魔族。"
+        }
+      ],
+      "CHA_PA_6_4": [
+        {
+          "key": "TEXT_CHA_PA_6_4_DESC",
+          "zh": "成为贵族的德雷克认为自己与这个身份不符而重返大海，之后带着6名称其为叔叔的航海师和众多部下开启了新的航海探险。"
+        }
+      ],
+      "CHA_PA_6_5": [
+        {
+          "key": "TEXT_CHA_PA_6_5_DESC",
+          "zh": "在寒冬中托尔也竭尽全力地守护着王国，在他的努力下王国的状况终于有了好转时，他的头发也迎来了第二春。"
+        }
+      ],
+      "CHA_PA_6_6": [
+        {
+          "key": "TEXT_CHA_PA_6_6_DESC",
+          "zh": "终抵东方尽头的亚历山大。尽管那片东方尽头之海并非传说之海，而是普通的海，但当他踏上那里时，亚历山大已从亚历山大大王，化为亚历山大皇帝。"
+        }
+      ],
+      "CHA_PA_6_7": [
+        {
+          "key": "TEXT_CHA_PA_6_7_DESC",
+          "zh": "被R-0打得体无完肤的V。那一刻，V发生了变化——为V被击败时而预埋的暴走代码被激活。但这条本应在V改造时销毁的代码，为何会再度唤醒，无人知晓。V为了毁灭R-0而踏上征途。"
+        }
+      ],
+      "CHA_PR_6_1": [
+        {
+          "key": "TEXT_CHA_PR_6_1_DESC",
+          "zh": "在与恶魔进行的对战中，人们因逐渐增多的恶魔数量而疲惫不堪，但是玛利亚从不向恶势力低头，并对自己所拥有的光明之力坚信不疑，她的信念感动了女神，于是向其授予了伟大使命。"
+        }
+      ],
+      "CHA_PR_6_2": [
+        {
+          "key": "TEXT_CHA_PR_6_2_DESC",
+          "zh": "喵成为猫女后开始更加了解猫咪，而且为了与猫咪们进行更多地交流，她做了个超大的鲷鱼烧来诱惑猫咪们。"
+        }
+      ],
+      "CHA_PR_6_3": [
+        {
+          "key": "TEXT_CHA_PR_6_3_DESC",
+          "zh": "为了守护她心爱的人，她放弃了成为人类，同时对方即便知晓她的真实身份，也仍未抛弃她。虽然无法成为人类，但她得到了真爱。"
+        }
+      ],
+      "CHA_PR_6_4": [
+        {
+          "key": "TEXT_CHA_PR_6_4_DESC",
+          "zh": "成为护士军官后，她察觉到自己的天职并非特工而是护士，于是她决定无视任务回去当护士。"
+        }
+      ],
+      "CHA_PR_6_5": [
+        {
+          "key": "TEXT_CHA_PR_6_5_DESC",
+          "zh": "南丁格尔认为不能继续战争了，于是亲自前往战场治疗双方士兵的同时，向他们说“是时候停战了”，据说在她的努力下战争真的结束了。"
+        }
+      ],
+      "CHA_PR_6_7": [
+        {
+          "key": "TEXT_CHA_PR_6_7_DESC",
+          "zh": "与其他不断祈祷、念念不忘想成为神女的巫女不同，卑弥呼更多时间用于磨炼内心自我与身体。讽刺的是，这份不依赖神、愿以己之力变强的心意反而触动了神，她终成为神女。"
+        }
+      ],
+      "CHA_WA_3_12": [
+        {
+          "key": "TEXT_CHA_WA_3_12_DESC",
+          "zh": "随着西方国度特里斯塔的文化涌入，瓦伦西亚的军队也逐步新式化、以枪械武装，但仍有一支坚守传统的骑士团。其名不虚传，实力强悍，由著名的黑骑士莱昂内尔率领。"
+        },
+        {
+          "key": "TEXT_CHA_WA_3_12_NAME",
+          "zh": "瓦伦西亚骑士"
+        }
+      ],
+      "CHA_WA_3_2": [
+        {
+          "key": "TEXT_CHA_WA_3_2_DESC",
+          "zh": "南部王国的警备队员。他们总是手握一把剑，但是最擅长的武器是枪。"
+        },
+        {
+          "key": "TEXT_CHA_WA_3_2_NAME",
+          "zh": "南方警备队员"
+        }
+      ],
+      "CHA_WA_3_3": [
+        {
+          "key": "TEXT_CHA_WA_3_3_DESC",
+          "zh": "在修道院守护修女们的骑士，似乎很崇拜圣女贞德。"
+        },
+        {
+          "key": "TEXT_CHA_WA_3_3_NAME",
+          "zh": "修道院守护者"
+        }
+      ],
+      "CHA_WA_6_2": [
+        {
+          "key": "TEXT_CHA_WA_6_2_DESC",
+          "zh": "圣女贞德认为不能再自欺欺人了，所以她公开了自己的性别。为了复仇她变成无情的人，内心变为钢铁般地冷酷，因此也被称作钢铁骑士。"
+        }
+      ],
+      "CHA_WA_6_4": [
+        {
+          "key": "TEXT_CHA_WA_6_4_DESC",
+          "zh": "因长时间的抓捕悬赏犯，泉奈获得财富与名声，并提升了剑术实力。觉得是时候回到家族了，但因持续的讨伐邀请，很是苦恼。想到为了家族而活还不如更加自由自在的生活会更加美好，最终泉奈踏上了提升名声抓捕悬赏犯的征程。"
+        }
+      ],
+      "CHA_WA_6_5": [
+        {
+          "key": "TEXT_CHA_WA_6_5_DESC",
+          "zh": "香织赢过所有向她挑战的人，甚至在王国所举办的比赛中也获得了胜利，从此再也没有人嘲笑她。据说因为其受到了许多人的崇拜，加入剑道社的人反而越来越多了。"
+        }
+      ],
+      "CHA_WA_6_6": [
+        {
+          "key": "TEXT_CHA_WA_6_6_DESC",
+          "zh": "尽管遭其他武士嫉妒仇视，须佐之男仅凭自身实力便成为将军，而武士们也为其实力折服，尊他为主君。"
+        }
+      ],
+      "CHA_WA_6_7": [
+        {
+          "key": "TEXT_CHA_WA_6_7_DESC",
+          "zh": "为发泄无处可去的愤怒，薇薇安挑起了魔界战争。但早已停战、沉浸于和平生活的其他魔王们纷纷投降，薇薇安糊里糊涂成了魔界的绝对魔王。"
+        }
+      ],
+      "CHA_WI_3_10": [
+        {
+          "key": "TEXT_CHA_WI_3_10_DESC",
+          "zh": "霜精灵的男性自幼头上会长出角，以此与自然沟通而施展魔法。对霜精灵男性而言，最大的刑罚便是被剪去此角。"
+        },
+        {
+          "key": "TEXT_CHA_WI_3_10_NAME",
+          "zh": "霜之魔法师"
+        }
+      ],
+      "CHA_WI_3_12": [
+        {
+          "key": "TEXT_CHA_WI_3_12_DESC",
+          "zh": "热血播音员，隶属于名为NDW的公司。因总是话多到不行，记者们不得不经常出手阻止她，这一画面频繁出现在屏幕上。但观众却被她华丽的话术所迷住，反而觉得试图阻止她的记者不够靠谱。"
+        },
+        {
+          "key": "TEXT_CHA_WI_3_12_NAME",
+          "zh": "播音员"
+        }
+      ],
+      "CHA_WI_3_2": [
+        {
+          "key": "TEXT_CHA_WI_3_2_DESC",
+          "zh": "涅斯帝国军女巫。她暗恋着斯派洛，觉得他那呆呆的双眼很有魅力。"
+        },
+        {
+          "key": "TEXT_CHA_WI_3_2_NAME",
+          "zh": "涅斯军团女巫"
+        }
+      ],
+      "CHA_WI_3_4": [
+        {
+          "key": "TEXT_CHA_WI_3_4_DESC",
+          "zh": "从远处的山里传来“哆来咪”声音时，村民都说是幽灵出现了，但是声音的主人却是阿尔卑斯的少女，可能是与其美丽的外表相比，歌声过于难听，所以村民们才会被误会。"
+        },
+        {
+          "key": "TEXT_CHA_WI_3_4_NAME",
+          "zh": "阿尔卑斯少女"
+        }
+      ],
+      "CHA_WI_3_5": [
+        {
+          "key": "TEXT_CHA_WI_3_5_DESC",
+          "zh": "扭蛋战队的蓝色成员。只要红色成员惹事生非，他就要出面帮忙处理善后。此外他在所有成员中唯一会说方言的人。"
+        },
+        {
+          "key": "TEXT_CHA_WI_3_5_NAME",
+          "zh": "扭蛋战队比"
+        }
+      ],
+      "CHA_WI_3_7": [
+        {
+          "key": "TEXT_CHA_WI_3_7_DESC",
+          "zh": "机械少女的原型。因为还只是实验机体，所以常常发生故障，最代表性的故障是自爆。"
+        },
+        {
+          "key": "TEXT_CHA_WI_3_7_NAME",
+          "zh": "机械少女-零"
+        }
+      ],
+      "CHA_WI_3_9": [
+        {
+          "key": "TEXT_CHA_WI_3_9_DESC",
+          "zh": "冬天的象征，希望的标志。但圣诞老人似乎也被接连不断的经济萧条所困，每年礼物的体积越发缩小。再加上孩子们都一心想要昂贵的礼物，据说今年的圣诞老人看起来老了整整两倍。"
+        },
+        {
+          "key": "TEXT_CHA_WI_3_9_NAME",
+          "zh": "圣诞老人"
+        }
+      ],
+      "CHA_WI_6_1": [
+        {
+          "key": "TEXT_CHA_WI_6_1_DESC",
+          "zh": "学习完四大秘技后，桃乐丝终于掌握了禁忌黑暗魔法。但是对魔女们来说，黑暗魔法是一大禁忌，因此她被逐出魔女的行列，并称为黑袍魔女。桃乐丝的初衷只是想了解更多的魔法，于是女神向她下达了可以正确使用这一魔力的使命。"
+        }
+      ],
+      "CHA_WI_6_2": [
+        {
+          "key": "TEXT_CHA_WI_6_2_DESC",
+          "zh": "魅魔剧团的成员。在努力表演下，她成为了剧团最受欢迎的成员。在魅魔的传统中，最受欢迎的成员将被称之为夜之女王瑞秋，而且被称为女王的人在魅魔中深受他人的敬爱。"
+        }
+      ],
+      "CHA_WI_6_3": [
+        {
+          "key": "TEXT_CHA_WI_6_3_DESC",
+          "zh": "遇到伤心事而深锁家门的他，听到外面的大声喧闹后冲出了家门，这时他看到了自己身处的城镇遭受了怪兽们的袭击，萨斯夸奇觉得自己不能坐以待毙，于是他使用自己的冰结晶击败了怪兽。事后他发现自己身上的冰结晶越为越多，而且自己的样貌也发生了变化。之后人们向出手相助的萨斯夸奇道歉，并希望他以后也能保护城镇，且亲切地称其为冰封王座萨斯夸奇。"
+        }
+      ],
+      "CHA_WI_6_4": [
+        {
+          "key": "TEXT_CHA_WI_6_4_DESC",
+          "zh": "来到要塞秘密之地的雅甘发现了一个黄金杯子，然后她就像被鬼附身般喝起了杯里的水，喝下水之后她突然明白了所有事情的来龙去脉。这时引领她来到此地的声音告诉了雅甘她今后的使命及身世。"
+        }
+      ],
+      "CHA_WI_6_5": [
+        {
+          "key": "TEXT_CHA_WI_6_5_DESC",
+          "zh": "她将因自己的美貌而死去的人们顺利带到了阴间，阎罗王看到认真负责的桂香后，十分赞赏，并将她升为阎罗使者。"
+        }
+      ],
+      "CHA_WI_6_6": [
+        {
+          "key": "TEXT_CHA_WI_6_6_DESC",
+          "zh": "终于全部取回魔力、恢复原貌的莉莉丝。女巫们说「夜之女神莉莉丝归来了」，无不惊惧战栗。"
+        }
+      ],
+      "CHA_WI_6_7": [
+        {
+          "key": "TEXT_CHA_WI_6_7_DESC",
+          "zh": "经过反复权衡，爱丽丝放弃了考试，参加「铁人卡牌游戏」世界大赛，击败众多劲敌堂堂登顶，赢得光荣的「黑桃」称号。虽然考试没及格，但她收到了职业战队的挖角邀请。"
+        }
+      ]
+    },
+    "traitIds": {
+      "TRAIT_GRADE1_TYPE1": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE10_DESC",
+          "zh": "击退抗性提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE11_DESC",
+          "zh": "金币获取量提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE13_DESC",
+          "zh": "经验值获取量提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE1_DESC",
+          "zh": "攻击力提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE10": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE10_DESC",
+          "zh": "击退抗性提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE11": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE11_DESC",
+          "zh": "金币获取量提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE13": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE13_DESC",
+          "zh": "经验值获取量提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE2": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE2_DESC",
+          "zh": "生命力提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE3": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE3_DESC",
+          "zh": "穿透力提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE4": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE4_DESC",
+          "zh": "防御力提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE5": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE5_DESC",
+          "zh": "暴击率提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE6": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE6_DESC",
+          "zh": "暴击伤害提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE7": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE7_DESC",
+          "zh": "伤害减免提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE8": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE8_DESC",
+          "zh": "闪避率提升3%"
+        }
+      ],
+      "TRAIT_GRADE1_TYPE9": [
+        {
+          "key": "TEXT_TRAIT_GRADE1_TYPE9_DESC",
+          "zh": "移动速度提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE1": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE10_DESC",
+          "zh": "击退抗性提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE11_DESC",
+          "zh": "金币获取量提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE13_DESC",
+          "zh": "经验值获取量提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE16_DESC",
+          "zh": "攻击力、生命力提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE17_DESC",
+          "zh": "攻击力、穿透力提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE18_DESC",
+          "zh": "攻击力、防御力提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE19_DESC",
+          "zh": "穿透力、防御力提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE1_DESC",
+          "zh": "攻击力提升5%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE11": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE11_DESC",
+          "zh": "金币获取量提升5%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE16": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE16_DESC",
+          "zh": "攻击力、生命力提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE18": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE18_DESC",
+          "zh": "攻击力、防御力提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE19": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE19_DESC",
+          "zh": "穿透力、防御力提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE2": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE20_DESC",
+          "zh": "生命力、穿透力提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE21_DESC",
+          "zh": "生命力、防御力提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE22_DESC",
+          "zh": "攻击力、暴击率提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE23_DESC",
+          "zh": "攻击力、暴击伤害提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE24_DESC",
+          "zh": "穿透力、暴击率提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE25_DESC",
+          "zh": "穿透力、暴击伤害提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE26_DESC",
+          "zh": "生命力、伤害减免提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE27_DESC",
+          "zh": "生命力、闪避率提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE28_DESC",
+          "zh": "防御力、伤害减免提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE29_DESC",
+          "zh": "防御力、闪避率提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE2_DESC",
+          "zh": "生命力提升5%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE21": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE21_DESC",
+          "zh": "生命力、防御力提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE23": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE23_DESC",
+          "zh": "攻击力、暴击伤害提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE24": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE24_DESC",
+          "zh": "穿透力、暴击率提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE25": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE25_DESC",
+          "zh": "穿透力、暴击伤害提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE26": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE26_DESC",
+          "zh": "生命力、伤害减免提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE27": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE27_DESC",
+          "zh": "生命力、闪避率提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE28": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE28_DESC",
+          "zh": "防御力、伤害减免提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE29": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE29_DESC",
+          "zh": "防御力、闪避率提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE3": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE30_DESC",
+          "zh": "移动速度、金币获取量提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE31_DESC",
+          "zh": "移动速度、经验值获取量提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE33_DESC",
+          "zh": "金币获取量、经验值获取量提升3%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE3_DESC",
+          "zh": "穿透力提升5%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE30": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE30_DESC",
+          "zh": "移动速度、金币获取量提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE33": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE33_DESC",
+          "zh": "金币获取量、经验值获取量提升3%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE5": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE5_DESC",
+          "zh": "暴击率提升5%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE6": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE6_DESC",
+          "zh": "暴击伤害提升5%"
+        }
+      ],
+      "TRAIT_GRADE2_TYPE7": [
+        {
+          "key": "TEXT_TRAIT_GRADE2_TYPE7_DESC",
+          "zh": "伤害减免提升5%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE1": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE10_DESC",
+          "zh": "击退抗性提升8%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE11_DESC",
+          "zh": "金币获取量提升8%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE13_DESC",
+          "zh": "经验值获取量提升8%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE14_DESC",
+          "zh": "树木管理速度提升8%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE15_DESC",
+          "zh": "高等级树木概率提升8%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE16_DESC",
+          "zh": "攻击力、生命力提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE17_DESC",
+          "zh": "攻击力、穿透力提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE18_DESC",
+          "zh": "攻击力、防御力提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE19_DESC",
+          "zh": "穿透力、防御力提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE1_DESC",
+          "zh": "攻击力提升8%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE13": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE13_DESC",
+          "zh": "经验值获取量提升8%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE14": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE14_DESC",
+          "zh": "树木管理速度提升8%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE15": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE15_DESC",
+          "zh": "高等级树木概率提升8%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE16": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE16_DESC",
+          "zh": "攻击力、生命力提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE18": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE18_DESC",
+          "zh": "攻击力、防御力提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE2": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE20_DESC",
+          "zh": "生命力、穿透力提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE21_DESC",
+          "zh": "生命力、防御力提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE22_DESC",
+          "zh": "攻击力、暴击率提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE23_DESC",
+          "zh": "攻击力、暴击伤害提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE24_DESC",
+          "zh": "穿透力、暴击率提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE25_DESC",
+          "zh": "穿透力、暴击伤害提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE26_DESC",
+          "zh": "生命力、伤害减免提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE27_DESC",
+          "zh": "生命力、闪避率提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE28_DESC",
+          "zh": "防御力、伤害减免提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE29_DESC",
+          "zh": "防御力、闪避率提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE2_DESC",
+          "zh": "生命力提升8%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE20": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE20_DESC",
+          "zh": "生命力、穿透力提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE21": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE21_DESC",
+          "zh": "生命力、防御力提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE22": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE22_DESC",
+          "zh": "攻击力、暴击率提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE24": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE24_DESC",
+          "zh": "穿透力、暴击率提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE25": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE25_DESC",
+          "zh": "穿透力、暴击伤害提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE26": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE26_DESC",
+          "zh": "生命力、伤害减免提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE27": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE27_DESC",
+          "zh": "生命力、闪避率提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE29": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE29_DESC",
+          "zh": "防御力、闪避率提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE3": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE30_DESC",
+          "zh": "移动速度、金币获取量提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE31_DESC",
+          "zh": "移动速度、经验值获取量提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE33_DESC",
+          "zh": "金币获取量、经验值获取量提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE34_DESC",
+          "zh": "树木管理速度、高等级树木概率提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE3_DESC",
+          "zh": "穿透力提升8%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE34": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE34_DESC",
+          "zh": "树木管理速度、高等级树木概率提升4%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE4": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE4_DESC",
+          "zh": "防御力提升8%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE5": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE5_DESC",
+          "zh": "暴击率提升8%"
+        }
+      ],
+      "TRAIT_GRADE3_TYPE7": [
+        {
+          "key": "TEXT_TRAIT_GRADE3_TYPE7_DESC",
+          "zh": "伤害减免提升8%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE1": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE10_DESC",
+          "zh": "击退抗性提升12%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE11_DESC",
+          "zh": "金币获取量提升12%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE13_DESC",
+          "zh": "经验值获取量提升12%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE14_DESC",
+          "zh": "树木管理速度提升12%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE15_DESC",
+          "zh": "高等级树木概率提升12%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE16_DESC",
+          "zh": "攻击力、生命力提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE17_DESC",
+          "zh": "攻击力、穿透力提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE18_DESC",
+          "zh": "攻击力、防御力提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE19_DESC",
+          "zh": "穿透力、防御力提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE1_DESC",
+          "zh": "攻击力提升12%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE10": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE10_DESC",
+          "zh": "击退抗性提升12%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE13": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE13_DESC",
+          "zh": "经验值获取量提升12%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE15": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE15_DESC",
+          "zh": "高等级树木概率提升12%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE16": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE16_DESC",
+          "zh": "攻击力、生命力提升6%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE18": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE18_DESC",
+          "zh": "攻击力、防御力提升6%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE2": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE20_DESC",
+          "zh": "生命力、穿透力提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE21_DESC",
+          "zh": "生命力、防御力提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE22_DESC",
+          "zh": "攻击力、暴击率提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE23_DESC",
+          "zh": "攻击力、暴击伤害提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE24_DESC",
+          "zh": "穿透力、暴击率提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE25_DESC",
+          "zh": "穿透力、暴击伤害提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE26_DESC",
+          "zh": "生命力、伤害减免提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE27_DESC",
+          "zh": "生命力、闪避率提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE28_DESC",
+          "zh": "防御力、伤害减免提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE29_DESC",
+          "zh": "防御力、闪避率提升6%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE2_DESC",
+          "zh": "生命力提升12%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE26": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE26_DESC",
+          "zh": "生命力、伤害减免提升6%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE28": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE28_DESC",
+          "zh": "防御力、伤害减免提升6%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE30": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE30_DESC",
+          "zh": "移动速度、金币获取量提升6%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE31": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE31_DESC",
+          "zh": "移动速度、经验值获取量提升6%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE33": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE33_DESC",
+          "zh": "金币获取量、经验值获取量提升6%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE35": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE35_DESC",
+          "zh": "攻击力、穿透力、暴击率提升4%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE38": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE38_DESC",
+          "zh": "攻击力、穿透力、防御力提升4%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE39": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE39_DESC",
+          "zh": "生命力、防御力、伤害减免提升4%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE4": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE40_DESC",
+          "zh": "生命力、防御力、闪避率提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE41_DESC",
+          "zh": "生命力、伤害减免、闪避率提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE42_DESC",
+          "zh": "攻击力、暴击率、暴击伤害提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE43_DESC",
+          "zh": "穿透力、暴击率、暴击伤害提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE44_DESC",
+          "zh": "生命力、暴击率、暴击伤害提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE45_DESC",
+          "zh": "防御力、暴击率、暴击伤害提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE46_DESC",
+          "zh": "防御力、伤害减免、闪避率提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE47_DESC",
+          "zh": "闪避率、金币获取量、经验值获取量提升4%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE4_DESC",
+          "zh": "防御力提升12%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE41": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE41_DESC",
+          "zh": "生命力、伤害减免、闪避率提升4%"
+        }
+      ],
+      "TRAIT_GRADE4_TYPE5": [
+        {
+          "key": "TEXT_TRAIT_GRADE4_TYPE5_DESC",
+          "zh": "暴击率提升12%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE1": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE10_DESC",
+          "zh": "击退抗性提升15%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE11_DESC",
+          "zh": "金币获取量提升15%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE13_DESC",
+          "zh": "经验值获取量提升15%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE14_DESC",
+          "zh": "树木管理速度提升15%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE15_DESC",
+          "zh": "高等级树木概率提升15%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE16_DESC",
+          "zh": "攻击力、生命力提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE17_DESC",
+          "zh": "攻击力、穿透力提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE18_DESC",
+          "zh": "攻击力、防御力提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE19_DESC",
+          "zh": "穿透力、防御力提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE1_DESC",
+          "zh": "攻击力提升15%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE10": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE10_DESC",
+          "zh": "击退抗性提升15%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE11": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE11_DESC",
+          "zh": "金币获取量提升15%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE14": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE14_DESC",
+          "zh": "树木管理速度提升15%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE15": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE15_DESC",
+          "zh": "高等级树木概率提升15%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE16": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE16_DESC",
+          "zh": "攻击力、生命力提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE17": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE17_DESC",
+          "zh": "攻击力、穿透力提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE18": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE18_DESC",
+          "zh": "攻击力、防御力提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE2": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE20_DESC",
+          "zh": "生命力、穿透力提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE21_DESC",
+          "zh": "生命力、防御力提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE22_DESC",
+          "zh": "攻击力、暴击率提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE23_DESC",
+          "zh": "攻击力、暴击伤害提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE24_DESC",
+          "zh": "穿透力、暴击率提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE25_DESC",
+          "zh": "穿透力、暴击伤害提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE26_DESC",
+          "zh": "生命力、伤害减免提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE27_DESC",
+          "zh": "生命力、闪避率提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE28_DESC",
+          "zh": "防御力、伤害减免提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE29_DESC",
+          "zh": "防御力、闪避率提升7.5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE2_DESC",
+          "zh": "生命力提升15%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE20": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE20_DESC",
+          "zh": "生命力、穿透力提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE21": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE21_DESC",
+          "zh": "生命力、防御力提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE22": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE22_DESC",
+          "zh": "攻击力、暴击率提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE23": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE23_DESC",
+          "zh": "攻击力、暴击伤害提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE24": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE24_DESC",
+          "zh": "穿透力、暴击率提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE25": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE25_DESC",
+          "zh": "穿透力、暴击伤害提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE26": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE26_DESC",
+          "zh": "生命力、伤害减免提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE27": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE27_DESC",
+          "zh": "生命力、闪避率提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE29": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE29_DESC",
+          "zh": "防御力、闪避率提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE30": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE30_DESC",
+          "zh": "移动速度、金币获取量提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE31": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE31_DESC",
+          "zh": "移动速度、经验值获取量提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE33": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE33_DESC",
+          "zh": "金币获取量、经验值获取量提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE34": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE34_DESC",
+          "zh": "树木管理速度、高等级树木概率提升7.5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE35": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE35_DESC",
+          "zh": "攻击力、穿透力、暴击率提升5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE36": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE36_DESC",
+          "zh": "攻击力、穿透力、暴击伤害提升5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE37": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE37_DESC",
+          "zh": "攻击力、穿透力、生命力提升5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE38": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE38_DESC",
+          "zh": "攻击力、穿透力、防御力提升5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE39": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE39_DESC",
+          "zh": "生命力、防御力、伤害减免提升5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE4": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE40_DESC",
+          "zh": "生命力、防御力、闪避率提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE41_DESC",
+          "zh": "生命力、伤害减免、闪避率提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE42_DESC",
+          "zh": "攻击力、暴击率、暴击伤害提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE43_DESC",
+          "zh": "穿透力、暴击率、暴击伤害提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE44_DESC",
+          "zh": "生命力、暴击率、暴击伤害提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE45_DESC",
+          "zh": "防御力、暴击率、暴击伤害提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE46_DESC",
+          "zh": "防御力、伤害减免、闪避率提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE47_DESC",
+          "zh": "闪避率、金币获取量、经验值获取量提升5%"
+        },
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE4_DESC",
+          "zh": "防御力提升15%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE42": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE42_DESC",
+          "zh": "攻击力、暴击率、暴击伤害提升5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE43": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE43_DESC",
+          "zh": "穿透力、暴击率、暴击伤害提升5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE44": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE44_DESC",
+          "zh": "生命力、暴击率、暴击伤害提升5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE45": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE45_DESC",
+          "zh": "防御力、暴击率、暴击伤害提升5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE46": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE46_DESC",
+          "zh": "防御力、伤害减免、闪避率提升5%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE5": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE5_DESC",
+          "zh": "暴击率提升15%"
+        }
+      ],
+      "TRAIT_GRADE5_TYPE6": [
+        {
+          "key": "TEXT_TRAIT_GRADE5_TYPE6_DESC",
+          "zh": "暴击伤害提升15%"
+        }
+      ]
+    },
+    "heroWeaponDefIds": {
+      "WEP_BO_1_0": [],
+      "WEP_BO_4_1": [
+        {
+          "key": "TEXT_WEP_BO_4_1_NAME",
+          "zh": "罗曼之弓"
+        }
+      ],
+      "WEP_BO_6_1": [
+        {
+          "key": "TEXT_WEP_BO_6_1_NAME",
+          "zh": "天使之翼"
+        }
+      ],
+      "WEP_GU_1_0": [],
+      "WEP_GU_6_1": [
+        {
+          "key": "TEXT_WEP_GU_6_1_NAME",
+          "zh": "暗夜猎手"
+        }
+      ],
+      "WEP_HA_1_0": [],
+      "WEP_HA_4_2": [
+        {
+          "key": "TEXT_WEP_HA_4_2_NAME",
+          "zh": "以诺之锤"
+        }
+      ],
+      "WEP_HA_6_1": [
+        {
+          "key": "TEXT_WEP_HA_6_1_NAME",
+          "zh": "炽焰战锤"
+        }
+      ],
+      "WEP_OR_1_0": [],
+      "WEP_OR_5_3": [
+        {
+          "key": "TEXT_WEP_OR_5_3_NAME",
+          "zh": "巫毒娃娃"
+        }
+      ],
+      "WEP_OR_6_1": [
+        {
+          "key": "TEXT_WEP_OR_6_1_NAME",
+          "zh": "能量和弦"
+        }
+      ],
+      "WEP_ST_1_0": [],
+      "WEP_ST_5_1": [
+        {
+          "key": "TEXT_WEP_ST_5_1_NAME",
+          "zh": "精灵之杖"
+        }
+      ],
+      "WEP_ST_6_1": [
+        {
+          "key": "TEXT_WEP_ST_6_1_NAME",
+          "zh": "超凡之杖"
+        }
+      ],
+      "WEP_SW_1_0": [],
+      "WEP_SW_4_1": [
+        {
+          "key": "TEXT_WEP_SW_4_1_NAME",
+          "zh": "龙骑士大剑"
+        }
+      ],
+      "WEP_SW_6_1": [
+        {
+          "key": "TEXT_WEP_SW_6_1_NAME",
+          "zh": "屠龙宝刀"
+        }
+      ]
+    },
+    "inventoryWeaponDefIds": {
+      "WEP_BO_6_1": [
+        {
+          "key": "TEXT_WEP_BO_6_1_NAME",
+          "zh": "天使之翼"
+        }
+      ],
+      "WEP_GU_6_1": [
+        {
+          "key": "TEXT_WEP_GU_6_1_NAME",
+          "zh": "暗夜猎手"
+        }
+      ],
+      "WEP_HA_6_1": [
+        {
+          "key": "TEXT_WEP_HA_6_1_NAME",
+          "zh": "炽焰战锤"
+        }
+      ],
+      "WEP_OR_6_1": [
+        {
+          "key": "TEXT_WEP_OR_6_1_NAME",
+          "zh": "能量和弦"
+        }
+      ],
+      "WEP_ST_6_1": [
+        {
+          "key": "TEXT_WEP_ST_6_1_NAME",
+          "zh": "超凡之杖"
+        }
+      ],
+      "WEP_SW_6_1": [
+        {
+          "key": "TEXT_WEP_SW_6_1_NAME",
+          "zh": "屠龙宝刀"
+        }
+      ]
+    },
+    "heroForgeDefIds": {
+      "FORGE_0_0": [],
+      "FORGE_ATT_1_13": [],
+      "FORGE_ATT_2_14": [],
+      "FORGE_ATT_3_10": [],
+      "FORGE_ATT_3_11": [],
+      "FORGE_ATT_3_15": [],
+      "FORGE_ATT_3_2": [],
+      "FORGE_DEF_1_13": [],
+      "FORGE_DEF_1_14": [],
+      "FORGE_DEF_1_2": [],
+      "FORGE_DEF_1_4": [],
+      "FORGE_DEF_1_9": [],
+      "FORGE_DEF_2_3": [],
+      "FORGE_DEF_3_12": [],
+      "FORGE_DEF_3_16": [],
+      "FORGE_DEF_3_2": [],
+      "FORGE_DEF_3_3": [],
+      "FORGE_DEF_3_7": [],
+      "FORGE_UTL_1_20": [],
+      "FORGE_UTL_2_10": [],
+      "FORGE_UTL_2_20": [],
+      "FORGE_UTL_2_21": [],
+      "FORGE_UTL_2_5": [],
+      "FORGE_UTL_3_10": [],
+      "FORGE_UTL_3_20": [],
+      "FORGE_UTL_3_8": [],
+      "FORGE_UTL_3_9": []
+    },
+    "inventoryForgeDefIds": {
+      "FORGE_0_0": []
+    },
+    "buildingDefIds": {
+      "ARENA": [
+        {
+          "key": "TEXT_BUD_ARENA_DESC",
+          "zh": "格兰西亚的骑士道、罗曼的竞技场文化、诺斯加德的决斗传统在一个舞台上碰撞。在这里，只有实力而非出身才能留下名字。"
+        },
+        {
+          "key": "TEXT_BUD_ARENA_NAME",
+          "zh": "竞技场"
+        },
+        {
+          "key": "TEXT_TOOLTIP_ARENA",
+          "zh": "与其他玩家进行决斗并获得宝石。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_ARENA_SHOP",
+          "zh": "与其他玩家进行决斗并获得宝石。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_SHOP_ARENA",
+          "zh": "购买高级道具。"
+        },
+        {
+          "key": "TEXT_UI_ARENA",
+          "zh": "竞技场"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ARENA_1_DESC",
+          "zh": "可以建造竞技场。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ARENA_1_NAME",
+          "zh": "英雄镇竞技场"
+        }
+      ],
+      "BAKERY": [
+        {
+          "key": "TEXT_BUD_BAKERY_DESC",
+          "zh": "巧克莉从黎明就开始揉面的理由很简单。对饥饿的勇者来说，没有比空腹更沉重的负担了。"
+        },
+        {
+          "key": "TEXT_BUD_BAKERY_NAME",
+          "zh": "面包店"
+        },
+        {
+          "key": "TEXT_TOOLTIP_BAKERY",
+          "zh": "为勇者们提供面包，并帮助勇者们训练。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_BAKERY_SHOP",
+          "zh": "为勇者们提供面包，并帮助勇者们训练。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_HERO_IN_BAKERY",
+          "zh": "当前勇士在面包店中。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_SHOP_BAKERY",
+          "zh": "购买道具。"
+        },
+        {
+          "key": "TEXT_UI_BAKERY_LEVEL_UP_2",
+          "zh": "解锁普草人"
+        },
+        {
+          "key": "TEXT_UI_BAKERY_LEVEL_UP_3",
+          "zh": "解锁巧草人"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_BAKERY_1_DESC",
+          "zh": "可以建造面包店。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_BAKERY_1_NAME",
+          "zh": "巧克莉的面包店"
+        }
+      ],
+      "BARRACK": [
+        {
+          "key": "TEXT_BUD_BARRACK_DESC",
+          "zh": "勇者也需要睡觉。打鼾声因种族而异这件事，只有在这里住过的人才知道。"
+        },
+        {
+          "key": "TEXT_BUD_BARRACK_NAME",
+          "zh": "帐篷"
+        },
+        {
+          "key": "TEXT_UI_LEVELUP_DETAIL_BARRACK_1",
+          "zh": "方块生成速度: {0}秒 → <color=#A9FF56FF>{1}秒</color>"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_BARRACK_ADD_1_DESC",
+          "zh": "帐篷最大建造数量增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_BARRACK_ADD_1_NAME",
+          "zh": "勇士团扩展 I"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_BARRACK_ADD_2_DESC",
+          "zh": "帐篷最大建造数量增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_BARRACK_ADD_2_NAME",
+          "zh": "勇士团扩展 II"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_BARRACK_ADD_3_DESC",
+          "zh": "帐篷最大建造数量增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_BARRACK_ADD_3_NAME",
+          "zh": "勇士团扩展 III"
+        }
+      ],
+      "DECO_BIGLOG": [
+        {
+          "key": "TEXT_BUD_DECO_BIGLOG_DESC",
+          "zh": "从森林圣所附近搬来的古树残骸。苔藓和蘑菇很快扎了根，猫咪奥兹和塔罗在上面磨爪子。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_BIGLOG_NAME",
+          "zh": "长满苔藓的古树残骸"
+        }
+      ],
+      "DECO_BIGTREE": [
+        {
+          "key": "TEXT_BUD_DECO_BIGTREE_DESC",
+          "zh": "从精灵城市引进的树苗，转眼间就长到了这么大。夏天树荫宽广，成了勇者们午睡的好去处。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_BIGTREE_NAME",
+          "zh": "大树"
+        }
+      ],
+      "DECO_BUSH": [
+        {
+          "key": "TEXT_BUD_DECO_BUSH_DESC",
+          "zh": "只是普通的灌木，但据说是蕾米的使魔塔罗午睡的宝地。别碰。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_BUSH_NAME",
+          "zh": "灌木丛"
+        }
+      ],
+      "DECO_CAMPING_POT": [
+        {
+          "key": "TEXT_BUD_DECO_CAMPING_POT_DESC",
+          "zh": "从任务归来的勇者们围坐在一起煮的锅。不问里面放了什么,是这里的规矩。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_CAMPING_POT_NAME",
+          "zh": "野营锅"
+        }
+      ],
+      "DECO_CAT": [
+        {
+          "key": "TEXT_BUD_DECO_CAT_DESC",
+          "zh": "不知是谁丢下的纸箱。放在那里才一天,就被猫占了位置,连前来清理的维护队也只好改口说\"就这样吧\"。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_CAT_NAME",
+          "zh": "猫"
+        }
+      ],
+      "DECO_CHOCOLAT_03_01": [
+        {
+          "key": "TEXT_BUD_DECO_CHOCOLAT_03_01_DESC",
+          "zh": "为纪念夺得哈斯拉烘焙大赛冠军，用黄金铸造的巧克莉金像。太过耀眼，连\"抛光费比面包店收入还高\"的玩笑都在公开流传。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_CHOCOLAT_03_01_NAME",
+          "zh": "巧克莉金像"
+        }
+      ],
+      "DECO_CHOCOLAT_03_02": [
+        {
+          "key": "TEXT_BUD_DECO_CHOCOLAT_03_02_DESC",
+          "zh": "顶着黄金两层基座、格调更上一层的巧克莉纪念像。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_CHOCOLAT_03_02_NAME",
+          "zh": "巧克莉纪念金像"
+        }
+      ],
+      "DECO_CHOCOLAT_03_03": [
+        {
+          "key": "TEXT_BUD_DECO_CHOCOLAT_03_03_DESC",
+          "zh": "在三层大基座上高举右臂、巧克莉的荣光黄金像。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_CHOCOLAT_03_03_NAME",
+          "zh": "荣光巧克莉金像"
+        }
+      ],
+      "DECO_FENCE": [
+        {
+          "key": "TEXT_BUD_DECO_FENCE_DESC",
+          "zh": "小镇整修时建的木栅栏。是为了划分边界还是纯粹装饰，众说纷纭。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FENCE_NAME",
+          "zh": "木栅栏"
+        }
+      ],
+      "DECO_FLOWER1": [
+        {
+          "key": "TEXT_BUD_DECO_FLOWER1_DESC",
+          "zh": "因传闻它像诺斯加德的霜冻勿忘草，药草商蜂拥而至，发现只是朵漂亮的花后纷纷离去。花儿毫不在意地继续绽放。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FLOWER1_NAME",
+          "zh": "白色花朵"
+        }
+      ],
+      "DECO_FLOWER2": [
+        {
+          "key": "TEXT_BUD_DECO_FLOWER2_DESC",
+          "zh": "让人想起龙国红莲的红花。据说辉夜姬每次经过这里时，眼中会流露出一丝思乡之情——旁边看到的人是这么说的。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FLOWER2_NAME",
+          "zh": "红色花朵"
+        }
+      ],
+      "DECO_FLOWER3": [
+        {
+          "key": "TEXT_BUD_DECO_FLOWER3_DESC",
+          "zh": "跟南瓜城的魔法颜料颜色一样，维斯帕曾想把它拔走。被蕾妮骂了一顿后灰溜溜地回去了。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FLOWER3_NAME",
+          "zh": "天蓝色花朵"
+        }
+      ],
+      "DECO_FLOWER4": [
+        {
+          "key": "TEXT_BUD_DECO_FLOWER4_DESC",
+          "zh": "一位甜点大师说它和格兰西亚宫廷的玫瑰马卡龙一个颜色，从中获得了灵感。一朵花也许能改变大陆的潮流。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FLOWER4_NAME",
+          "zh": "黄色花朵"
+        }
+      ],
+      "DECO_FLOWERBED": [
+        {
+          "key": "TEXT_BUD_DECO_FLOWERBED_DESC",
+          "zh": "谁种的谁也不知道的小花坛。浇水的人就有三个，反而担心过度浇水。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FLOWERBED_LONG_DESC",
+          "zh": "霜冻勿忘草、沙漠玫瑰、东方红莲——大陆各地的花朵在同一个花坛中绽放。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FLOWERBED_LONG_NAME",
+          "zh": "大花坛"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FLOWERBED_NAME",
+          "zh": "小花坛"
+        }
+      ],
+      "DECO_FLOWER_BASKET": [
+        {
+          "key": "TEXT_BUD_DECO_FLOWER_BASKET_DESC",
+          "zh": "每到果园丰收季就会摆出来的小镇公用水果篮。里面混杂着来自各地的水果,据说你挑的那颗会暴露你的故乡——这算是镇上的小玩笑。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FLOWER_BASKET_NAME",
+          "zh": "花篮"
+        }
+      ],
+      "DECO_FLOWER_GRAVESTONE": [
+        {
+          "key": "TEXT_BUD_DECO_FLOWER_GRAVESTONE_DESC",
+          "zh": "花从不间断的墓碑。每天摆上的花都不相同,至少可以肯定,来祭拜的人不止一位。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FLOWER_GRAVESTONE_NAME",
+          "zh": "花墓碑"
+        }
+      ],
+      "DECO_FOUNTAIN2": [
+        {
+          "key": "TEXT_BUD_DECO_FOUNTAIN2_DESC",
+          "zh": "到底是以哪位女神为原型众说纷纭。菲蕾丝蒂娜派和阿勒芙蕾派每周争论不休，但女神本人似乎毫不在意。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_FOUNTAIN2_NAME",
+          "zh": "女神的喷泉"
+        }
+      ],
+      "DECO_GRAVESTONE": [
+        {
+          "key": "TEXT_BUD_DECO_GRAVESTONE_DESC",
+          "zh": "为守护英雄小镇而倒下的无名勇者的墓碑。每天早晨都有人来献花。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_GRAVESTONE_NAME",
+          "zh": "墓碑"
+        }
+      ],
+      "DECO_HAMMOCK": [
+        {
+          "key": "TEXT_BUD_DECO_HAMMOCK_DESC",
+          "zh": "模仿精灵领地的休息方式悬挂的吊床。勇者一旦躺上去,即便到了任务时间也不肯起身。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_HAMMOCK_NAME",
+          "zh": "吊床"
+        }
+      ],
+      "DECO_LOG": [
+        {
+          "key": "TEXT_BUD_DECO_LOG_DESC",
+          "zh": "小镇扩建工程剩下的木头。高度正好适合当椅子坐，等待任务的勇者们经常坐在上面。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_LOG_NAME",
+          "zh": "古树残骸"
+        }
+      ],
+      "DECO_MEATS": [
+        {
+          "key": "TEXT_BUD_DECO_MEATS_DESC",
+          "zh": "诺斯加德的熏肉和罗曼的兽肉混在一起。兽人战士们训练后补充体力的首选目标。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_MEATS_NAME",
+          "zh": "肉堆"
+        }
+      ],
+      "DECO_OAKBARREL": [
+        {
+          "key": "TEXT_BUD_DECO_OAKBARREL_DESC",
+          "zh": "里面是格兰西亚的葡萄酒还是西南部的朗姆酒，没人知道。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_OAKBARREL_NAME",
+          "zh": "橡木桶"
+        }
+      ],
+      "DECO_PILLAR": [
+        {
+          "key": "TEXT_BUD_DECO_PILLAR_DESC",
+          "zh": "仿照罗曼共和国建筑风格的石柱。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_PILLAR_NAME",
+          "zh": "石柱"
+        }
+      ],
+      "DECO_STATUE_DALTON": [
+        {
+          "key": "TEXT_BUD_DECO_STATUE_DALTON_DESC",
+          "zh": "纪念100年前克罗纳勇者团不屈枪手达尔顿的雕像。枪口早被喜鹊筑了巢，达达尼昂每次经过都会歪着头说：\"怎么觉得挺眼熟的。\""
+        },
+        {
+          "key": "TEXT_BUD_DECO_STATUE_DALTON_NAME",
+          "zh": "不屈枪手达尔顿的雕像"
+        }
+      ],
+      "DECO_STATUE_KUHILIM": [
+        {
+          "key": "TEXT_BUD_DECO_STATUE_KUHILIM_DESC",
+          "zh": "双手高举战斧的誓约骑士库希利姆的雕像。流传着徒手敲击底座就能获得勇气的迷信，如今成为竞技场参赛者赛前必访的名胜。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_STATUE_KUHILIM_NAME",
+          "zh": "誓约骑士库希利姆的雕像"
+        }
+      ],
+      "DECO_STATUE_L": [
+        {
+          "key": "TEXT_BUD_DECO_STATUE_L_DESC",
+          "zh": "纪念100年前盟约七人的雕像。尽管气势威风凛凛，鸽子们把它当成最爱的休息处才是管理员唯一的烦恼。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_STATUE_L_NAME",
+          "zh": "大雕像"
+        }
+      ],
+      "DECO_STATUE_MARIN": [
+        {
+          "key": "TEXT_BUD_DECO_STATUE_MARIN_DESC",
+          "zh": "整理长袍下摆、祈祷姿势的救世圣女玛琳的雕像。脚下总摆着新鲜的花，有传言说女神教守护骑士团中的某人每天黎明都会前来。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_STATUE_MARIN_NAME",
+          "zh": "救世圣女玛琳的雕像"
+        }
+      ],
+      "DECO_STATUE_OREN": [
+        {
+          "key": "TEXT_BUD_DECO_STATUE_OREN_DESC",
+          "zh": "光辉战士欧伦的雕像。里昂每次路过都咳嗽一声转过头，但狮子团长格温却一次次仰望，说：\"真的跟里昂大人一模一样呢！\""
+        },
+        {
+          "key": "TEXT_BUD_DECO_STATUE_OREN_NAME",
+          "zh": "光辉战士欧伦的雕像"
+        }
+      ],
+      "DECO_STATUE_ROSANNA": [
+        {
+          "key": "TEXT_BUD_DECO_STATUE_ROSANNA_DESC",
+          "zh": "帽檐随风飘扬、伫立姿态的黑魔女罗珊娜的雕像。桃乐丝站在旁边时，孩子们都啧啧称奇说她们的帽子角度一模一样。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_STATUE_ROSANNA_NAME",
+          "zh": "黑魔女罗珊娜的雕像"
+        }
+      ],
+      "DECO_STATUE_SIGRUN": [
+        {
+          "key": "TEXT_BUD_DECO_STATUE_SIGRUN_DESC",
+          "zh": "拉弓姿态的魔弓手西格伦的雕像。西格露娜偶尔会检查弓的方向，嘟囔着\"我真有过那么帅的姿势吗\"，但旁边的里昂很少附和她。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_STATUE_SIGRUN_NAME",
+          "zh": "魔弓手西格伦的雕像"
+        }
+      ],
+      "DECO_STONE_BENCH": [
+        {
+          "key": "TEXT_BUD_DECO_STONE_BENCH_DESC",
+          "zh": "仿照罗曼共和国样式打造的石凳。夏天凉爽冬天严酷,每逢季节更替,人气便两极分化。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_STONE_BENCH_NAME",
+          "zh": "石制长椅"
+        }
+      ],
+      "DECO_STONE_STREETLIGHT": [
+        {
+          "key": "TEXT_BUD_DECO_STONE_STREETLIGHT_DESC",
+          "zh": "从格兰西亚帝国引进的石制路灯。虽然里面点的是普通灯火而非南瓜女巫的火焰,但也因此夜晚始终宁静。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_STONE_STREETLIGHT_NAME",
+          "zh": "石制路灯"
+        }
+      ],
+      "DECO_STRAWBALE": [
+        {
+          "key": "TEXT_BUD_DECO_STRAWBALE_DESC",
+          "zh": "堆在果园旁的干草堆。白天是椅子，晚上是床，节日时变成舞台。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_STRAWBALE_NAME",
+          "zh": "干草堆"
+        }
+      ],
+      "DECO_TREASURECHEST": [
+        {
+          "key": "TEXT_BUD_DECO_TREASURECHEST_DESC",
+          "zh": "从地下城带回来的战利品箱。里面没有金币，只有模型硬币和灰尘。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_TREASURECHEST_NAME",
+          "zh": "打开的宝箱"
+        }
+      ],
+      "DECO_TREE": [
+        {
+          "key": "TEXT_BUD_DECO_TREE_DESC",
+          "zh": "精灵旅者有时会在它面前驻足，而兽人孩子们则忙着往上爬。树似乎对两边都不在意。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_TREE_NAME",
+          "zh": "树"
+        }
+      ],
+      "DECO_WALL2": [
+        {
+          "key": "TEXT_BUD_DECO_WALL2_DESC",
+          "zh": "守卫小镇外围的城墙。混合了格兰西亚的钢铁和诺斯加德的黑铁。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_WALL2_NAME",
+          "zh": "中城墙"
+        }
+      ],
+      "DECO_WALL3": [
+        {
+          "key": "TEXT_BUD_DECO_WALL3_DESC",
+          "zh": "守卫小镇外围的城墙。混合了格兰西亚的钢铁和诺斯加德的黑铁。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_WALL3_NAME",
+          "zh": "大城墙"
+        }
+      ],
+      "DECO_WARNING_SIGN": [
+        {
+          "key": "TEXT_BUD_DECO_WARNING_SIGN_DESC",
+          "zh": "立在传送门附近的三角警告牌。上面写着\"小心怪物\",但对英雄们来说,这反而更像一张邀请函。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_WARNING_SIGN_NAME",
+          "zh": "警告标志"
+        }
+      ],
+      "DECO_WOODEN_BENCH": [
+        {
+          "key": "TEXT_BUD_DECO_WOODEN_BENCH_DESC",
+          "zh": "小镇木匠用剩余的木材拼成的简易长椅。坊间公开流传,这里是告白准备委员会的第二总部。"
+        },
+        {
+          "key": "TEXT_BUD_DECO_WOODEN_BENCH_NAME",
+          "zh": "木制长椅"
+        }
+      ],
+      "INSTITUTE": [
+        {
+          "key": "TEXT_BUD_INSTITUTE_DESC",
+          "zh": "格兰西亚的骑士术、南瓜城的魔法理论、东部三国的武功——无论从哪里开始的知识，在这里都不属于谁，而是成为所有人的力量。"
+        },
+        {
+          "key": "TEXT_BUD_INSTITUTE_NAME",
+          "zh": "技能研究所"
+        },
+        {
+          "key": "TEXT_TOOLTIP_INSTITUTE",
+          "zh": "消耗荣誉来培养勇士和村庄。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_INSTITUTE_SHOP",
+          "zh": "消耗荣誉来培养勇士和村庄。"
+        },
+        {
+          "key": "TEXT_UI_INSTITUTE_DESC",
+          "zh": "技能研究所。<br>可以获得各种有用的技能。"
+        },
+        {
+          "key": "TEXT_UI_INSTITUTE_LEVEL",
+          "zh": "研究阶段:"
+        },
+        {
+          "key": "TEXT_UI_INSTITUTE_LEVEL_1",
+          "zh": "初级"
+        },
+        {
+          "key": "TEXT_UI_INSTITUTE_LEVEL_2",
+          "zh": "中级"
+        },
+        {
+          "key": "TEXT_UI_INSTITUTE_LEVEL_3",
+          "zh": "高级"
+        },
+        {
+          "key": "TEXT_UI_INSTITUTE_LEVEL_4",
+          "zh": "稀有"
+        },
+        {
+          "key": "TEXT_UI_INSTITUTE_LEVEL_5",
+          "zh": "史诗"
+        },
+        {
+          "key": "TEXT_UI_INSTITUTE_LEVEL_6",
+          "zh": "传说"
+        },
+        {
+          "key": "TEXT_UI_INSTITUTE_LEVEL_7",
+          "zh": "传说"
+        },
+        {
+          "key": "TEXT_UI_INSTITUTE_LEVEL_8",
+          "zh": "传说"
+        },
+        {
+          "key": "TEXT_UI_LEVELUP_DETAIL_INSTITUTE_1",
+          "zh": "研究等级: {0} → <color=#A9FF56FF>{1}</color>"
+        },
+        {
+          "key": "TEXT_UI_NEED_INSTITUTE_UPGRADE",
+          "zh": "技能研究所升级后将解锁更多内容！"
+        }
+      ],
+      "ORCHARD_MAIN": [
+        {
+          "key": "TEXT_BUD_ORCHARD_MAIN_DESC",
+          "zh": "蕾妮照料的小菜园。种的人、收的人、尝的人全是不同的种族。每到收获季都会打赌谁摘得最多，但每次赢家都不一样。"
+        },
+        {
+          "key": "TEXT_BUD_ORCHARD_MAIN_NAME",
+          "zh": "果园"
+        }
+      ],
+      "ORCHARD_TREE": [
+        {
+          "key": "TEXT_BUD_ORCHARD_TREE_NAME",
+          "zh": "果树"
+        },
+        {
+          "key": "TEXT_ORCHARD_TREE_CAPACITY",
+          "zh": "树 {0}/{1}"
+        },
+        {
+          "key": "TEXT_UI_ORCHARD_TREE_COUNT",
+          "zh": "树木数量"
+        },
+        {
+          "key": "TEXT_UI_STATS_ORCHARD_TREES_HARVESTED",
+          "zh": "果园树木收获次数"
+        },
+        {
+          "key": "TEXT_UI_STATS_ORCHARD_TREES_PLANTED",
+          "zh": "果园种植树木数"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_1_DESC",
+          "zh": "播种时，高等级树木出现的概率增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_1_NAME",
+          "zh": "自然之幸 I"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_2_DESC",
+          "zh": "播种时，高等级树木出现的概率增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_2_NAME",
+          "zh": "自然之幸 II"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_3_DESC",
+          "zh": "播种时，高等级树木出现的概率增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_3_NAME",
+          "zh": "自然之幸 III"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_4_DESC",
+          "zh": "播种时，高等级树木出现的概率增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_4_NAME",
+          "zh": "自然之幸 IV"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_5_DESC",
+          "zh": "播种时，高等级树木出现的概率增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_5_NAME",
+          "zh": "自然之幸 V"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_6_DESC",
+          "zh": "播种时，高等级树木出现的概率增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_6_NAME",
+          "zh": "自然之幸 VI"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_7_DESC",
+          "zh": "播种时，高等级树木出现的概率增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_CHANCE_7_NAME",
+          "zh": "自然之幸 VII"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_ORCHARD_TREE_GROWTH_1_DESC",
+          "zh": "勇士管理树木的时间减少。"
+        }
+      ],
+      "PORTAL": [
+        {
+          "key": "TEXT_BUD_PORTAL_DESC",
+          "zh": "怪物涌出的门。危险吗？对勇者们来说，那就是上班路。"
+        },
+        {
+          "key": "TEXT_BUD_PORTAL_NAME",
+          "zh": "传送门"
+        },
+        {
+          "key": "TEXT_PORTAL_TOAST_MAX_MONSTER_TYPE",
+          "zh": "最多只能设置3种怪物。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_NEED_PORTAL",
+          "zh": "尚未建造传送门。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_PORTAL",
+          "zh": "召唤怪物的传送门。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_PORTAL_SHOP",
+          "zh": "召唤怪物的传送门。"
+        },
+        {
+          "key": "TEXT_UI_LEVELUP_DETAIL_PORTAL_1",
+          "zh": "怪物最大召唤数: {0} → <color=#A9FF56FF>{1}</color>"
+        },
+        {
+          "key": "TEXT_UI_LEVELUP_DETAIL_PORTAL_2",
+          "zh": "怪物召唤速度: {0}秒 → <color=#A9FF56FF>{1}秒</color>"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_PORTAL_ADD_1_DESC",
+          "zh": "传送门最大建造数量增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_PORTAL_ADD_1_NAME",
+          "zh": "传送门扩建 I"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_PORTAL_ADD_2_DESC",
+          "zh": "传送门最大建造数量增加。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_PORTAL_ADD_2_NAME",
+          "zh": "传送门扩建 II"
+        },
+        {
+          "key": "TEXT_VIEW_ALERT_PORTAL_SUMMON_COMPLETE",
+          "zh": "传送门指定的怪物召唤已完成。"
+        }
+      ],
+      "SMITHY": [
+        {
+          "key": "TEXT_BUD_SMITHY_DESC",
+          "zh": "格兰西亚的钢铁、奈斯合金、诺斯加德黑铁——大陆上所有的金属在这座火炉上化为一件武器。"
+        },
+        {
+          "key": "TEXT_BUD_SMITHY_NAME",
+          "zh": "铁匠铺"
+        },
+        {
+          "key": "TEXT_TOOLTIP_SHOP_SMITHY",
+          "zh": "购买武器。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_SMITHY",
+          "zh": "购买并改造武器。"
+        },
+        {
+          "key": "TEXT_TOOLTIP_SMITHY_SHOP",
+          "zh": "购买并改造武器。"
+        },
+        {
+          "key": "TEXT_UI_LEVELUP_DETAIL_SMITHY_1",
+          "zh": "改造效率提升: Lv.{0} → <color=#A9FF56FF>Lv.{1}</color>"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_SMITHY_1_DESC",
+          "zh": "可以建造铁匠铺。"
+        },
+        {
+          "key": "TEXT_UPGRADE_MANAGE_SMITHY_1_NAME",
+          "zh": "普格斯的铁匠铺"
+        }
+      ],
+      "STATUEOFFAME": [
+        {
+          "key": "TEXT_BUD_STATUEOFFAME_DESC",
+          "zh": "经过英雄小镇的勇者们的功勋都记录在这里。离去之人留下的名声相当可观，悄悄地为小镇的财政做出贡献。"
+        },
+        {
+          "key": "TEXT_BUD_STATUEOFFAME_NAME",
+          "zh": "荣誉殿堂"
+        }
+      ],
+      "TOWNHALL": [
+        {
+          "key": "TEXT_BUD_TOWNHALL_DESC",
+          "zh": "向女神祈祷、张贴勇者招募公告的地方。虔诚的气氛在任务分配开始后3秒内就会消失。"
+        },
+        {
+          "key": "TEXT_BUD_TOWNHALL_NAME",
+          "zh": "市政厅"
+        },
+        {
+          "key": "TEXT_TOOLTIP_IMP_TOWNHALL_LEVEL",
+          "zh": "市政厅等级不足。"
+        },
+        {
+          "key": "TEXT_UI_EMPTY_TOWNHALL",
+          "zh": "女神的房间是空的！"
+        },
+        {
+          "key": "TEXT_UI_LEVELUP_DETAIL_TOWNHALL_1",
+          "zh": "王国支援金: <sprite=1>{0}/10分钟 → <color=#A9FF56FF><sprite=1>{1}/10分钟</color>"
+        },
+        {
+          "key": "TEXT_UI_LEVELUP_DETAIL_TOWNHALL_2",
+          "zh": "可招募勇士的最大品质: {0} → {1}"
+        },
+        {
+          "key": "TEXT_UI_NEED_BUILDING_TOWNHALL",
+          "zh": "升级市政厅后可建造。"
+        },
+        {
+          "key": "TEXT_UI_TOWNHALL_HERO_MAX_LEVEL",
+          "zh": "可招募勇士的最大品质:"
+        }
+      ]
+    }
+  }
+}

@@ -1,11 +1,16 @@
 # -*- mode: python ; coding: utf-8 -*-
 
+from pathlib import Path
+
+
+ROOT = Path(SPECPATH)
+
 
 a = Analysis(
-    ['D:\\code\\cq_hero_town_save_editor\\src\\cq_hero_town_save_editor.pyw'],
-    pathex=[],
+    [str(ROOT / 'src' / 'cq_hero_town_save_editor.pyw')],
+    pathex=[str(ROOT)],
     binaries=[],
-    datas=[],
+    datas=[(str(ROOT / 'data' / 'reverse_names.json'), 'data')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
