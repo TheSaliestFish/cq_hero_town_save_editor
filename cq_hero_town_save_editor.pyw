@@ -33,7 +33,7 @@ except Exception as import_error:
 
 APP_TITLE = "TSF 的《克鲁赛德战记 : 英雄之城》存档编辑器"
 APP_SIGNATURE = "TSF"
-APP_VERSION = "1.1.2"
+APP_VERSION = "1.1.3"
 
 NOTES_CONTENT = """\
 【使用须知】
@@ -252,13 +252,17 @@ def load_reverse_name_data():
             return {
                 "heroes": data.get("heroes", {}) if isinstance(data.get("heroes"), dict) else {},
                 "weapons": data.get("weapons", {}) if isinstance(data.get("weapons"), dict) else {},
+                "forges": data.get("forges", {}) if isinstance(data.get("forges"), dict) else {},
+                "traits": data.get("traits", {}) if isinstance(data.get("traits"), dict) else {},
             }
-    return {"heroes": {}, "weapons": {}}
+    return {"heroes": {}, "weapons": {}, "forges": {}, "traits": {}}
 
 
 REVERSE_NAME_DATA = load_reverse_name_data()
 HERO_BODY_NAME_MAP = REVERSE_NAME_DATA["heroes"]
 WEAPON_NAME_MAP = REVERSE_NAME_DATA["weapons"]
+FORGE_NAME_MAP = REVERSE_NAME_DATA["forges"]
+TRAIT_NAME_MAP = REVERSE_NAME_DATA["traits"]
 
 
 def item_display_name(item_id):
@@ -316,6 +320,8 @@ def weapon_display_name(weapon_id):
 def forge_display_name(forge_id):
     if not forge_id:
         return ""
+    if forge_id in FORGE_NAME_MAP:
+        return FORGE_NAME_MAP[forge_id]
     if forge_id == "FORGE_0_0":
         return "空词条"
     parts = forge_id.split("_")
@@ -323,6 +329,20 @@ def forge_display_name(forge_id):
         group = FORGE_GROUP_NAMES.get(parts[1], parts[1])
         return f"{group} {parts[2]}-{parts[3]}"
     return forge_id
+
+
+def trait_display_name(trait_id):
+    if not trait_id:
+        return ""
+    if trait_id in TRAIT_NAME_MAP:
+        return TRAIT_NAME_MAP[trait_id]
+    parts = str(trait_id).split("_")
+    if len(parts) >= 3 and parts[0] == "TRAIT":
+        grade = parts[1].replace("GRADE", "")
+        trait_type = parts[2].replace("TYPE", "")
+        if grade.isdigit() and trait_type.isdigit():
+            return f"{grade}级特性 {trait_type}"
+    return trait_id
 
 
 def display_with_id(display_name, raw_id):
@@ -410,6 +430,14 @@ def hero_body_choice(unit_id):
 
 def weapon_choice(weapon_id):
     return display_with_id(weapon_display_name(weapon_id), weapon_id)
+
+
+def forge_choice(forge_id):
+    return display_with_id(forge_display_name(forge_id), forge_id)
+
+
+def trait_choice(trait_id):
+    return display_with_id(trait_display_name(trait_id), trait_id)
 
 
 def format_number(value, digits=4):
@@ -1403,7 +1431,7 @@ class SaveEditorApp:
         self.status_var.set("物品修改已应用到内存，点击“保存写回”才会落盘。")
 
     def _refresh_trait_id_values(self):
-        traits = set()
+        traits = set(TRAIT_NAME_MAP)
         units = self.bundle.data.get("units", {})
         if isinstance(units, dict):
             for group_key in ("units", "reserveHeroes", "returnedHeroes"):
@@ -1411,8 +1439,9 @@ class SaveEditorApp:
                     if isinstance(hero, dict):
                         for tid in hero.get("traitIds", []) or []:
                             if tid:
-                                traits.add(str(tid))
-        self.trait_id_values = sorted(traits)
+                                traits.add(parse_bound_id(str(tid)))
+        current_values = [parse_bound_id(trait_var.get()) for trait_var, _combo in getattr(self, "hero_trait_vars", [])]
+        self.trait_id_values = make_id_choices(TRAIT_NAME_MAP, [*traits, *current_values])
         for _trait_var, combo in getattr(self, "hero_trait_vars", []):
             combo.configure(values=self.trait_id_values)
 
@@ -1486,7 +1515,7 @@ class SaveEditorApp:
         for slot_index, (trait_var, combo) in enumerate(self.hero_trait_vars):
             combo.configure(values=self.trait_id_values)
             if slot_index < len(traits):
-                trait_var.set(str(traits[slot_index]) if traits[slot_index] is not None else "")
+                trait_var.set(trait_choice(traits[slot_index]) if traits[slot_index] is not None else "")
             else:
                 trait_var.set("")
 
@@ -1571,7 +1600,7 @@ class SaveEditorApp:
             return
         new_traits = []
         for trait_var, _combo in self.hero_trait_vars:
-            value = trait_var.get().strip()
+            value = parse_bound_id(trait_var.get())
             if value:
                 new_traits.append(value)
         hero["traitIds"] = new_traits
@@ -1599,8 +1628,8 @@ class SaveEditorApp:
                     weapon_id,
                     weapon.get("forgedCount", ""),
                     weapon.get("resetCount", ""),
-                    display_with_id(forge_display_name(slot1), slot1),
-                    display_with_id(forge_display_name(slot2), slot2),
+                    forge_choice(slot1),
+                    forge_choice(slot2),
                     "是" if weapon.get("isSellLocked") else "否",
                 ),
             )
@@ -1628,7 +1657,7 @@ class SaveEditorApp:
         for slot_index, (forge_var, locked_var, combo) in enumerate(self.weapon_slot_vars):
             combo.configure(values=self.forge_id_values)
             if slot_index < len(slots) and isinstance(slots[slot_index], dict):
-                forge_var.set(slots[slot_index].get("forgeDefId", "FORGE_0_0"))
+                forge_var.set(forge_choice(slots[slot_index].get("forgeDefId", "FORGE_0_0")))
                 locked_var.set(bool(slots[slot_index].get("isLocked", False)))
             else:
                 forge_var.set("")
@@ -1667,7 +1696,7 @@ class SaveEditorApp:
 
             slots = weapon.setdefault("forgeSlots", [])
             for slot_index, (forge_var, locked_var, _combo) in enumerate(self.weapon_slot_vars):
-                forge_id = forge_var.get().strip()
+                forge_id = parse_bound_id(forge_var.get())
                 if not forge_id and slot_index >= len(slots):
                     continue
                 while len(slots) <= slot_index:
@@ -1849,22 +1878,27 @@ class SaveEditorApp:
 
     def _refresh_weapon_and_forge_values(self):
         weapon_ids = set(WEAPON_NAME_MAP)
-        forge_ids = {"FORGE_0_0"}
+        forge_ids = set(FORGE_NAME_MAP) | {"FORGE_0_0"}
         for _iid, _source, weapon in self._iter_weapons():
             weapon_id = weapon.get("weaponDefId")
             if weapon_id:
                 weapon_ids.add(weapon_id)
             for slot in weapon.get("forgeSlots", []):
                 if isinstance(slot, dict) and slot.get("forgeDefId"):
-                    forge_ids.add(slot["forgeDefId"])
-        self.forge_id_values = sorted(forge_ids, key=lambda value: (value != "FORGE_0_0", value))
+                    forge_ids.add(parse_bound_id(slot["forgeDefId"]))
         current_weapon_ids = []
+        current_forge_ids = []
         for field, (var, _target_type) in self.weapon_vars.items():
             if field == "weaponDefId":
                 widget_value = var.get()
                 if widget_value:
                     current_weapon_ids.append(widget_value)
+        for forge_var, _locked_var, _combo in self.weapon_slot_vars:
+            widget_value = forge_var.get()
+            if widget_value:
+                current_forge_ids.append(widget_value)
         self.weapon_id_values = make_id_choices(WEAPON_NAME_MAP, [*weapon_ids, *current_weapon_ids])
+        self.forge_id_values = make_id_choices(FORGE_NAME_MAP, [*forge_ids, *current_forge_ids])
         if self.weapon_id_combo is not None:
             self.weapon_id_combo.configure(values=self.weapon_id_values)
         for _forge_var, _locked_var, combo in self.weapon_slot_vars:
